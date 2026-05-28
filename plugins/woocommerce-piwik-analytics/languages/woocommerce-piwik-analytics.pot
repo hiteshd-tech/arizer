@@ -1,0 +1,91 @@
+# Copyright (C) 2017 WooCommerce Piwik Analytics
+# This file is distributed under the same license as the WooCommerce Piwik Analytics package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Piwik Analytics 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-piwik-"
+"analytics\n"
+"POT-Creation-Date: 2017-01-02 11:49:20+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2017-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: classes/WooPiwik/Admin/Settings.php:64
+msgid ""
+"Here you can configure the WooCommerce Piwik tracking. When activated, this "
+"plugin will track Ecommerce purchases, cart updates and refunds server side "
+"to make sure you have accurate Ecommerce data tracked in your Piwik. To "
+"track regular pageviews, outlinks, downloads and more it is still needed to "
+"include the Piwik tracking code into your website. For this we recommend to "
+"use the WP-Piwik plugin. This plugin is built and maintained by %1$sInnoCraft"
+"%2$s, the creators of %3$sPiwik Analytics%4$s."
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:77
+msgid "Piwik Instance"
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:78
+msgid ""
+"Configure the Piwik instance the e-commerce data should be tracked into."
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:82
+msgid "Piwik URL"
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:83
+msgid ""
+"Enter your Piwik URL. This is the same URL you use to access your Piwik "
+"instance, e.g. https://example.com/piwik/."
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:94
+msgid "Piwik Site ID"
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:95
+msgid ""
+"Enter the Piwik Site ID for this website. It is an integer, e.g. 1 or 42."
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:103
+#: classes/WooPiwik/Admin/Settings.php:120
+msgid "N/A"
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:111
+msgid "Tracking"
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:112
+msgid ""
+"You need to enable the tracking, otherwise no ecommerce data will be tracked."
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:116
+msgid "Enabled"
+msgstr ""
+
+#: classes/WooPiwik/Admin/Settings.php:117
+msgid "Track ecommerce data"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "WooCommerce Piwik Analytics"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid "Accurate WooCommerce Ecommerce tracking for your Piwik"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "InnoCraft"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://www.innocraft.com"
+msgstr ""

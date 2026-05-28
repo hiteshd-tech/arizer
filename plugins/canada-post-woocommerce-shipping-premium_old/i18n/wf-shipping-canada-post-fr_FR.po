@@ -1,0 +1,1532 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Project-Id-Version: Canada Post WooCommerce Shipping with Print Label\n"
+"POT-Creation-Date: 2019-11-06 17:35+0530\n"
+"PO-Revision-Date: 2019-11-07 16:00+0530\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2.4\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: canada-post-woocommerce-shipping.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"Last-Translator: \n"
+"Language: fr\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: canada-post-woocommerce-shipping.php:25
+msgid ""
+"Oops! You tried installing the premium version without deactivating and "
+"deleting the basic version. Kindly deactivate and delete Basic version of "
+"the plugin and then try again"
+msgstr ""
+"Oops! Vous avez essayé d’installer la version premium sans désactiver ni "
+"supprimer la version de base. Veuillez désactiver et supprimer la version de "
+"base du plug-in, puis réessayer"
+
+#: canada-post-woocommerce-shipping.php:128
+msgid "Customs Title (Canadapost)"
+msgstr "Titre de douane (Canadapost)"
+
+#: canada-post-woocommerce-shipping.php:129
+msgid "This title will take for customs description on international shipment"
+msgstr ""
+"Ce titre prendra pour la description des douanes sur les envois "
+"internationaux"
+
+#: canada-post-woocommerce-shipping.php:137
+msgid "HS Tariff Number (Canadapost)"
+msgstr "Numéro de tarif du SH (Canadapost)"
+
+#: canada-post-woocommerce-shipping.php:138
+msgid "HS is a standardized system of names and numbers to classify products."
+msgstr ""
+"HS est un système normalisé de noms et de numéros permettant de classer les "
+"produits."
+
+#: canada-post-woocommerce-shipping.php:146
+msgid "Country of manufacture (Canadapost)"
+msgstr "Pays de fabrication (Canadapost)"
+
+#: canada-post-woocommerce-shipping.php:147
+msgid "Country of manufacture"
+msgstr "Pays de fabrication"
+
+#: canada-post-woocommerce-shipping.php:155
+msgid "Province of manufacture (Canadapost)"
+msgstr "Province de fabrication (Canadapost)"
+
+#: canada-post-woocommerce-shipping.php:156
+msgid "Province of manufacture (Required for country Canada)"
+msgstr "Province de fabrication (obligatoire pour le pays Canada)"
+
+#: canada-post-woocommerce-shipping.php:223
+#: includes/class-wf-shipping-canada-post.php:219
+msgid "Settings"
+msgstr "Paramètres"
+
+#: canada-post-woocommerce-shipping.php:224
+msgid "Documentation"
+msgstr "Documentation"
+
+#: canada-post-woocommerce-shipping.php:225
+msgid "Support"
+msgstr "Soutien"
+
+#: includes/class-ph-canada-post-account-registration.php:178
+msgid "Failed loading XML\n"
+msgstr "Echec du chargement du XML\n"
+
+#: includes/class-ph-canada-post-account-registration.php:245
+msgid "Could not request for getting the information since no token-id found."
+msgstr ""
+"Impossible d’obtenir une demande pour obtenir les informations car aucun "
+"identifiant de jeton n’a été trouvé."
+
+#: includes/class-ph-canada-post-deliver-to-post-office.php:49
+msgid "Post Office Delivery Location:"
+msgstr "Lieu de livraison du bureau de poste:"
+
+#: includes/class-ph-canada-post-deliver-to-post-office.php:70
+msgid "Select Deliver to Post Office"
+msgstr "Sélectionnez Envoyer au bureau de poste"
+
+#: includes/class-ph-canada-post-deliver-to-post-office.php:77
+#: includes/class-ph-canada-post-deliver-to-post-office.php:96
+msgid "Select Deliver To Post Office Location"
+msgstr "Sélectionnez Envoyer à un bureau de poste"
+
+#: includes/class-ph-canada-post-print-label-on-customer-account.php:31
+#: includes/class-wf-shipping-canada-post-admin.php:1589
+msgid "Print Return Label"
+msgstr "Imprimer étiquette de retour"
+
+#: includes/class-ph-canada-post-print-label-on-customer-account.php:33
+msgid "Shipment Id : "
+msgstr "ID d’expédition : "
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:4
+#: includes/class-wf-shipping-canada-post-admin.php:1441
+#: includes/class-wf-shipping-canada-post.php:111
+#: includes/class-wf-shipping-canada-post.php:620
+#: includes/class-wf-tracking-admin.php:199
+msgid "Canada Post"
+msgstr "Postes Canada"
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:239
+#: includes/class-wf-shipping-canada-post-admin-helper.php:555
+#: includes/class-wf-shipping-canada-post.php:1600
+#: includes/class-wf-shipping-canada-post.php:1838
+#: includes/class-wf-shipping-canada-post.php:1963
+#, php-format
+msgid "Product #%d is virtual. Skipping."
+msgstr "Le produit #%d est virtuel. Saut."
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:244
+#: includes/class-wf-shipping-canada-post-admin-helper.php:373
+#: includes/class-wf-shipping-canada-post.php:1613
+#: includes/class-wf-shipping-canada-post.php:1706
+#: includes/class-wf-shipping-canada-post.php:1968
+#, php-format
+msgid "Product #%d is missing weight. Aborting."
+msgstr "Le produit n #%d manque de poids. Abandonner."
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:349
+#: includes/class-wf-shipping-canada-post.php:1677
+msgid ""
+"Canada Post Error : Package maximum weight set to 0, It must be greater than "
+"0."
+msgstr ""
+"Erreur de Postes Canada: Le poids maximum du colis est défini sur 0. Il doit "
+"être supérieur à 0."
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:368
+#: includes/class-wf-shipping-canada-post.php:1693
+#, php-format
+msgid "Product #%d is missing virtual. Aborting."
+msgstr "Le produit n °% d est virtuel. Abandonner."
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:385
+#: includes/class-wf-shipping-canada-post-admin-helper.php:562
+#: includes/class-wf-shipping-canada-post.php:1713
+#: includes/class-wf-shipping-canada-post.php:1853
+msgid "Pre Packed product. Skipping the product "
+msgstr "Produit préemballé. Sauter le produit "
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:421
+#: includes/class-wf-shipping-canada-post.php:1737
+msgid "Package is too heavy. Splitting."
+msgstr "Le paquet est trop lourd. Scission."
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:590
+#, php-format
+msgid "Product #%d is missing dimensions. Aborting."
+msgstr "Le produit n #%d manque des dimensions. Abandonner."
+
+#: includes/class-wf-shipping-canada-post-admin-helper.php:605
+#, php-format
+msgid ""
+"UNPACKED: Please configure BOX dimension to fit the product with Length: %s ,"
+"Width: %s ,Height: %s and Weight: %s .<br>"
+msgstr ""
+"UNPACKED: Veuillez configurer les dimensions de BOX pour adapter le produit "
+"à Longueur: %s, Largeur: %s, Hauteur: %s et Poids: %s. <br>"
+
+#: includes/class-wf-shipping-canada-post-admin.php:368
+msgid ""
+"Check this if the item comes in boxes. It will consider as a separate "
+"package and ship in its own box."
+msgstr ""
+"Cochez cette option si l’article est livré dans des boîtes. Il sera "
+"considéré comme un paquet séparé et expédié dans sa propre boîte."
+
+#: includes/class-wf-shipping-canada-post-admin.php:1479
+#, php-format
+msgid "Canada Post Transmitting Error :%s"
+msgstr "Erreur de transmission de Postes Canada: %s"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1487
+#, php-format
+msgid ""
+"Canada Post Fetching Manifest failed, Please click on Fetch Manifest :%s"
+msgstr ""
+"Échec du manifeste de récupération du courrier de Postes Canada. Veuillez "
+"cliquer sur Extraire le manifeste: %s"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1491
+#, php-format
+msgid "Canada Post Fetching Manifest Error:%s"
+msgstr "Erreur manifeste de recherche dans Postes Canada: %s"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1497
+#, php-format
+msgid "Canada Post Create Shipment Error:%s"
+msgstr "Erreur d’envoi dans Postes Canada: %s"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1502
+msgid "All fetching Manifest not completed, Please click on Fetch Manifest."
+msgstr ""
+"Tous les manifestes non complétés, veuillez cliquer sur Extraire le "
+"manifeste."
+
+#: includes/class-wf-shipping-canada-post-admin.php:1506
+#, php-format
+msgid "Void Shipment Error: %s"
+msgstr "Annulation de l’envoi: %s"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1510
+#, php-format
+msgid "Print label Error: %s"
+msgstr "Erreur d’impression d’étiquette: %s"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1554
+msgid "Print Label"
+msgstr "Imprimer l’étiquette"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1561
+msgid "Commercial Invoice"
+msgstr "Facture commerciale"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1569
+msgid "Void Shipment"
+msgstr "Envoi nul"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1575
+msgid "Request refund Shipment"
+msgstr "Demander un remboursement"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1575
+msgid "Refund Shipment"
+msgstr "Expédition de remboursement"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1583
+msgid "Create Return Shipment"
+msgstr "Créer un retour"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1599
+msgid "Clear History"
+msgstr "Histoire claire"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1610
+msgid "Print Manifest"
+msgstr "Manifeste d’impression"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1617
+#: includes/class-wf-shipping-canada-post-admin.php:1627
+msgid "Fetch Manifest"
+msgstr "Chercher le manifeste"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1621
+msgid "Transmit Shipment"
+msgstr "Transmettre l’envoi"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1640
+msgid "Package(s)"
+msgstr "Paquet(s)"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1644
+msgid "Box Name"
+msgstr "Nom de la boîte"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1646
+msgid "Wt."
+msgstr "Poids."
+
+#: includes/class-wf-shipping-canada-post-admin.php:1647
+msgid "L"
+msgstr "L"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1648
+msgid "W"
+msgstr "W"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1649
+msgid "H"
+msgstr "H"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1669
+#: includes/class-wf-shipping-canada-post-admin.php:1674
+msgid "Regenerate all the packages"
+msgstr "Régénérez tous les paquets"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1669
+#: includes/class-wf-shipping-canada-post-admin.php:1674
+msgid "Generate Packages"
+msgstr "Générer des paquets"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1684
+msgid "Calculate the Shipping Cost."
+msgstr "Calculez le coût d’expédition."
+
+#: includes/class-wf-shipping-canada-post-admin.php:1684
+msgid "Calculate Cost"
+msgstr "Calculer le coût"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1703
+msgid "Create Shipment"
+msgstr "Créer un envoi"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1730
+#: includes/class-wf-shipping-canada-post.php:241
+msgid "Service Name"
+msgstr "Nom du service"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1731
+msgid "Rates"
+msgstr "Les taux"
+
+#: includes/class-wf-shipping-canada-post-admin.php:1809
+msgid "Canada Post - No Shippable product found."
+msgstr "Postes Canada - Aucun produit pouvant être expédié trouvé."
+
+#: includes/class-wf-shipping-canada-post-tracking.php:48
+#: includes/class-wf-shipping-canada-post-tracking.php:83
+#: includes/class-wf-shipping-canada-post-tracking.php:86
+msgid "Canada Post Shipment Tracking"
+msgstr "Suivi des envois de Postes Canada"
+
+#: includes/class-wf-shipping-canada-post-tracking.php:53
+#: includes/class-wf-shipping-canada-post-tracking.php:94
+#: includes/class-wf-shipping-canada-post-tracking.php:99
+msgid "Shipment #:"
+msgstr "Expédition #:"
+
+#: includes/class-wf-shipping-canada-post-tracking.php:53
+msgid "Follow link for detailed status"
+msgstr "Suivez le lien pour le statut détaillé"
+
+#: includes/class-wf-shipping-canada-post-tracking.php:54
+#: includes/class-wf-shipping-canada-post-tracking.php:95
+#: includes/class-wf-shipping-canada-post-tracking.php:100
+msgid "Tracking #:"
+msgstr "Suivi #:"
+
+#: includes/class-wf-shipping-canada-post-tracking.php:55
+msgid "Status:"
+msgstr "Statut:"
+
+#: includes/class-wf-shipping-canada-post-tracking.php:96
+#: includes/class-wf-shipping-canada-post-tracking.php:101
+msgid "Tracking link for detailed status:"
+msgstr "Lien de suivi pour le statut détaillé:"
+
+#: includes/class-wf-shipping-canada-post.php:83
+msgid "Regular Parcel"
+msgstr "Colis régulier"
+
+#: includes/class-wf-shipping-canada-post.php:84
+msgid "Expedited Parcel"
+msgstr "Colis expédiés"
+
+#: includes/class-wf-shipping-canada-post.php:85
+msgid "Xpresspost"
+msgstr "Xpresspost"
+
+#: includes/class-wf-shipping-canada-post.php:86
+msgid "Priority"
+msgstr "Priority"
+
+#: includes/class-wf-shipping-canada-post.php:87
+msgid "Xpresspost Certified"
+msgstr "Xpresspost Certified"
+
+#: includes/class-wf-shipping-canada-post.php:88
+msgid "Expedited Parcel USA"
+msgstr "Expedited Parcel USA"
+
+#: includes/class-wf-shipping-canada-post.php:89
+msgid "Tracked Packet USA"
+msgstr "Tracked Packet USA"
+
+#: includes/class-wf-shipping-canada-post.php:90
+#: includes/class-wf-shipping-canada-post.php:96
+msgid "Tracked Packet USA (LVM)"
+msgstr "Tracked Packet USA (LVM)"
+
+#: includes/class-wf-shipping-canada-post.php:91
+msgid "Priority Worldwide Envelope USA"
+msgstr "Priority Worldwide Envelope USA"
+
+#: includes/class-wf-shipping-canada-post.php:92
+msgid "Priority Worldwide pak USA"
+msgstr "Priority Worldwide pak USA"
+
+#: includes/class-wf-shipping-canada-post.php:93
+msgid "Priority Worldwide Parcel USA"
+msgstr "Priority Worldwide Parcel USA"
+
+#: includes/class-wf-shipping-canada-post.php:94
+msgid "Small Packet USA Air"
+msgstr "Small Packet USA Air"
+
+#: includes/class-wf-shipping-canada-post.php:95
+msgid "Small Packet USA Air (LVM)"
+msgstr "Small Packet USA Air (LVM)"
+
+#: includes/class-wf-shipping-canada-post.php:97
+msgid "Small Packet USA Surface"
+msgstr "Small Packet USA Surface"
+
+#: includes/class-wf-shipping-canada-post.php:98
+msgid "Xpresspost USA"
+msgstr "Xpresspost USA"
+
+#: includes/class-wf-shipping-canada-post.php:99
+msgid "Xpresspost International"
+msgstr "Xpresspost International"
+
+#: includes/class-wf-shipping-canada-post.php:100
+msgid "International Tracked Packet"
+msgstr "International Tracked Packet"
+
+#: includes/class-wf-shipping-canada-post.php:101
+msgid "International Parcel Air"
+msgstr "International Parcel Air"
+
+#: includes/class-wf-shipping-canada-post.php:102
+msgid "International Parcel Surface"
+msgstr "International Parcel Surface"
+
+#: includes/class-wf-shipping-canada-post.php:103
+msgid "Priority Worldwide Envelope International"
+msgstr "Priority Worldwide Envelope International"
+
+#: includes/class-wf-shipping-canada-post.php:104
+msgid "Priority Worldwide pak International"
+msgstr "Priority Worldwide pak International"
+
+#: includes/class-wf-shipping-canada-post.php:105
+msgid "Priority Worldwide parcel International"
+msgstr "Priority Worldwide parcel International"
+
+#: includes/class-wf-shipping-canada-post.php:106
+msgid "Small Packet International Air"
+msgstr "Small Packet International Air"
+
+#: includes/class-wf-shipping-canada-post.php:107
+msgid "Small Packet International Surface"
+msgstr "Small Packet International Surface"
+
+#: includes/class-wf-shipping-canada-post.php:112
+msgid ""
+"The ultimate Canada Post WooCommerce Shipping plugin. Real time shipping "
+"rates, Shipment Creation, Label and Invoice/Manifest Printing."
+msgstr ""
+"L’ultime plug-in WooCommerce Shipping de Postes Canada. Tarifs d’expédition "
+"en temps réel, création d’envois, impression d’étiquettes et de factures / "
+"manifestes."
+
+#: includes/class-wf-shipping-canada-post.php:201
+msgid ""
+"Please provide Conversion rate in the settings as Canada Post requires the "
+"currency in Canadian Dollars."
+msgstr ""
+"Veuillez indiquer le taux de conversion dans les paramètres, car Postes "
+"Canada exige la devise en dollars canadiens."
+
+#: includes/class-wf-shipping-canada-post.php:207
+msgid "Canada Post requires that the base country/region is set to Canada."
+msgstr ""
+"Postes Canada exige que le pays / région de base soit défini au Canada."
+
+#: includes/class-wf-shipping-canada-post.php:212
+msgid "Canada Post is enabled, but the origin postcode has not been set."
+msgstr ""
+"Postes Canada est activée, mais le code postal d’origine n’a pas été défini."
+
+#: includes/class-wf-shipping-canada-post.php:236
+msgid "Services"
+msgstr "Prestations de service"
+
+#: includes/class-wf-shipping-canada-post.php:240
+msgid "Service"
+msgstr "Un service"
+
+#: includes/class-wf-shipping-canada-post.php:242
+#: includes/class-wf-shipping-canada-post.php:243
+msgid "Enabled"
+msgstr "Activée"
+
+#: includes/class-wf-shipping-canada-post.php:244
+#, php-format
+msgid "Handling Charge(%s)"
+msgstr "Les frais de manutention(%s)"
+
+#: includes/class-wf-shipping-canada-post.php:244
+msgid ""
+"Please provide an amount you would like to add to the shipping rates. For "
+"providing discount use negative sign (-) ex: -25."
+msgstr ""
+"Veuillez indiquer le montant que vous souhaitez ajouter aux tarifs "
+"d’expédition. Pour obtenir une remise, utilisez le signe négatif (-) ex: -25."
+
+#: includes/class-wf-shipping-canada-post.php:246
+msgid "Handling Charge(%)"
+msgstr "Frais de manutention(%)"
+
+#: includes/class-wf-shipping-canada-post.php:246
+msgid ""
+"Please provide a percentage you would like to add to the shipping rates. For "
+"providing discount use negative sign (-) ex: -3."
+msgstr ""
+"Veuillez indiquer le pourcentage que vous souhaitez ajouter aux tarifs "
+"d’expédition. Pour obtenir une remise, utilisez le signe négatif (-) ex: -3."
+
+#: includes/class-wf-shipping-canada-post.php:318
+msgid "Box Sizes"
+msgstr "Tailles de boîte"
+
+#: includes/class-wf-shipping-canada-post.php:350
+msgid "Box name"
+msgstr "Nom de la boîte"
+
+#: includes/class-wf-shipping-canada-post.php:351
+msgid "Outer Length"
+msgstr "Longueur extérieure"
+
+#: includes/class-wf-shipping-canada-post.php:352
+msgid "Box length."
+msgstr "Longueur de la boîte."
+
+#: includes/class-wf-shipping-canada-post.php:354
+msgid "Outer Width"
+msgstr "Largeur extérieure"
+
+#: includes/class-wf-shipping-canada-post.php:355
+msgid "Box width."
+msgstr "Largeur de la boîte."
+
+#: includes/class-wf-shipping-canada-post.php:357
+msgid "Outer Height"
+msgstr "Hauteur extérieure"
+
+#: includes/class-wf-shipping-canada-post.php:358
+msgid "Box height."
+msgstr "Hauteur de la boîte."
+
+#: includes/class-wf-shipping-canada-post.php:360
+msgid "Inner Length"
+msgstr "Longueur intérieure"
+
+#: includes/class-wf-shipping-canada-post.php:361
+msgid "Inner Length = Outer Length - filler length."
+msgstr "Longueur intérieure = longueur extérieure - longueur de remplissage."
+
+#: includes/class-wf-shipping-canada-post.php:363
+msgid "Inner Width"
+msgstr "Largeur intérieure"
+
+#: includes/class-wf-shipping-canada-post.php:364
+msgid "Inner width = Outer width - filler width."
+msgstr "Largeur intérieure = largeur extérieure - largeur de remplissage."
+
+#: includes/class-wf-shipping-canada-post.php:366
+msgid "Inner Height"
+msgstr "Hauteur intérieure"
+
+#: includes/class-wf-shipping-canada-post.php:367
+msgid "Inner height = Outer height - filler height."
+msgstr "Hauteur intérieure = hauteur extérieure - hauteur de remplissage."
+
+#: includes/class-wf-shipping-canada-post.php:369
+msgid "Box Weight"
+msgstr "Poids de la boîte"
+
+#: includes/class-wf-shipping-canada-post.php:370
+msgid ""
+"Weight of the box. This weight will be added the product(s) weight to "
+"calculate the total weight"
+msgstr ""
+"Poids de la boîte. Ce poids sera ajouté au poids du (des) produit (s) pour "
+"calculer le poids total"
+
+#: includes/class-wf-shipping-canada-post.php:372
+msgid "Max Weight"
+msgstr "Poids maximum"
+
+#: includes/class-wf-shipping-canada-post.php:373
+msgid "Maximum weight allowed inside this box."
+msgstr "Poids maximum autorisé à l’intérieur de cette case."
+
+#: includes/class-wf-shipping-canada-post.php:380
+msgid "Add Box"
+msgstr "Ajouter une boîte"
+
+#: includes/class-wf-shipping-canada-post.php:381
+msgid "Remove selected box(es)"
+msgstr "Supprimer la ou les boîtes sélectionnées"
+
+#: includes/class-wf-shipping-canada-post.php:384
+msgid ""
+"Please fill the Item dimensions and weight correctly as the Items will be "
+"packed inside the box based on dimensions and volume. Canada Post will use "
+"Outer dimensions, whereas inner dimensions will be used to determine the "
+"right box. Items not fitting into boxes will be packed individually."
+msgstr ""
+"Veuillez remplir correctement les dimensions et le poids des articles, car "
+"ceux-ci seront emballés dans la boîte en fonction des dimensions et du "
+"volume. Postes Canada utilisera les dimensions extérieures, tandis que les "
+"dimensions intérieures seront utilisées pour déterminer la bonne case. Les "
+"articles ne rentrant pas dans des boîtes seront emballés individuellement."
+
+#: includes/class-wf-shipping-canada-post.php:548
+msgid "Resync Canada Post Account"
+msgstr "Resync compte de Postes Canada"
+
+#: includes/class-wf-shipping-canada-post.php:552
+msgid "Canada Post Account"
+msgstr "Compte de Postes Canada"
+
+#: includes/class-wf-shipping-canada-post.php:557
+msgid "Registration"
+msgstr "Enregistrement"
+
+#: includes/class-wf-shipping-canada-post.php:609
+msgid "Realtime Rates"
+msgstr "Tarifs en temps réel"
+
+#: includes/class-wf-shipping-canada-post.php:611
+#: includes/class-wf-shipping-canada-post.php:625
+#: includes/class-wf-shipping-canada-post.php:996
+#: includes/class-wf-shipping-canada-post.php:1010
+#: includes/class-wf-shipping-canada-post.php:1018
+#: includes/class-wf-shipping-canada-post.php:1026
+msgid "Enable"
+msgstr "Activer"
+
+#: includes/class-wf-shipping-canada-post.php:613
+msgid "Enable realtime rates on Cart/Checkout page."
+msgstr "Activer les tarifs en temps réel sur la page Panier / Paiement."
+
+#: includes/class-wf-shipping-canada-post.php:617
+msgid "Method Title"
+msgstr "Titre de la méthode"
+
+#: includes/class-wf-shipping-canada-post.php:619
+msgid "This controls the title which the user sees during checkout."
+msgstr "Ceci contrôle le titre que l’utilisateur voit lors de la commande."
+
+#: includes/class-wf-shipping-canada-post.php:624
+msgid "Debug Mode"
+msgstr "Mode débogage"
+
+#: includes/class-wf-shipping-canada-post.php:628
+msgid "Enable debug mode to show debugging information on the cart/checkout."
+msgstr ""
+"Activez le mode débogage pour afficher les informations de débogage sur le "
+"panier / la caisse."
+
+#: includes/class-wf-shipping-canada-post.php:632
+msgid "Method Availability"
+msgstr "Méthode Disponibilité"
+
+#: includes/class-wf-shipping-canada-post.php:637
+msgid "All Countries"
+msgstr "Tous les pays"
+
+#: includes/class-wf-shipping-canada-post.php:638
+#: includes/class-wf-shipping-canada-post.php:643
+msgid "Specific Countries"
+msgstr "Pays spécifiques"
+
+#: includes/class-wf-shipping-canada-post.php:651
+msgid "Generic API Settings"
+msgstr "Paramètres génériques de l’API"
+
+#: includes/class-wf-shipping-canada-post.php:653
+msgid ""
+"Obtain Canada Post account credentials by registering on Canada Post website."
+msgstr ""
+"Obtenez les informations d’identification du compte de Postes Canada en vous "
+"inscrivant sur le site Web de Postes Canada."
+
+#: includes/class-wf-shipping-canada-post.php:660
+msgid "API Mode"
+msgstr "Mode API"
+
+#: includes/class-wf-shipping-canada-post.php:665
+msgid "Live"
+msgstr "Vivre"
+
+#: includes/class-wf-shipping-canada-post.php:666
+msgid "Test"
+msgstr "Tester"
+
+#: includes/class-wf-shipping-canada-post.php:668
+msgid ""
+"Set as Test to switch to Canada Post api test servers. Transaction will be "
+"treated as sample transactions by Canada Post."
+msgstr ""
+"Définir comme test pour passer aux serveurs de test API de Postes Canada. La "
+"transaction sera traitée comme un échantillon de transaction par Postes "
+"Canada."
+
+#: includes/class-wf-shipping-canada-post.php:684
+msgid "Merchant User Name"
+msgstr "Nom d’utilisateur du commerçant"
+
+#: includes/class-wf-shipping-canada-post.php:686
+msgid "Canada Post API Merchant user name."
+msgstr "Nom d’utilisateur du marchand API de Postes Canada."
+
+#: includes/class-wf-shipping-canada-post.php:698
+msgid "Customer Number"
+msgstr "Numéro de client"
+
+#: includes/class-wf-shipping-canada-post.php:700
+msgid "Canada Post API Customer number."
+msgstr "Numéro de client API de Postes Canada."
+
+#: includes/class-wf-shipping-canada-post.php:705
+msgid "Contract Number"
+msgstr "Numéro de contrat"
+
+#: includes/class-wf-shipping-canada-post.php:707
+msgid "Canada POST API Contract Number (only for Contract service)."
+msgstr ""
+"Numéro de contrat API de Postes Canada (uniquement pour le service "
+"contractuel)."
+
+#: includes/class-wf-shipping-canada-post.php:712
+msgid "Payment Method"
+msgstr "Mode de paiement"
+
+#: includes/class-wf-shipping-canada-post.php:717
+msgid "Account"
+msgstr "Compte"
+
+#: includes/class-wf-shipping-canada-post.php:718
+msgid "Credit Card"
+msgstr "Carte de crédit"
+
+#: includes/class-wf-shipping-canada-post.php:724
+msgid "Origin Postcode"
+msgstr "Code postal d’origine"
+
+#: includes/class-wf-shipping-canada-post.php:726
+msgid "Enter the postcode for the <strong>sender</strong>."
+msgstr "Entrez le code postal de <strong> l’expéditeur </strong>."
+
+#: includes/class-wf-shipping-canada-post.php:734
+msgid "Canada Post Legacy Credentials"
+msgstr "Titres de compétence hérités de Postes Canada"
+
+#: includes/class-wf-shipping-canada-post.php:737
+msgid ""
+"Merchant Username & Password used to Print Shipping Labels upto v.2.1.0 "
+"(will be discontinued later)"
+msgstr ""
+"Nom d’utilisateur et mot de passe du commerçant utilisés pour imprimer les "
+"étiquettes d’expédition jusqu’à la version 2.1.0 (seront supprimés "
+"ultérieurement)"
+
+#: includes/class-wf-shipping-canada-post.php:740
+msgid "Legacy Merchant User Name"
+msgstr "Ancien nom d’utilisateur du commerçant"
+
+#: includes/class-wf-shipping-canada-post.php:743
+msgid ""
+"Merchant User Name used with Canada Post Shipping plugin, up to v.2.1.0."
+msgstr ""
+"Nom d’utilisateur du commerçant utilisé avec le plugin Expédition de Postes "
+"Canada, jusqu’à la version 2.1.0."
+
+#: includes/class-wf-shipping-canada-post.php:747
+msgid "Legacy Merchant Password"
+msgstr "Legacy Merchant Password"
+
+#: includes/class-wf-shipping-canada-post.php:750
+msgid "Merchant Password used with Canada Post Shipping plugin, up to v.2.1.0."
+msgstr ""
+"Mot de passe du commerçant utilisé avec le plugin Expédition de Postes "
+"Canada, jusqu’à la version 2.1.0."
+
+#: includes/class-wf-shipping-canada-post.php:755
+msgid "Services and Packaging"
+msgstr "Services et emballages"
+
+#: includes/class-wf-shipping-canada-post.php:761
+msgid "Parcel Packing Method"
+msgstr "Méthode d’emballage des colis"
+
+#: includes/class-wf-shipping-canada-post.php:766
+msgid "Default: Pack items individually"
+msgstr "Par défaut: emballer les éléments individuellement"
+
+#: includes/class-wf-shipping-canada-post.php:767
+msgid "Weight of all items"
+msgstr "Poids de tous les articles"
+
+#: includes/class-wf-shipping-canada-post.php:768
+msgid "Recommended: Pack into boxes with weights and dimensions"
+msgstr "Recommandé: Emballer dans des boîtes avec poids et dimensions"
+
+#: includes/class-wf-shipping-canada-post.php:772
+msgid "Maximum Weight"
+msgstr "Poids maximum"
+
+#: includes/class-wf-shipping-canada-post.php:775
+msgid "Maximum weight per package. Default - 30."
+msgstr "Poids maximum par colis. Par défaut - 30."
+
+#: includes/class-wf-shipping-canada-post.php:786
+msgid "Rate Settings"
+msgstr "Paramètres de taux"
+
+#: includes/class-wf-shipping-canada-post.php:790
+msgid "Offer Rates"
+msgstr "Tarifs de l’offre"
+
+#: includes/class-wf-shipping-canada-post.php:795
+msgid "Offer the customer all returned rates"
+msgstr "Offrir au client tous les tarifs retournés"
+
+#: includes/class-wf-shipping-canada-post.php:796
+msgid "Offer the customer the cheapest rate only, anonymously"
+msgstr "Offrir au client uniquement le tarif le moins cher, de manière anonyme"
+
+#: includes/class-wf-shipping-canada-post.php:801
+msgid "Lettermail Rates"
+msgstr "Tarifs Poste-lettres"
+
+#: includes/class-wf-shipping-canada-post.php:806
+msgid ""
+"Lettermail rates are defined in the plugin and not part of the Canada Post "
+"API. Printing Label and Invoice not possible for Lettermail"
+msgstr ""
+"Les tarifs Poste-courrier sont définis dans le plug-in et ne font pas partie "
+"de l’API de Postes Canada. L’impression d’étiquettes et de factures n’est "
+"pas possible pour le courrier-courrier"
+
+#: includes/class-wf-shipping-canada-post.php:808
+msgid "Standard Lettermail"
+msgstr "Poste aux lettres standard"
+
+#: includes/class-wf-shipping-canada-post.php:809
+msgid "Registered Lettermail"
+msgstr "Poste-lettres enregistrée"
+
+#: includes/class-wf-shipping-canada-post.php:815
+msgid "Lettermail Packing Method"
+msgstr "Méthode d’emballage du courrier"
+
+#: includes/class-wf-shipping-canada-post.php:820
+msgid "Default: Allow Multiple Packages"
+msgstr "Par défaut: autoriser plusieurs packages"
+
+#: includes/class-wf-shipping-canada-post.php:821
+msgid "Pack all items into single package"
+msgstr "Emballez tous les articles dans un seul paquet"
+
+#: includes/class-wf-shipping-canada-post.php:827
+msgid "Additional Options"
+msgstr "Options additionelles"
+
+#: includes/class-wf-shipping-canada-post.php:833
+msgid "Coverage"
+msgstr "Couverture"
+
+#: includes/class-wf-shipping-canada-post.php:834
+msgid "Signature"
+msgstr "Signature"
+
+#: includes/class-wf-shipping-canada-post.php:835
+#: includes/class-xa-admin-options-canada-post.php:30
+msgid "Age proof Required - 18"
+msgstr "Preuve d’âge requise - 18"
+
+#: includes/class-wf-shipping-canada-post.php:836
+#: includes/class-xa-admin-options-canada-post.php:31
+msgid "Age proof Required - 19"
+msgstr "Preuve d’âge requise - 19"
+
+#: includes/class-wf-shipping-canada-post.php:837
+msgid "Do not safe drop"
+msgstr "Ne laissez pas tomber en toute sécurité"
+
+#: includes/class-wf-shipping-canada-post.php:838
+msgid "Deliver to Post Office"
+msgstr "Livrer au bureau de poste"
+
+#: includes/class-wf-shipping-canada-post.php:840
+msgid "Additional options affect all rates."
+msgstr "Des options supplémentaires affectent tous les tarifs."
+
+#: includes/class-wf-shipping-canada-post.php:844
+msgid "D2PO Max Limit"
+msgstr "D2PO Max Limit"
+
+#: includes/class-wf-shipping-canada-post.php:846
+msgid ""
+"Limit the Number of Delivery to Post Office Option shown on checkout page."
+msgstr ""
+"Limitez le nombre d’envoi au bureau de poste indiqué sur la page de paiement."
+
+#: includes/class-wf-shipping-canada-post.php:850
+msgid "Delivery Time"
+msgstr "Heure de livraison"
+
+#: includes/class-wf-shipping-canada-post.php:851
+msgid "Show estimated delivery time next to rate name."
+msgstr "Afficher le délai de livraison estimé à côté du nom du tarif."
+
+#: includes/class-wf-shipping-canada-post.php:854
+msgid "Rates will be labelled, for example, Rate Name - approx. 2 days."
+msgstr "Les taux seront étiquetés, par exemple, Nom du taux - env. 2 jours."
+
+#: includes/class-wf-shipping-canada-post.php:859
+msgid "Delivery Delay"
+msgstr "Délai de livraison"
+
+#: includes/class-wf-shipping-canada-post.php:862
+msgid ""
+"If showing delivery time, allow for a delay. e.g. a delay of 1 day for a "
+"method which ships in 2 days would be labelled: approx. 2-3 days"
+msgstr ""
+"Si vous indiquez l’heure de livraison, prévoyez un délai. par exemple. un "
+"délai de 1 jour pour une méthode expédiée en 2 jours serait étiqueté: env. "
+"2-3 jours"
+
+#: includes/class-wf-shipping-canada-post.php:866
+msgid "Quote Type"
+msgstr "Type de devis"
+
+#: includes/class-wf-shipping-canada-post.php:870
+msgid "Commercial"
+msgstr "Commercial"
+
+#: includes/class-wf-shipping-canada-post.php:871
+msgid "Counter"
+msgstr "Compteur"
+
+#: includes/class-wf-shipping-canada-post.php:873
+msgid "Commercial: Discounted rates & Counter: Regular rates"
+msgstr "Commercial: Tarifs réduits et compteurs: Tarifs réguliers"
+
+#: includes/class-wf-shipping-canada-post.php:877
+msgid "Rate Cost"
+msgstr "Taux de coût"
+
+#: includes/class-wf-shipping-canada-post.php:881
+msgid "Due"
+msgstr "Dû"
+
+#: includes/class-wf-shipping-canada-post.php:882
+msgid "Base"
+msgstr "Base"
+
+#: includes/class-wf-shipping-canada-post.php:884
+msgid ""
+"Due: Total cost of the shipment including the options, surcharges, discounts "
+"and taxes. & Base: Base cost of the shipment before taxes"
+msgstr ""
+"Due: Coût total de l’expédition, y compris les options, les suppléments, les "
+"rabais et les taxes. & Base: Coût de base de l’envoi avant taxes"
+
+#: includes/class-wf-shipping-canada-post.php:888
+msgid "Conversion Rate"
+msgstr "Taux de conversion"
+
+#: includes/class-wf-shipping-canada-post.php:889
+msgid "Please provide the conversion rate from CAD to base currency."
+msgstr "Veuillez indiquer le taux de conversion de CAD en devise de base."
+
+#: includes/class-wf-shipping-canada-post.php:891
+msgid "ex: Enter CAD to USD conversion rate 0.82 if your base currency is USD."
+msgstr ""
+"ex: entrez un taux de conversion de 0,82 CAD en USD si votre devise de base "
+"est USD."
+
+#: includes/class-wf-shipping-canada-post.php:896
+msgid "Fallback"
+msgstr "Se retirer"
+
+#: includes/class-wf-shipping-canada-post.php:898
+msgid ""
+"If Canada Post returns no matching rates, offer this amount for shipping so "
+"that the user can still checkout. Leave blank to disable."
+msgstr ""
+"Si Postes Canada ne renvoie aucun tarif correspondant, proposez ce montant à "
+"l’expédition de sorte que l’utilisateur puisse toujours passer à la caisse. "
+"Laisser en blanc pour désactiver."
+
+#: includes/class-wf-shipping-canada-post.php:904
+msgid "Label Printing Settings"
+msgstr "Paramètres d’impression d’étiquettes"
+
+#: includes/class-wf-shipping-canada-post.php:908
+msgid "Label Print Size"
+msgstr "Taille d’impression d’étiquette"
+
+#: includes/class-wf-shipping-canada-post.php:913
+msgid "8.5x11"
+msgstr "8.5x11"
+
+#: includes/class-wf-shipping-canada-post.php:914
+msgid "4x6 (Only for contract users)"
+msgstr "4x6 (uniquement pour les utilisateurs sous contrat)"
+
+#: includes/class-wf-shipping-canada-post.php:918
+msgid "Default Shipping Canada"
+msgstr "Expédition par défaut au Canada"
+
+#: includes/class-wf-shipping-canada-post.php:921
+msgid ""
+"Default shipping method for Canada. Useful to generate label when users have "
+"selected free shipping."
+msgstr ""
+"Méthode d’expédition par défaut pour le Canada. Utile pour générer une "
+"étiquette lorsque les utilisateurs ont sélectionné la livraison gratuite."
+
+#: includes/class-wf-shipping-canada-post.php:925
+msgid "Default Shipping USA"
+msgstr "Expédition par défaut aux États-Unis"
+
+#: includes/class-wf-shipping-canada-post.php:928
+msgid ""
+"Default shipping method for USA. Useful to generate label when users have "
+"selected free shipping."
+msgstr ""
+"Méthode d’expédition par défaut pour les États-Unis. Utile pour générer une "
+"étiquette lorsque les utilisateurs ont sélectionné la livraison gratuite."
+
+#: includes/class-wf-shipping-canada-post.php:932
+msgid "Default Shipping International"
+msgstr "Expédition par défaut internationale"
+
+#: includes/class-wf-shipping-canada-post.php:935
+msgid ""
+"Default shipping method for International. Useful to generate label when "
+"users have selected free shipping."
+msgstr ""
+"Méthode d’expédition par défaut pour l’international. Utile pour générer une "
+"étiquette lorsque les utilisateurs ont sélectionné la livraison gratuite."
+
+#: includes/class-wf-shipping-canada-post.php:939
+msgid "Sender Name"
+msgstr "Nom de l’expéditeur"
+
+#: includes/class-wf-shipping-canada-post.php:941
+msgid "Person Name to be printed in the shipping label and invoice"
+msgstr ""
+"Nom de la personne à imprimer sur l’étiquette d’expédition et la facture"
+
+#: includes/class-wf-shipping-canada-post.php:946
+msgid "Sender Company Name"
+msgstr "Nom de l’entreprise expéditeur"
+
+#: includes/class-wf-shipping-canada-post.php:948
+msgid ""
+"Company Name to be printed in the shipping label and invoice. If nothing "
+"provided '-' will be printed."
+msgstr ""
+"Nom de l’entreprise à imprimer sur l’étiquette d’expédition et sur la "
+"facture. Si rien n’est prévu, ‘-‘ sera imprimé."
+
+#: includes/class-wf-shipping-canada-post.php:953
+msgid "Sender Contact Phone"
+msgstr "Numéro de téléphone de l’expéditeur"
+
+#: includes/class-wf-shipping-canada-post.php:955
+msgid "Contact phone to be printed in the shipping label and invoice"
+msgstr ""
+"Le numéro de téléphone à imprimer sur l’étiquette d’expédition et la facture"
+
+#: includes/class-wf-shipping-canada-post.php:960
+msgid "Sender Email Id"
+msgstr "Identifiant email de l’expéditeur"
+
+#: includes/class-wf-shipping-canada-post.php:962
+msgid "Email address to send the shipping label."
+msgstr "Adresse e-mail pour envoyer l’étiquette d’expédition."
+
+#: includes/class-wf-shipping-canada-post.php:966
+msgid "Sender Address Line1"
+msgstr "Adresse de l’expéditeur Ligne1"
+
+#: includes/class-wf-shipping-canada-post.php:968
+msgid "Address line1 to be printed in the shipping label and invoice"
+msgstr "Adresse ligne1 à imprimer sur l’étiquette d’expédition et la facture"
+
+#: includes/class-wf-shipping-canada-post.php:973
+msgid "Sender City"
+msgstr "Ville de l’expéditeur"
+
+#: includes/class-wf-shipping-canada-post.php:975
+msgid "City to be printed in the shipping label and invoice"
+msgstr "Ville à imprimer sur l’étiquette d’expédition et la facture"
+
+#: includes/class-wf-shipping-canada-post.php:980
+msgid "Sender State Code"
+msgstr "Code d’état de l’expéditeur"
+
+#: includes/class-wf-shipping-canada-post.php:982
+msgid "State to be printed in the shipping label and invoice"
+msgstr "Etat à imprimer sur l’étiquette d’expédition et la facture"
+
+#: includes/class-wf-shipping-canada-post.php:989
+msgid "Create Return Label Automatically"
+msgstr "Créer une étiquette de retour automatiquement"
+
+#: includes/class-wf-shipping-canada-post.php:991
+msgid "Create Return Label Automatically at the time of Shipment Creation."
+msgstr ""
+"Créer une étiquette de retour automatiquement au moment de la création de "
+"l’envoi."
+
+#: includes/class-wf-shipping-canada-post.php:995
+msgid "Pickup"
+msgstr "Ramasser"
+
+#: includes/class-wf-shipping-canada-post.php:999
+msgid ""
+"Disable this if you deposit your items at a Post Office or other Canada Post "
+"facility"
+msgstr ""
+"Désactivez cette option si vous déposez vos articles dans un bureau de poste "
+"ou dans un autre établissement de Postes Canada"
+
+#: includes/class-wf-shipping-canada-post.php:1003
+msgid "Pickup Point Id"
+msgstr "Identifiant du point de départ"
+
+#: includes/class-wf-shipping-canada-post.php:1005
+msgid "This is required if disabled the pickup"
+msgstr "Ceci est requis si le ramassage est désactivé"
+
+#: includes/class-wf-shipping-canada-post.php:1009
+msgid "Manual Label Printing"
+msgstr "Impression manuelle d’étiquettes"
+
+#: includes/class-wf-shipping-canada-post.php:1013
+msgid ""
+"Enable: option inside the order to capture total weight and dimensions of "
+"package manually for printing label. Disable: plugin automatically "
+"calculates the weight & dimensions as per the settings"
+msgstr ""
+"Activer: option dans la commande pour saisir manuellement le poids total et "
+"les dimensions du colis pour l’impression d’étiquettes. Désactiver: le "
+"plugin calcule automatiquement le poids et les dimensions selon les "
+"paramètres"
+
+#: includes/class-wf-shipping-canada-post.php:1017
+msgid "Shipment Tracking"
+msgstr "Suivi des expéditions"
+
+#: includes/class-wf-shipping-canada-post.php:1025
+msgid "Allow customer to Print Return Label from his My account->Order Page"
+msgstr ""
+"Autoriser le client à imprimer une étiquette de retour depuis son compte -> "
+"Page de commande"
+
+#: includes/class-wf-shipping-canada-post.php:1029
+msgid ""
+"A button will be available for downloading the return label and printing on "
+"customer Myaccount Page."
+msgstr ""
+"Un bouton sera disponible pour télécharger l’étiquette de retour et "
+"l’impression sur la page Mon compte du client."
+
+#: includes/class-wf-shipping-canada-post.php:1033
+msgid "Send Shipping Label via email"
+msgstr "Envoyer une étiquette d’expédition par courrier électronique"
+
+#: includes/class-wf-shipping-canada-post.php:1036
+msgid ""
+"Send label to the selected recipients when the label is printed for the "
+"first time by Store Owner."
+msgstr ""
+"Envoyez l’étiquette aux destinataires sélectionnés lors de la première "
+"impression de l’étiquette par le propriétaire du magasin."
+
+#: includes/class-wf-shipping-canada-post.php:1044
+msgid "Email Subject"
+msgstr "Sujet du courriel"
+
+#: includes/class-wf-shipping-canada-post.php:1046
+msgid "Subject of email for Shipping Label."
+msgstr "Objet de l’email pour l’étiquette d’expédition."
+
+#: includes/class-wf-shipping-canada-post.php:1053
+msgid "Content of Email With Label"
+msgstr "Contenu du courrier électronique avec étiquette"
+
+#: includes/class-wf-shipping-canada-post.php:1058
+msgid ""
+"Define your own email html here. <br />[ORDER_NO] - Get order number. <br /"
+">[ORDER_AMOUNT] - Order total Cost."
+msgstr ""
+"Définissez votre propre email html ici. <br /> [ORDER_NO] - Récupère le "
+"numéro de commande. <br /> [ORDER_AMOUNT] - Coût total de la commande."
+
+#: includes/class-wf-shipping-canada-post.php:1103
+msgid "Canada Post: Using Fallback setting."
+msgstr "Postes Canada: utilisation du paramètre de repli."
+
+#: includes/class-wf-shipping-canada-post.php:1247
+#, php-format
+msgid "%s - %s "
+msgstr "%s - %s "
+
+#: includes/class-wf-shipping-canada-post.php:1249
+#, php-format
+msgid " %s"
+msgstr " %s"
+
+#: includes/class-wf-shipping-canada-post.php:1344
+msgid "Product # is missing dimensions! Using 1x1x1."
+msgstr "Le produit n ° manque des dimensions! Utiliser 1x1x1."
+
+#: includes/class-wf-shipping-canada-post.php:1427
+msgid "Lettermail&trade;"
+msgstr "Poste-lettres&trade;"
+
+#: includes/class-wf-shipping-canada-post.php:1427
+msgid "Registered"
+msgstr "Inscrit"
+
+#: includes/class-wf-shipping-canada-post.php:1493
+msgid "Est. Delivery"
+msgstr "Est. Livraison"
+
+#: includes/class-wf-shipping-canada-post.php:1509
+#: includes/class-wf-shipping-canada-post.php:1510
+msgid "Est delivery: "
+msgstr "Livraison Est: "
+
+#: includes/class-wf-shipping-canada-post.php:1608
+#: includes/class-wf-shipping-canada-post.php:1701
+#: includes/class-wf-shipping-canada-post.php:1846
+#, php-format
+msgid "Product #%d is Skipped"
+msgstr "Le produit #%d est ignoré"
+
+#: includes/class-wf-shipping-canada-post.php:1875
+msgid "Product # is missing dimensions. Aborting."
+msgstr "Le produit n ° manque des dimensions. Abandonner."
+
+#: includes/class-wf-tracking-admin.php:48
+msgid "Shipping Detail"
+msgstr "Détail d’expédition"
+
+#: includes/class-wf-tracking-admin.php:90
+msgid "Shipment ID"
+msgstr "ID d’expédition"
+
+#: includes/class-wf-tracking-admin.php:90
+msgid "Follow link for detailed status."
+msgstr "Suivez le lien pour le statut détaillé."
+
+#: includes/class-wf-tracking-admin.php:91
+msgid "Status"
+msgstr "Statut"
+
+#: includes/class-wf-tracking-admin.php:101
+msgid ""
+"Unable to update real time status at this point of time. Please follow the "
+"link on shipment id to check status."
+msgstr ""
+"Impossible de mettre à jour le statut en temps réel à ce moment. Veuillez "
+"suivre le lien sur l’identifiant de l’envoi pour vérifier l’état."
+
+#: includes/class-wf-tracking-admin.php:134
+msgid "Sorry, Unable to proceed."
+msgstr "Désolé, impossible de continuer."
+
+#: includes/class-wf-tracking-admin.php:137
+msgid ""
+"Unable to track the shipment. Please cross check shipment id or try after "
+"some time."
+msgstr ""
+"Impossible de suivre l’envoi. Veuillez vérifier l’identifiant de l’envoi ou "
+"essayer après un certain temps."
+
+#: includes/class-wf-tracking-admin.php:146
+msgid "Tracking is unset."
+msgstr "Le suivi n’est pas défini."
+
+#: includes/class-wf-tracking-admin.php:149
+msgid "Tracking Data is reset to default."
+msgstr "Les données de suivi sont réinitialisées."
+
+#: includes/class-wf-tracking-admin.php:196
+msgid "None"
+msgstr "Aucun"
+
+#: includes/class-wf-tracking-admin.php:203
+msgid "Enter Tracking IDs"
+msgstr "Entrer les identifiants de suivi"
+
+#: includes/class-wf-tracking-admin.php:204
+msgid "Comma separated, in case of multiple shipment ids for this order."
+msgstr ""
+"Séparation par des virgules, en cas d’identifiants d’envoi multiples pour "
+"cette commande."
+
+#: includes/class-wf-tracking-admin.php:207
+msgid "This field is Optional."
+msgstr "Ce champ est facultatif."
+
+#: includes/class-wf-tracking-admin.php:211
+msgid "Save/Show Tracking Info"
+msgstr "Enregistrer / Afficher les informations de suivi"
+
+#: includes/class-wf-tracking-admin.php:229
+msgid "You don't have admin privileges to view this page."
+msgstr "Vous n’avez pas les privilèges d’administrateur pour voir cette page."
+
+#: includes/class-wf-tracking-admin.php:248
+#: includes/track/class-wf-tracking-util.php:253
+msgid "Unable to update tracking info."
+msgstr "Impossible de mettre à jour les informations de suivi."
+
+#: includes/class-xa-admin-options-canada-post.php:25
+msgid "Age of Proof (Canada Post)"
+msgstr "Âge de preuve (Postes Canada)"
+
+#: includes/class-xa-admin-options-canada-post.php:26
+msgid "Select if any."
+msgstr "Sélectionnez le cas échéant."
+
+#: includes/class-xa-admin-options-canada-post.php:26
+msgid "ALCOHOL - Select it, if this product is alcohal."
+msgstr "ALCOOL - Sélectionnez-le si ce produit est un alcool."
+
+#: includes/class-xa-admin-options-canada-post.php:29
+msgid "Select Anyone"
+msgstr "Sélectionner n’importe qui"
+
+#: includes/third-party-plugin-support/func-ph-canada-post-woocommerce-bundle-product-support.php:52
+msgid ""
+"Canada Post Warning! One or more Ordered Products have been deleted from the "
+"Order. Please check these Products- "
+msgstr ""
+"Avertissement de Postes Canada! Un ou plusieurs produits commandés ont été "
+"supprimés de la commande. S’il vous plaît vérifier ces produits- "
+
+#: includes/track/class-wf-tracking-abstract.php:41
+msgid "Your order was shipped"
+msgstr "Votre commande a été expédiée"
+
+#: includes/track/class-wf-tracking-util.php:125
+msgid ""
+"Your order was shipped on [DATE] via [SERVICE]. To track shipment, please "
+"follow the link of shipment ID(s) [ID]"
+msgstr ""
+"Votre commande a été expédiée le [DATE] via [SERVICE]. Pour suivre l’envoi, "
+"veuillez suivre le lien des ID d’envoi [ID]"
+
+#: includes/track/class-wf-tracking-util.php:169
+msgid "Your order was shipped via Canada Post."
+msgstr "Votre commande a été expédiée par Postes Canada."
+
+#: includes/track/class-wf-tracking-util.php:170
+msgid " To track shipment, please follow the shipment ID(s)"
+msgstr " Pour suivre l’envoi, veuillez suivre les ID d’envoi"
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:373
+#, php-format
+msgid ""
+"The license key for %s has expired. You can reactivate or purchase a license "
+"key from your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+"La clé de licence pour% s a expiré. Vous pouvez réactiver ou acheter une clé "
+"de licence depuis votre compte <a href=“%s” target=“_blank”> tableau de bord "
+"</a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:384
+#, php-format
+msgid ""
+"The subscription for %s is on-hold. You can reactivate the subscription from "
+"your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+"L’abonnement pour %s est en attente. Vous pouvez réactiver l’abonnement "
+"depuis votre compte <a href=“%s” target=“_blank”> tableau de bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:395
+#, php-format
+msgid ""
+"The subscription for %s has been cancelled. You can renew the subscription "
+"from your account <a href=\"%s\" target=\"_blank\">dashboard</a>. A new "
+"license key will be emailed to you after your order has been completed."
+msgstr ""
+"L’abonnement pour %s a été annulé. Vous pouvez renouveler l’abonnement "
+"depuis votre compte <a href=“%s” target=“_blank”> tableau de bord </a>. Une "
+"nouvelle clé de licence vous sera envoyée par courrier électronique une fois "
+"votre commande complétée."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:406
+#, php-format
+msgid ""
+"The subscription for %s has expired. You can reactivate the subscription "
+"from your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+"L’abonnement pour %s a expiré. Vous pouvez réactiver l’abonnement depuis "
+"votre compte <a href=“%s” target=“_blank”> tableau de bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:417
+#, php-format
+msgid ""
+"The subscription for %s has been suspended. You can reactivate the "
+"subscription from your account <a href=\"%s\" target=\"_blank\">dashboard</"
+"a>."
+msgstr ""
+"L’abonnement pour %s a été suspendu. Vous pouvez réactiver l’abonnement "
+"depuis votre compte <a href=“%s” target=“_blank”> tableau de bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:428
+#, php-format
+msgid ""
+"The subscription for %s is still pending. You can check on the status of the "
+"subscription from your account <a href=\"%s\" target=\"_blank\">dashboard</"
+"a>."
+msgstr ""
+"L’abonnement pour %s est toujours en attente. Vous pouvez vérifier le statut "
+"de l’abonnement depuis votre compte <a href=“%s” target=“_blank”> tableau de "
+"bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:439
+#, php-format
+msgid ""
+"The subscription for %s has been placed in the trash and will be deleted "
+"soon. You can purchase a new subscription from your account <a href=\"%s\" "
+"target=\"_blank\">dashboard</a>."
+msgstr ""
+"L’abonnement pour %s a été placé dans la corbeille et sera bientôt supprimé. "
+"Vous pouvez acheter un nouvel abonnement depuis votre compte <a href=“%s” "
+"target=“_blank”> tableau de bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:450
+#, php-format
+msgid ""
+"A subscription for %s could not be found. You can purchase a subscription "
+"from your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+"Un abonnement pour %s est introuvable. Vous pouvez acheter un abonnement à "
+"partir de votre <a href=“%s” target=“_blank”> tableau de bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:461
+#, php-format
+msgid ""
+"A license key for %s could not be found. Maybe you forgot to enter a license "
+"key when setting up %s, or the key was deactivated in your account. You can "
+"reactivate license key at your plugin <a href=\"%s\" target=\"_blank"
+"\">settings page</a>."
+msgstr ""
+"Une clé de licence pour %s est introuvable. Vous avez peut-être oublié de "
+"saisir une clé de licence lors de la configuration de %s, ou la clé a été "
+"désactivée dans votre compte. Vous pouvez réactiver la clé de licence sur la "
+"<a href=“%s” target=“_blank”> page des paramètres du plug-in </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:472
+#, php-format
+msgid ""
+"Download permission for %s has been revoked possibly due to a license key or "
+"subscription expiring. You can reactivate or purchase a license key from "
+"your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+"L’autorisation de téléchargement pour %s a été révoquée, probablement en "
+"raison de l’expiration d’une clé de licence ou d’un abonnement. Vous pouvez "
+"réactiver ou acheter une clé de licence depuis votre compte <a href=“%s” "
+"target=“_blank”> tableau de bord </a>."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:483
+#, php-format
+msgid ""
+"%s has not been activated. Go to the plugin <a href=\"%s\" target=\"_blank"
+"\">settings page</a> and enter the license key and license email to activate "
+"%s."
+msgstr ""
+"%s n’a pas été activé. Accédez à la <a href=“%s” target=“_blank”> page de "
+"paramètres </a> du plug-in, puis entrez la clé de licence et le courrier "
+"électronique de la licence pour activer %s."
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:494
+#, php-format
+msgid ""
+"You changed the subscription for %s, so you will need to enter your new API "
+"License Key in the settings page. The License Key should have arrived in "
+"your email inbox, if not you can get it by logging into your account <a href="
+"\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+"Vous avez modifié l’abonnement pour %s. Vous devez donc entrer votre "
+"nouvelle clé de licence API dans la page des paramètres. La clé de licence "
+"doit être arrivée dans votre boîte de réception. Sinon, vous pouvez "
+"l’obtenir en vous connectant à votre compte <a href=“%s” target=“_blank”> "
+"tableau de bord </a>."
+
+#. Plugin Name of the plugin/theme
+msgid "Canada Post WooCommerce Shipping with Print Label"
+msgstr "Postes Canada WooCommerce Expédition avec étiquette imprimée"
+
+#. Plugin URI of the plugin/theme
+msgid ""
+"https://www.pluginhive.com/product/woocommerce-canada-post-shipping-plugin-"
+"with-print-label/"
+msgstr ""
+"https://www.pluginhive.com/product/woocommerce-canada-post-shipping-plugin-"
+"with-print-label/"
+
+#. Description of the plugin/theme
+msgid ""
+"The ultimate Canada Post WooCommerce Shipping plugin. Real time shipping "
+"rates, Shipment Creation, Label & Invoice/Manifest Printing and Auto "
+"Tracking."
+msgstr ""
+"L’ultime plug-in WooCommerce Shipping de Postes Canada. Tarifs d’expédition "
+"en temps réel, création d’envoi, impression d’étiquettes et de factures / "
+"manifestes et suivi automatique."
+
+#. Author of the plugin/theme
+msgid "PluginHive"
+msgstr "PluginHive"
+
+#. Author URI of the plugin/theme
+msgid "https://www.pluginhive.com/about/"
+msgstr "https://www.pluginhive.com/about/"

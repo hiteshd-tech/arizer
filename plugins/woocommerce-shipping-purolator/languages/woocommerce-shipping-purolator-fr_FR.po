@@ -1,0 +1,838 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: woocommerce-shipping-purolator-fr_FR\n"
+"POT-Creation-Date: 2022-04-29 12:07+0530\n"
+"PO-Revision-Date: 2022-04-29 12:35+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: _;__;_e\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: includes/class-wc-shipping-purolator-ajax.php:34
+#: includes/class-wc-shipping-purolator-ajax.php:182
+#: includes/class-wc-shipping-purolator-ajax.php:251
+#: includes/class-wc-shipping-purolator-deprecated.php:2312
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+"Vous ne disposez pas des autorisations suffisantes pour accéder à cette page."
+
+#: includes/class-wc-shipping-purolator-ajax.php:38
+#: includes/class-wc-shipping-purolator-ajax.php:185
+#: includes/class-wc-shipping-purolator-ajax.php:254
+#: includes/class-wc-shipping-purolator-deprecated.php:2315
+msgid "You have taken too long. Please go back and retry."
+msgstr ""
+"Vous avez pris trop de temps. Veuillez revenir en arrière et réessayer."
+
+#: includes/class-wc-shipping-purolator-ajax.php:206
+msgid "Date"
+msgstr ""
+
+#: includes/class-wc-shipping-purolator-ajax.php:207
+msgid "Local Time"
+msgstr "Heure locale"
+
+#: includes/class-wc-shipping-purolator-ajax.php:208
+msgid "Location"
+msgstr "Emplacement"
+
+#: includes/class-wc-shipping-purolator-ajax.php:209
+#: includes/class-wc-shipping-purolator-deprecated.php:497
+#: includes/class-wc-shipping-purolator.php:659
+msgid "Description"
+msgstr "La description"
+
+#: includes/class-wc-shipping-purolator-ajax.php:282
+msgid "The shipment has been canceled."
+msgstr "L'expédition a été annulée."
+
+#: includes/class-wc-shipping-purolator-ajax.php:284
+#, php-format
+msgid "An error occured: %s "
+msgstr "Une erreur s'est produite : %s "
+
+#: includes/class-wc-shipping-purolator-deprecated.php:78
+#: includes/class-wc-shipping-purolator-deprecated.php:79
+#: includes/class-wc-shipping-purolator-deprecated.php:1709
+#: includes/class-wc-shipping-purolator-privacy.php:11
+#: includes/class-wc-shipping-purolator.php:107
+#: includes/class-wc-shipping-purolator.php:281
+msgid "Purolator"
+msgstr ""
+
+#: includes/class-wc-shipping-purolator-deprecated.php:284
+#: includes/class-wc-shipping-purolator-deprecated.php:367
+#: includes/class-wc-shipping-purolator-deprecated.php:391
+#: includes/class-wc-shipping-purolator-deprecated.php:464
+#: includes/class-wc-shipping-purolator-order.php:34
+#: includes/class-wc-shipping-purolator-order.php:57
+#: includes/class-wc-shipping-purolator-order.php:94
+#: includes/class-wc-shipping-purolator-order.php:115
+msgid "Print Purolator label"
+msgstr "Imprimer l'étiquette Purolator"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:284
+#: includes/class-wc-shipping-purolator-deprecated.php:375
+#: includes/class-wc-shipping-purolator-deprecated.php:458
+#: includes/class-wc-shipping-purolator-order.php:52
+#: includes/class-wc-shipping-purolator-order.php:101
+msgid "Track Purolator package"
+msgstr "Suivre un colis Purolator"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:284
+#: includes/class-wc-shipping-purolator-deprecated.php:382
+#: includes/class-wc-shipping-purolator-deprecated.php:460
+#: includes/class-wc-shipping-purolator-order.php:54
+#: includes/class-wc-shipping-purolator-order.php:107
+msgid "Void Purolator shipment"
+msgstr "Annuler l'envoi Purolator"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:303
+#, php-format
+msgid ""
+"You must enter your <a href=\"%s\">origin city and province</a> before you "
+"can use Purolator shipping."
+msgstr ""
+"Vous devez entrer votre <a href=\"%s\">ville et province d'origine</a> avant "
+"de pouvoir utiliser l'expédition Purolator."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:486
+#: includes/class-wc-shipping-purolator.php:648
+msgid "Documents only"
+msgstr "Documents uniquement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:488
+#: includes/class-wc-shipping-purolator.php:650
+msgid "Enable this if this product is only documents."
+msgstr "Activez cette option si ce produit n'est que des documents."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:499
+#: includes/class-wc-shipping-purolator.php:661
+msgid "Small description of the product."
+msgstr "Petite description du produit."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:507
+#: includes/class-wc-shipping-purolator.php:669
+msgid "Country of manufacture"
+msgstr "Pays de fabrication"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:508
+#: includes/class-wc-shipping-purolator.php:670
+msgid "Select where the product was manufactured."
+msgstr "Sélectionnez l'endroit où le produit a été fabriqué."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:523
+#: includes/class-wc-shipping-purolator.php:685
+msgid "Export"
+msgstr "Exportation"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:540
+msgid "Enable/Disable"
+msgstr "Activer/désactiver"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:542
+msgid "Enable Purolator"
+msgstr "Activer Purolator"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:546
+msgid "Method Availability"
+msgstr "Disponibilité de la méthode"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:551
+msgid "All Countries"
+msgstr "Tous les pays"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:552
+#: includes/class-wc-shipping-purolator-deprecated.php:556
+msgid "Specific Countries"
+msgstr "Pays spécifiques"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:564
+#: includes/class-wc-shipping-purolator.php:396
+msgid "API Settings"
+msgstr "Paramètres de l'API"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:566
+#: includes/class-wc-shipping-purolator.php:398
+msgid ""
+"Your API access details. Please contact Purolator if you have yet to receive "
+"these details from them."
+msgstr ""
+"Vos détails d'accès à l'API. Veuillez contacter Purolator si vous n'avez pas "
+"encore reçu ces détails de leur part."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:569
+#: includes/class-wc-shipping-purolator.php:401
+msgid "Development Key"
+msgstr "Clé de développement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:572
+#: includes/class-wc-shipping-purolator.php:404
+msgid "Your Development Key to retrieve shipping rates"
+msgstr "Votre clé de développement pour récupérer les tarifs d'expédition"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:576
+#: includes/class-wc-shipping-purolator.php:408
+msgid "Development Password"
+msgstr "Mot de passe de développement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:578
+#: includes/class-wc-shipping-purolator.php:410
+msgid "Your Development Password to retrieve shipping rates"
+msgstr ""
+"Votre mot de passe de développement pour récupérer les tarifs d'expédition"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:582
+#: includes/class-wc-shipping-purolator.php:420
+msgid "Production Key"
+msgstr "Clé de fabrication"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:585
+#: includes/class-wc-shipping-purolator.php:423
+msgid "Your Production Key to retrieve shipping rates"
+msgstr "Votre clé de production pour récupérer les tarifs d'expédition"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:589
+#: includes/class-wc-shipping-purolator.php:427
+msgid "Production Password"
+msgstr ""
+
+#: includes/class-wc-shipping-purolator-deprecated.php:591
+#: includes/class-wc-shipping-purolator.php:429
+msgid "Your Production Password to retrieve shipping rates"
+msgstr ""
+"Votre mot de passe de production pour récupérer les tarifs d'expédition"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:595
+#: includes/class-wc-shipping-purolator.php:439
+msgid "Billing Account Number"
+msgstr "Numéro de compte de facturation"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:597
+#: includes/class-wc-shipping-purolator.php:441
+msgid "Your Billing Account Number to retrieve shipping rates"
+msgstr ""
+"Votre numéro de compte de facturation pour récupérer les tarifs d'expédition"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:601
+#: includes/class-wc-shipping-purolator.php:445
+msgid "Contact Information"
+msgstr "Coordonnées"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:603
+#: includes/class-wc-shipping-purolator.php:447
+msgid "Fill in your store owner contact information."
+msgstr "Remplissez les coordonnées du propriétaire de votre magasin."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:607
+#: includes/class-wc-shipping-purolator.php:451
+msgid "Contact name"
+msgstr "Nom du contact"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:609
+msgid ""
+"Will be use as Contact name when creating / printing Purolator shipping label"
+msgstr ""
+"Sera utilisé comme nom de contact lors de la création/impression de "
+"l'étiquette d'expédition Purolator"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:613
+#: includes/class-wc-shipping-purolator.php:461
+msgid "Company name"
+msgstr "Nom de l'entreprise"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:615
+#: includes/class-wc-shipping-purolator.php:463
+msgid "Enter your company name."
+msgstr "Entrez le nom de votre entreprise."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:619
+#: includes/class-wc-shipping-purolator.php:467
+msgid "Department"
+msgstr "département"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:621
+#: includes/class-wc-shipping-purolator.php:469
+msgid "Enter your department."
+msgstr "Entrez votre département."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:625
+#: includes/class-wc-shipping-purolator.php:473
+msgid "Origin street number"
+msgstr "Numéro de rue d'origine"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:627
+#: includes/class-wc-shipping-purolator.php:475
+msgid "Enter your origin street number."
+msgstr "Entrez votre numéro de rue d'origine."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:631
+#: includes/class-wc-shipping-purolator.php:479
+msgid "Origin street name"
+msgstr "Nom de la rue d'origine"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:633
+#: includes/class-wc-shipping-purolator.php:481
+msgid "Enter your origin street name."
+msgstr "Entrez le nom de votre rue d'origine."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:637
+#: includes/class-wc-shipping-purolator.php:485
+msgid "Origin city name"
+msgstr "Nom de la ville d'origine"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:639
+#: includes/class-wc-shipping-purolator.php:487
+msgid "Enter your origin city name."
+msgstr "Entrez le nom de votre ville d'origine."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:643
+#: includes/class-wc-shipping-purolator.php:491
+msgid "Origin province/state"
+msgstr "Province/État d'origine"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:649
+#: includes/class-wc-shipping-purolator.php:497
+msgid "Origin Postal code"
+msgstr "Code postal d'origine"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:651
+#: includes/class-wc-shipping-purolator.php:499
+msgid "Enter your origin postal code."
+msgstr "Entrez votre code postal d'origine."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:655
+#: includes/class-wc-shipping-purolator.php:503
+msgid "Country code"
+msgstr "Code postal"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:657
+#: includes/class-wc-shipping-purolator.php:505
+msgid "Enter your country code. Ex.: 1"
+msgstr "Entrez votre code pays. Ex. : 1"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:661
+#: includes/class-wc-shipping-purolator.php:509
+msgid "Area code"
+msgstr "Indicatif régional"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:663
+#: includes/class-wc-shipping-purolator.php:511
+msgid "Enter your area code. Ex.: 877"
+msgstr "Entrez votre indicatif régional. Ex. : 877"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:667
+#: includes/class-wc-shipping-purolator.php:515
+msgid "Phone number"
+msgstr "Numéro de téléphone"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:669
+#: includes/class-wc-shipping-purolator.php:517
+msgid "Enter your phone number. Ex.: 1234567"
+msgstr "Entrez votre numéro de téléphone. Ex. : 1234567"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:673
+#: includes/class-wc-shipping-purolator.php:521
+msgid "Printer Settings"
+msgstr "Paramètres de l'imprimante"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:675
+#: includes/class-wc-shipping-purolator.php:523
+msgid "Set your printer settings"
+msgstr "Définir les paramètres de votre imprimante"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:678
+#: includes/class-wc-shipping-purolator.php:526
+msgid "Printer type"
+msgstr "Type d'imprimante"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:683
+#: includes/class-wc-shipping-purolator.php:531
+msgid "Default: Regular"
+msgstr "Par défaut : Régulier"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:684
+#: includes/class-wc-shipping-purolator.php:532
+msgid "Thermal"
+msgstr "Thermique"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:688
+#: includes/class-wc-shipping-purolator.php:285
+msgid "Packing Information"
+msgstr "Informations d'emballage"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:690
+#: includes/class-wc-shipping-purolator.php:287
+msgid "Fill in your desired packing information."
+msgstr "Remplissez les informations d'emballage souhaitées."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:694
+#: includes/class-wc-shipping-purolator.php:291
+msgid "Parcel Packing Method"
+msgstr "Méthode d'emballage des colis"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:699
+#: includes/class-wc-shipping-purolator.php:296
+msgid "Default: Pack items individually"
+msgstr "Par défaut : emballer les éléments individuellement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:700
+#: includes/class-wc-shipping-purolator.php:297
+msgid "Weight of all items"
+msgstr "Poids de tous les articles"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:701
+#: includes/class-wc-shipping-purolator.php:298
+msgid "Recommended: Pack into boxes with weights and dimensions"
+msgstr "Recommandé : Emballez dans des boîtes avec des poids et des dimensions"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:708
+#: includes/class-wc-shipping-purolator.php:308
+msgid "Declare cart total"
+msgstr "Déclarer le total du panier"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:709
+#: includes/class-wc-shipping-purolator.php:309
+msgid "Enable the declaration of the cart total"
+msgstr "Activer la déclaration du total du panier"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:711
+#: includes/class-wc-shipping-purolator.php:311
+msgid ""
+"Enabling this feature will send the cart total to Purolator, it will "
+"increase the shipping cost if the total is more than 100$ CAD"
+msgstr ""
+"L'activation de cette fonctionnalité enverra le total du panier à Purolator, "
+"cela augmentera les frais d'expédition si le total est supérieur à 100 $ CAD"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:715
+#: includes/class-wc-shipping-purolator.php:315
+msgid "Need signature"
+msgstr "Besoin de signature"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:716
+#: includes/class-wc-shipping-purolator.php:316
+msgid "Enable signature requirements"
+msgstr "Activer les exigences de signature"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:718
+#: includes/class-wc-shipping-purolator.php:318
+msgid ""
+"Enabling this feature will tell Purolator to calculate the cost with a "
+"signature"
+msgstr ""
+"L'activation de cette fonction indiquera à Purolator de calculer le coût "
+"avec une signature"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:722
+#: includes/class-wc-shipping-purolator.php:329
+msgid "Handling time"
+msgstr "Temps de traitement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:724
+#: includes/class-wc-shipping-purolator.php:331
+msgid "Handling time in days. Enter a number of days."
+msgstr "Temps de traitement en jours. Saisissez un nombre de jours."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:728
+#: includes/class-wc-shipping-purolator.php:335
+msgid "Delivery date"
+msgstr "Date de livraison"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:729
+#: includes/class-wc-shipping-purolator.php:336
+msgid "Enable display delivery date"
+msgstr "Activer l'affichage de la date de livraison"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:731
+#: includes/class-wc-shipping-purolator.php:338
+msgid ""
+"Show the approximately delivery date based on handling time and purolator"
+msgstr ""
+"Afficher la date de livraison approximative en fonction du temps de "
+"traitement et de purolator"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:735
+#: includes/class-wc-shipping-purolator.php:342
+msgid "Delivery date display"
+msgstr "Affichage de la date de livraison"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:737
+#: includes/class-wc-shipping-purolator.php:344
+#, php-format
+msgid "How to show the delivery date. Ex.: Delivery date: %s"
+msgstr "Comment afficher la date de livraison. Ex. : Date de livraison : %s"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:741
+#: includes/class-wc-shipping-purolator.php:348
+msgid "Delivery date format"
+msgstr "Format de la date de livraison"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:743
+#: includes/class-wc-shipping-purolator.php:350
+msgid "Format of the delivery date. Ex.: j F Y"
+msgstr "Format de la date de livraison. Ex. : j F Y"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:747
+#: includes/class-wc-shipping-purolator.php:354
+msgid "Handling Fee"
+msgstr "Frais de gestion"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:749
+#: includes/class-wc-shipping-purolator.php:356
+msgid ""
+"Fee excluding tax. Enter an amount, e.g. 2.50, or a percentage, e.g. 5%."
+msgstr ""
+"Honoraires hors taxes. Entrez un montant, par ex. 2,50 ou un pourcentage, "
+"par ex. 5 %."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:753
+#: includes/class-wc-shipping-purolator.php:360
+msgid "Apply handling fee to shipping rate."
+msgstr "Appliquer les frais de traitement au tarif d'expédition."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:755
+#: includes/class-wc-shipping-purolator.php:362
+msgid ""
+"Instead of applying handling fee to product value, apply it to shipping rate."
+msgstr ""
+"Au lieu d'appliquer des frais de traitement à la valeur du produit, "
+"appliquez-les au tarif d'expédition."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:759
+#: includes/class-wc-shipping-purolator.php:366
+msgid "Pay part of the shipping costs"
+msgstr "Payer une partie des frais de port"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:761
+#: includes/class-wc-shipping-purolator.php:368
+msgid ""
+"Enter a percentage here, it will be use to calculate what part of the "
+"shipping you pay."
+msgstr ""
+"Entrez un pourcentage ici, il sera utilisé pour calculer quelle partie de "
+"l'expédition vous payez."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:765
+msgid "Shipping Methods"
+msgstr " méthodes de livraison"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:772
+#: includes/class-wc-shipping-purolator.php:372
+msgid "Auto create label"
+msgstr "Créer automatiquement une étiquette"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:773
+#: includes/class-wc-shipping-purolator.php:373
+msgid "Enable Auto Create Label mode"
+msgstr "Activer le mode de création automatique d'étiquettes"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:775
+#: includes/class-wc-shipping-purolator.php:375
+msgid ""
+"By enabling this, each time an order is received a Purolator label will be "
+"created and a link will added in the order email. Please note that the label "
+"created will be available for printing only for 48 hours due to a limitation "
+"by Purolator."
+msgstr ""
+"En activant cela, chaque fois qu'une commande est reçue, une étiquette "
+"Purolator sera créée et un lien sera ajouté dans le courriel de commande. "
+"Veuillez noter que l'étiquette créée sera disponible pour impression "
+"uniquement pendant 48 heures en raison d'une limitation par Purolator."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:779
+#: includes/class-wc-shipping-purolator.php:536
+msgid "Developer Settings"
+msgstr "Paramètres du développeur"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:781
+#: includes/class-wc-shipping-purolator.php:538
+msgid ""
+"Settings for developers, which assist with testing and optimising for your "
+"server."
+msgstr ""
+"Paramètres pour les développeurs, qui aident à tester et à optimiser votre "
+"serveur."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:785
+#: includes/class-wc-shipping-purolator.php:549
+msgid "Debug Mode"
+msgstr "Mode débogage"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:786
+#: includes/class-wc-shipping-purolator.php:550
+msgid "Enable Debug Mode"
+msgstr "Activer le mode débogage"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:788
+#: includes/class-wc-shipping-purolator.php:552
+msgid ""
+"Output the response from Purolator on the cart/checkout for debugging "
+"purposes."
+msgstr ""
+"Affichez la réponse de Purolator sur le panier/la caisse à des fins de "
+"débogage."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:792
+#: includes/class-wc-shipping-purolator.php:542
+msgid "Development Mode"
+msgstr "Mode de développement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:793
+#: includes/class-wc-shipping-purolator.php:543
+msgid "Enable Development Mode"
+msgstr "Activer le mode de développement"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:795
+#: includes/class-wc-shipping-purolator.php:545
+msgid ""
+"Use of development variable for Purolator, must be enable to use your "
+"development Key and Password"
+msgstr ""
+"L'utilisation de la variable de développement pour Purolator doit être "
+"activée pour utiliser votre clé de développement et votre mot de passe"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:799
+#: includes/class-wc-shipping-purolator.php:379
+msgid "SOAP Method"
+msgstr "Méthode SOAP"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:802
+#: includes/class-wc-shipping-purolator.php:382
+msgid "Do not touch this if you don't know what you are doing"
+msgstr "Ne touchez pas à cela si vous ne savez pas ce que vous faites"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:804
+#: includes/class-wc-shipping-purolator.php:384
+msgid "Automatic (Native SOAP first, NuSOAP fallback)"
+msgstr "Automatique (SOAP natif d'abord, secours NuSOAP)"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:805
+#: includes/class-wc-shipping-purolator.php:385
+msgid "NuSOAP"
+msgstr ""
+
+#: includes/class-wc-shipping-purolator-deprecated.php:1710
+#: includes/class-wc-shipping-purolator.php:393
+#, php-format
+msgid ""
+"You must have a Production Key and Password to calculate Purolator Shipping, "
+"<a href=\"%s\" target=\"_blank\">click here</a> to register an account with "
+"Purolator."
+msgstr ""
+"Vous devez avoir une clé de production et un mot de passe pour calculer "
+"l'expédition Purolator, <a href=\"%s\" target=\"_blank\">cliquez ici</a> "
+"pour créer un compte avec Purolator."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:1759
+#: includes/class-wc-shipping-purolator-deprecated.php:1930
+#: includes/class-wc-shipping-purolator.php:1825
+#: includes/class-wc-shipping-purolator.php:2008
+msgid "Product # is virtual. Skipping."
+msgstr "Le numéro de produit est virtuel. Saut."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:1764
+#: includes/class-wc-shipping-purolator-deprecated.php:1935
+#: includes/class-wc-shipping-purolator.php:1830
+#: includes/class-wc-shipping-purolator.php:2013
+msgid "Product # is missing weight. Aborting."
+msgstr "Le poids du produit n'est pas indiqué. Abandon."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:1861
+#: includes/class-wc-shipping-purolator.php:1942
+msgid "Product # is missing dimensions. Aborting."
+msgstr "Il manque des dimensions au numéro de produit. Abandon."
+
+#: includes/class-wc-shipping-purolator-deprecated.php:1991
+#: includes/class-wc-shipping-purolator.php:2069
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:1991
+#: includes/class-wc-shipping-purolator.php:2069
+msgid "Select none"
+msgstr "Ne rien sélectionner"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2009
+#: includes/class-wc-shipping-purolator.php:2087
+msgid "Box Sizes"
+msgstr "Tailles des boîtes"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2029
+#: includes/class-wc-shipping-purolator.php:2107
+msgid "Outer Length"
+msgstr "Longueur extérieure"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2030
+#: includes/class-wc-shipping-purolator.php:2108
+msgid "Outer Width"
+msgstr "Largeur extérieure"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2031
+#: includes/class-wc-shipping-purolator.php:2109
+msgid "Outer Height"
+msgstr "Hauteur extérieure"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2032
+#: includes/class-wc-shipping-purolator.php:2110
+msgid "Inner Length"
+msgstr "Longueur intérieure"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2033
+#: includes/class-wc-shipping-purolator.php:2111
+msgid "Inner Width"
+msgstr "Largeur intérieure"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2034
+#: includes/class-wc-shipping-purolator.php:2112
+msgid "Inner Height"
+msgstr "Hauteur intérieure"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2035
+#: includes/class-wc-shipping-purolator.php:2113
+msgid "Box Weight"
+msgstr "Poids de la boîte"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2036
+#: includes/class-wc-shipping-purolator.php:2114
+msgid "Max Weight"
+msgstr "Max Weight"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2042
+#: includes/class-wc-shipping-purolator.php:2120
+msgid "Add Box"
+msgstr "Ajouter une boîte"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2043
+#: includes/class-wc-shipping-purolator.php:2121
+msgid "Remove selected box(es)"
+msgstr "Supprimer la ou les cases sélectionnées"
+
+#: includes/class-wc-shipping-purolator-deprecated.php:2046
+#: includes/class-wc-shipping-purolator.php:2124
+msgid ""
+"Items will be packed into these boxes depending based on item dimensions and "
+"volume. Outer dimensions will be passed to Purolator, whereas inner "
+"dimensions will be used for packing. Items not fitting into boxes will be "
+"packed individually."
+msgstr ""
+"Les articles seront emballés dans ces boîtes en fonction des dimensions et "
+"du volume de l'article. Les dimensions extérieures seront transmises à "
+"Purolator, tandis que les dimensions intérieures seront utilisées pour "
+"l'emballage. Les articles ne rentrant pas dans les cartons seront emballés "
+"individuellement."
+
+#: includes/class-wc-shipping-purolator-privacy.php:13
+msgid "WooCommerce Purolator Order Data"
+msgstr "Données de commande WooCommerce Purolator"
+
+#: includes/class-wc-shipping-purolator-privacy.php:14
+msgid "WooCommerce Purolator Data"
+msgstr "Données WooCommerce Purolator"
+
+#: includes/class-wc-shipping-purolator-privacy.php:46
+#, php-format
+msgid ""
+"By using this extension, you may be storing personal data or sharing data "
+"with an external service. <a href=\"%s\" target=\"_blank\">Learn more about "
+"how this works, including what you may want to include in your privacy "
+"policy.</a>"
+msgstr ""
+"En utilisant cette extension, vous pouvez stocker des données personnelles "
+"ou partager des données avec un service externe. <a href=\"%s\" target="
+"\"_blank\">En savoir plus sur son fonctionnement, y compris sur ce que vous "
+"voudrez peut-être inclure dans votre politique de confidentialité.</a>"
+
+#: includes/class-wc-shipping-purolator-privacy.php:69
+msgid "Orders"
+msgstr "Ordres"
+
+#: includes/class-wc-shipping-purolator-privacy.php:73
+msgid "Purolator data"
+msgstr "Données de Purolator"
+
+#: includes/class-wc-shipping-purolator-privacy.php:77
+msgid "Purolator shipment tracking"
+msgstr "Suivi des envois Purolator"
+
+#: includes/class-wc-shipping-purolator-privacy.php:146
+msgid "Purolator Order Data Erased."
+msgstr "Données de commande Purolator effacées."
+
+#: includes/class-wc-shipping-purolator.php:278
+msgid "Method Title"
+msgstr "Titre de la méthode"
+
+#: includes/class-wc-shipping-purolator.php:280
+msgid "This controls the title which the user sees during checkout."
+msgstr "Cela contrôle le titre que l'utilisateur voit lors du paiement."
+
+#: includes/class-wc-shipping-purolator.php:322
+msgid "Adult signature"
+msgstr "Signature d'un adulte"
+
+#: includes/class-wc-shipping-purolator.php:323
+msgid "Enable adult signature requirements"
+msgstr "Activer les exigences de signature adulte"
+
+#: includes/class-wc-shipping-purolator.php:325
+msgid ""
+"Enabling this feature will tell Purolator if the request is to have somebody "
+"19+ sign for the shipment"
+msgstr ""
+"L'activation de cette fonction indiquera à Purolator si la demande est de "
+"faire signer l'envoi par une personne de plus de 19 ans"
+
+#: includes/class-wc-shipping-purolator.php:414
+msgid "Test ActivationKey/UserToken"
+msgstr "Tester la clé d'activation/le jeton utilisateur"
+
+#: includes/class-wc-shipping-purolator.php:416
+msgid "Your Test ActivationKey/UserToken"
+msgstr "Votre test ActivationKey/UserToken"
+
+#: includes/class-wc-shipping-purolator.php:433
+msgid "Production ActivationKey/UserToken"
+msgstr "Production ActivationKey/UserToken"
+
+#: includes/class-wc-shipping-purolator.php:435
+msgid "Your Production ActivationKey/UserToken"
+msgstr "Votre clé d'activation/jeton utilisateur de production"
+
+#: includes/class-wc-shipping-purolator.php:457
+msgid ""
+"Will be used as Contact name when creating / printing Purolator shipping "
+"label (30 chars max.)"
+msgstr ""
+"Sera utilisé comme nom de contact lors de la création/impression de "
+"l'étiquette d'expédition Purolator (30 caractères max.)"
+
+#: woocommerce-shipping-purolator.php:68
+msgid "Settings"
+msgstr "Réglages"
+
+#: woocommerce-shipping-purolator.php:69
+msgid "Support"
+msgstr "Soutien"
+
+#: woocommerce-shipping-purolator.php:70
+msgid "Docs"
+msgstr "Docs"
+
+#: woocommerce-shipping-purolator.php:194
+#, php-format
+msgid ""
+"Purolator now supports shipping zones. The zone settings were added to a new "
+"Purolator method on the \"Rest of the World\" Zone. See the zones %1$shere"
+"%2$s "
+msgstr ""
+"Purolator prend désormais en charge les zones d'expédition. Les paramètres "
+"de zone ont été ajoutés à une nouvelle méthode Purolator sur la zone \"Reste "
+"du monde\". Voir les zones %1$shere%2$s "

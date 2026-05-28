@@ -1,0 +1,246 @@
+== Gift Cards For WooCommerce Pro ==
+
+= 4.2.0 - Released on 27 August 2025 = 
+    New : Gifting - Days wise exclude redemption.
+    New : Compatibilty with latest WC ( 10.1.1 ) and WP( 6.8.2 )
+    New : Time scheduling ( customer can select exact time HH:MM to schedule giftcard to be send )
+    Fix : Left Coupon Amount Mail Settings save issue.
+    Fix : Coupon Expiry Notification Mail Settings save issue.
+
+= 4.1.8 - Released on 29 July 2025 = 
+    New : Compatibilty with latest WC ( 10.0.4 ) and WP( 6.8.2 )
+    New : Giftcard Product quantity can be fixed or variable( default ) type.
+
+= 4.1.7 - Released on 17 July 2025 = 
+    New : Compatibilty with latest WC ( 10.0.2 ) and WP( 6.8.1 )
+
+= 4.1.6 - Released on 18 June 2025 = 
+    New : Compatibilty with latest WC ( 9.9.4 ) and WP( 6.8.1 )
+    New : The admin can disable the gift cards coupon manually from the backend through bulk edit actions.
+    New : Coupon will be automatically disabled if order is cancelled or refunded.
+    New : REST API - for creating new offline coupon or generating and sending new gift cards to customers.
+
+= 4.1.5 - Released on 29 May 2025 = 
+    * New : Customize Your Gift Card design and structure.
+    * New : Send proactive reminders or notifications when a gift card is close to expiry.
+    * New : Notify the sender via email when the recipient uses the gift card for a purchase in your shop.
+    * New : Compatibilty with latest WC ( 9.8.5 ) and WP( 6.8.1 )
+    
+= 4.1.4 - Released on 25 April 2025 = 
+    Fix : Customizable Gift Card Product show on custom page.
+    Fix : Offline Gift Card list - send gift card on importing csv successfully.
+    Fix : Update Now Notice show on plugin listing page through Wordpress hook.
+    New : Redesign my account section
+    New : Setting for Gift Card Dashboard Content and Color.
+    New : Setting to Hide/Show Group order
+    New : Show Used Coupon Amount and Expired Coupon Amount on Dashboard
+    New : Add product filter in coupon management for imported Coupons.
+    New : Import Gift Coupons - admin can select Gift card product instead of using product id.
+    New : Compatibilty with latest WC ( 9.8.2 )and WP ( 6.8 )
+    New : Mpdf library compatibility for php 8+ version
+    Enhancement : Manage Setting -> setting move to email setting. 
+    1. Disable Buyer Notification
+    2. Enable Bcc option for Gift card Mails
+    3. Enable Bcc option for Gift Card Mails to Site Admin
+
+= 4.1.3 - Released on 25 March 2025 = 
+    * Fix : Flush Rewrite function usage
+    * New : Whatsapp Integration for Gift Card Notification
+    * New : Compatibilty with latest WC ( 9.7.1 )
+    * New : Compatibility with Membership plugin.
+
+= 4.1.2 - Released on 28 February 2025 = 
+    * Fix : Auto Complete Order Setting Enable by Default.
+    * New : All Gift Card Mail to Site Admin.
+    * New : MPdf for all new Users.
+    * New : Latest compatible with WC( 9.7.0 ).
+
+= 4.1.1 - Released on 30 January 2025 = 
+    * New : Latest compatible with WC(9.6.0)
+
+= 4.1.0 - Released on 2 January 2025 = 
+    * New : Latest compatible with WC(9.5.1)
+    * New : Customers can view a list of their gift cards, the order in which they have been used and the available credit left.
+    * New : Need to combine remove fields of gift card and remove validation settings.
+    * New : Add settings choose coupon when they cannot be used on particular day/date.
+
+= 4.0.6 - Released on 27 November 2024 =
+    * New : Latest compatible with WP(6.7.1) and WC(9.4.2)
+    * Fix : Minor Bug Fixes
+
+= 4.0.5 - Released on 30 October 2024 =
+
+    * New : Expiry Extension Option for Gift Card Coupons.
+    * New : Allow Customer to Select the time for Gift Card Scheduling.
+
+= 4.0.4 - Released on 26 September 2024 =
+
+    * New : Import gift card coupons that will be assigned to specific products.
+    * New : Autocomplete gift card orders.
+    * New : Latest compatible with WP(6.6.2) and WC(9.3.3)
+
+= 4.0.3 - Released on 29 August 2024 =
+    * New : Added Date Filteration
+    * New : Download report in CSV
+    * New : Show all types of gift card codes in report as of now offline gift cards are not listed
+    * New : At report section add link on coupons name that redirect to analytics.
+    * New : Latest compatible with WP(6.6.1) and WC(9.2.3) 
+
+= 4.0.2 - Released on 01 August 2024 =
+    * New : Mpdf library implemented for gift cards templates.
+    * New : Latest compatible with WP(6.6.1) and WC(9.1.4) 
+    * New : Minor Bug Fixes
+
+= 4.0.1 - Released on 01 July 2024 =
+    * New : Latest compatible with WP(6.5.5) and WC(9.0.2) 
+    * New : Minor Bug Fixes
+
+= 4.0.0 - Released on 31 May 2024 =
+
+    * New : Compatibility with latest WP(6.5.3) and WC(8.9.1)
+    * New : Rest APIs - Fetch Gift Card Coupon Details, Gift Card Coupon Redeem, Gift Card Coupon Recharge/Update Details ( Coupon Expiry, Usage Count, Usage Limit ).
+    * New : Compatibility with [**Subscription For WooCommerce**](https://wordpress.org/plugins/subscriptions-for-woocommerce/)
+    * New : Compatibility with [**Subscription For WooCommerce Pro**](https://wpswings.com/product/subscriptions-for-woocommerce-pro/?utm_source=wpswings-giftcards-product&utm_medium=giftcard-pro-changelog&utm_campaign=subs-pro)
+    * New : Compatibility with [**Points and Rewards for WooCommerce**](https://wordpress.org/plugins/points-and-rewards-for-woocommerce/)
+    * New : Compatibility with [**Points and Rewards for WooCommerce Pro**](https://wpswings.com/product/points-and-rewards-for-woocommerce-plugin/?utm_source=wpswings-giftcards-product&utm_medium=giftcard-pro-changelog&utm_campaign=par-pro)
+
+= 3.7.9 - Released on 08 May 2024 =
+
+    * Fix : Fixed new normal product creating issue when pro is active
+    * Fix : String name change( set expiry date to set expiry days )
+
+= 3.7.8 - Released on 06 May 2024 =
+
+    * New : Add new setting for selecting the gift card product type from product edit page .( for simple , customize and group product )
+    * New : Compatibility with latest WP(6.5.2) and WC(8.8.3)
+
+= 3.7.7 - Released on 18 Mar 2024 =
+
+    * New : Compatibility with latest WP(6.4.3) and WC(8.6.1)
+    * New : Provide new gift card product page layout
+    * Enhancement : Rechargable and contribution products are hide from product listing page backend
+
+= 3.7.6 - Released on 09 Jan 2024 =
+
+    * New : Added Group Gifting Tab
+    * Fix : Thankyou coupon guest user issue fixed.
+    * Fix : Removed Migration Code.
+
+= 3.7.5 - Released on 21 Dec 2023 =
+
+    * New : Compatibility with latest WP(6.4.2) and WC(8.4.0)
+    * New : Hide option inside the other setting for hiding recharge coupon code tab in myaccount section
+    * New : Add send today button on admin site
+    * Fix : Comapatibility with paypal
+    * Fix : Compatibility with google tag manager plugin
+
+= 3.7.4 - Released on 28 Nov 2023 =
+
+    * New : Compatibility with latest WP(6.4.1) and WC(8.3.1)
+    * New : Compatibilty with WooCommerce Block.
+
+= 3.7.3 - Released on 08 Nov 2023 =
+
+    * New : Compatible with latest WP(6.3.2 and WC(8.2.1)
+    * New : Added contributor detail in the report section
+
+= 3.7.2 - Released on 23 Oct 2023 =
+
+    * New : Add new Halloween template 
+    * New : Compatible with latest WP(6.3.2 and WC(8.2.1)
+    * Fix : Add tag for recharge product
+    * Fix : Apply restriction products and category also work for imported coupon
+    * Enhancement: Default image for gift card contribution product
+
+= 3.7.1 - Released on 03 Oct 2023 =
+
+    * New : Compatibility with latest WP(6.3.1) and WC(8.1.1)
+    * New : Compatibility with HPOS
+
+= 3.7.0 - Released on 18 Sep 2023 =
+
+    * New : WooCommerce Group Giftin(Group gifting simplifies the buying process, making it hassle-free for customers)
+    * New : Compatibility with latest WP( 6.3.1 ) and WC( 8.1.0 )
+
+= 3.6.6 - Released on 04 Sep 2023 =
+
+    * New : Email Template for Labor Day
+    * New : Compatibility with latest WP( 6.3.1 ) and WC( 8.0.3 )
+    * Fix : Minor Bug fixes ( License Failed Issue )
+
+= 3.6.5 - Released on 04 Aug 2023 =
+
+    * New : Add fund to existing coupon code
+    * New : Compatibility with latest WP( 6.3.0 ) and WC( 8.0.0 )
+    * Fix : Minor Bug fixes( Expiry Date Issue on Offline Gift Card )
+
+= 3.6.4 - Released on 10 July 2023 =
+
+    * Fix : Offline gift card expiry date issue
+    * Fix : Try now not sending pdf on first time click issue
+    * Fix : Expiry date format issue
+    * Fix : Automatic scroll issue on custom page
+    * Fix : Multiple gift card issue
+    * Fix : Imported gift card products creating multiple coupons some times issue 
+    * Fix : Downloable pdf send to email- not working first time issue
+    * Enhancement : Change the gc pdf libaray Location 
+
+= 3.6.3 - Released on 26 May 2023 =
+
+    * New : Gift Card Expire Set Product Wise.
+    * New Compatibility with latest WP( 6.2.0) and WC(7.7.0)
+    * Fix : Error not show in gift card product when we choose to show gift card on custom page
+    * Fix : Report section showing wrong expiry date
+    * Fix : QR code  confliction with other wpswing plugin
+    * Fix : wkhtmltopdf libarary not  working in local server
+
+= 3.6.2 - Released on 14 April 2023 =
+
+    * New : Option to show QRcode with QR image
+    * New : New shortcode added [VARIABLEDESCRIPTION]
+    * New : Compatibility with latest WP( 6.2.0) and WC(7.5.1)
+
+= 3.6.1 - Released on 22 March 2023 =
+
+    * New : Compatibility with latest WP( 6.1.1) and WC(7.5.0)
+    * New : 'To Name' Order Meta field shown as Order Meta Items
+
+= 3.6.0 - Released on 03 March 2023 =
+
+    * New : Price Range with Selected Price Button Type of Pricing.
+    * New : Sent Multiple Gift Cards at a time.
+    * New : Compatibilty with Return Refund and Exchange For WooCommerce and RMA Return Refund & Exchange For WooCommerce Pro plugin.
+
+= 3.5.8 - Released on 23 December 2023 =
+
+    * New : Compatibilty with Wallet System for WooCommerce and Wallet System for WooCommerce Pro
+    * New : Customizable Gift Card ( create new settting for the upload images feature controll by admin ).
+    * Fix : Bug Fixes - Translation Issues
+
+= 3.5.7 - Released on 7 December 2022 =
+
+    * Fix : Minor Bug fixes( Showing warning on product page )
+
+= 3.5.6 - Released on 10 November 2022 =
+
+    * New : Compatible with latest WooCommerce( 7.1.0)
+    * Fix : Minor Bug fixes( Coupon expires 24 hours too soon )
+    * New: Show name of delivery method in Cart Meta, Order Meta and also in Email Template.
+
+= 3.5.5 - Released on 22 September 2022 =
+
+	* New : Compatible with latest WooCommerce( 6.9.3)
+    * Fix : Minor Bug fixes ( php issue )
+
+= 3.5.4 - Released on 16 September 2022 =
+
+	* New : Add shortcode for Recommended Product ( Admin can add Recommended products on gift card templates )
+	* New : Compatible with latest WP and WC
+	* Fix : Minor Bug fixes
+    
+= 3.5.3 - Released on 7 July 2022 =
+
+	* New : Minimum Limit On Gift Card User Price.
+	* New : Disable Fields from Gift Card Product Page.
+	* New : Turn On/Off Coupon Amount Mail Setting.
+	* Fix : Minor Bug fixes

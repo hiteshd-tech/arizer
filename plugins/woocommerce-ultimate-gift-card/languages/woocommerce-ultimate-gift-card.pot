@@ -1,0 +1,3125 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Ultimate Gift Card 2.9.4\n"
+"POT-Creation-Date: 2025-05-27 17:27+0530\n"
+"PO-Revision-Date: 2022-09-28 16:29+0530\n"
+"Last-Translator: \n"
+"Language-Team: WP Swings\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n;_x;_ex;_nx;esc_attr__;esc_attr_e;esc_attr_x;"
+"esc_html;esc_html__;esc_html_e;esc_html_x;_n_noop;_nx_noop;"
+"translate_nooped_plural\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: Qrcode/admin/qrcode-setting.php:65 Shipping/admin/addon.php:79
+#: Shipping/admin/shipping-setting.php:77 admin/template/email-setting.php:29
+#: admin/template/general-setting.php:84
+#: admin/template/other-additional-setting.php:89
+#: admin/template/product-setting.php:87
+msgid "Settings saved"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:67 Qrcode/admin/qrcode-setting.php:77
+#: Shipping/admin/addon.php:81 Shipping/admin/shipping-setting.php:79
+#: admin/template/email-setting.php:31 admin/template/general-setting.php:86
+#: admin/template/other-additional-setting.php:91
+#: admin/template/product-setting.php:89
+msgid "Dismiss this notice"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:75
+msgid "Settings are Reset"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:97
+msgid "Enable QR Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:101
+msgid ""
+"Check this box to enable QR Code. QR Code will be displayed instead of "
+"coupon Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:105
+msgid "Enable QR Code to display in Email Template"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:111
+msgid "Display Coupon Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:115
+msgid "Check this box to display Coupon Code below QR Code."
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:119 Qrcode/admin/qrcode-setting.php:199
+msgid "Enable this to display Coupon Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:125
+msgid "ECC Level"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:129
+msgid ""
+"ECC (Error Correction Capability) level. This compensates for dirt, damage "
+"or fuzziness of the barcode. "
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:134
+msgid "L-Smallest"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:135
+msgid "M"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:136
+msgid "Q"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:137
+msgid "H-Best"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:139
+msgid "Select the ECC Level"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:145 Qrcode/admin/qrcode-setting.php:227
+msgid "Size"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:149
+msgid "It is the size of a QR Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:153
+msgid "Enter the size of the QR Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:159
+msgid "Margin"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:163
+msgid "It is the Margin of QR Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:167
+msgid "Enter the margin of the QR Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:177
+msgid "Enable Barcode"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:181
+msgid ""
+"Check this box to enable Barcode. Barcode will be displayed instead of "
+"coupon Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:185
+msgid "Enable Barcode to display in Email Template"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:191
+msgid "Display Code"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:195
+msgid "Check this box to display Coupon Code below Barcode."
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:205
+msgid "CodeType"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:209
+msgid "It is the CodeType of Barcode"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:214
+msgid "Code39"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:215
+msgid "Code25"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:216
+msgid "Codeabar"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:217
+msgid "Code128"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:218
+msgid "Code128a"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:219
+msgid "Code128b"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:221
+msgid "Select the CodeType"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:231
+msgid "It is the Size of Barcode"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:235
+msgid "Enter the size of the Barcode"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:245 Shipping/admin/addon.php:264
+#: Shipping/admin/shipping-setting.php:191
+#: admin/template/discount-setting.php:168 admin/template/email-setting.php:414
+#: admin/template/general-setting.php:457
+#: admin/template/other-additional-setting.php:570
+#: admin/template/product-setting.php:268
+#: admin/template/thankyou-order-setting.php:238
+msgid "Save changes"
+msgstr ""
+
+#: Qrcode/admin/qrcode-setting.php:246
+msgid "Reset"
+msgstr ""
+
+#: Qrcode/includes/woocommerce-qrcode-addon-class.php:102
+msgid "QR Code/Barcode"
+msgstr ""
+
+#: Shipping/admin/addon.php:53
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:540
+#: function/woocommerce-ultimate-gift-card-function.php:3350
+#: function/woocommerce-ultimate-gift-card-function.php:3405
+#: function/woocommerce-ultimate-gift-card-function.php:3462
+#: function/woocommerce-ultimate-gift-card-function.php:3533
+msgid "Invalid file type. Please upload a valid image."
+msgstr ""
+
+#: Shipping/admin/addon.php:100 admin/template/general-setting.php:128
+msgid "Enable"
+msgstr ""
+
+#: Shipping/admin/addon.php:104
+msgid "Check this box to enable Woocommerce Customizable Gift Card"
+msgstr ""
+
+#: Shipping/admin/addon.php:114
+msgid "Allow default template images"
+msgstr ""
+
+#: Shipping/admin/addon.php:118
+msgid "Check this box to allow all pre-defined images."
+msgstr ""
+
+#: Shipping/admin/addon.php:128
+msgid "Allow uploaded template images"
+msgstr ""
+
+#: Shipping/admin/addon.php:132
+msgid "Check this box to upload images."
+msgstr ""
+
+#: Shipping/admin/addon.php:142
+msgid "Allow Uploaded images and retain default images"
+msgstr ""
+
+#: Shipping/admin/addon.php:146 Shipping/admin/addon.php:248
+msgid "Check this box to upload images and retain default images."
+msgstr ""
+
+#: Shipping/admin/addon.php:156
+msgid "Upload images for email template"
+msgstr ""
+
+#: Shipping/admin/addon.php:201 Shipping/admin/addon.php:238
+msgid "Note: Suggested Dimension is (600*400)"
+msgstr ""
+
+#: Shipping/admin/addon.php:221
+msgid "Upload Default Gift Card image"
+msgstr ""
+
+#: Shipping/admin/addon.php:225
+msgid "Upload the image which is used as default image on your Email Template."
+msgstr ""
+
+#: Shipping/admin/addon.php:244
+msgid "Create another Gift Card"
+msgstr ""
+
+#: Shipping/admin/addon.php:252
+msgid "Create Gift Card"
+msgstr ""
+
+#: Shipping/admin/addon.php:253
+msgid ""
+"If you have deleted your customizable gift card, you can create another one!"
+msgstr ""
+
+#: Shipping/admin/license-setting.php:13 mwb-wgm-gdpr.php:25
+msgid "Woocommerce Ultimate Gift Card"
+msgstr ""
+
+#: Shipping/admin/license-setting.php:17
+msgid ""
+"This is the License Activation Panel. After purchasing plugin from "
+"Codecanyon you will get the purchase code of this plugin. Please verify your "
+"purchase below so that you can use feature of this plugin before 30 days of "
+"Activation."
+msgstr ""
+
+#: Shipping/admin/license-setting.php:24
+msgid "Enter Purchase Code"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:96
+#: Shipping/admin/shipping-setting.php:104
+msgid "Enable Email To Recipient"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:100
+msgid ""
+"Check this box to enable normal functionality for sending mails to "
+"recipients on Gift Card Products."
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:110
+msgid "Enable Downloadable"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:114
+msgid "Check this box to enable downloadable features for  Gift Card Products."
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:118
+msgid "Enable Downloadable feature"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:124
+msgid "Enable Shipping on Gift Card"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:128
+msgid "Check this box to enable Shipping on Gift Card Products."
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:132
+msgid "Enable Shipping for Gift Card"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:138
+msgid "Allow customer to choose"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:142
+msgid ""
+"Check this box to provide the facility to select the above three methods for "
+"gift card products"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:146
+msgid "Customer can select below methods"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:152
+msgid "Customer can select"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:156
+msgid ""
+"Check this box to allow customer to select methods on Gift Card Products."
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:160
+#: includes/woocommerce-ultimate-gift-card-class.php:2404
+msgid "Email To Recipient"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:163
+#: function/woocommerce-ultimate-gift-card-function.php:3600
+#: function/woocommerce-ultimate-gift-card-function.php:5535
+msgid "Downloadable"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:166
+#: function/woocommerce-ultimate-gift-card-function.php:5538
+#: includes/woocommerce-ultimate-gift-card-class.php:2420
+msgid "Shipping"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:173
+msgid "Apply Coupon on Shipping & Tax"
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:177
+msgid ""
+"Check this box to enable the Coupon to be applied on Shipping and Tax. The "
+"coupon will be applied on the Cart Total."
+msgstr ""
+
+#: Shipping/admin/shipping-setting.php:181
+msgid ""
+"Enable this field to apply Coupon on Cart Total instead of Cart Subtotal"
+msgstr ""
+
+#: Shipping/includes/woocommerce-shipping-addon-class.php:100
+#: Shipping/woocommerce/customized_temp.php:149
+#: function/woocommerce-ultimate-gift-card-function.php:3050
+#: function/woocommerce-ultimate-gift-card-function.php:3607
+#: function/woocommerce-ultimate-gift-card-function.php:5505
+msgid "Delivery Method"
+msgstr ""
+
+#: Shipping/includes/woocommerce-shipping-addon-class.php:109
+msgid "Add License"
+msgstr ""
+
+#: Shipping/includes/woocommerce-shipping-addon-class.php:111
+msgid "Customizable Gift Card"
+msgstr ""
+
+#: Shipping/includes/woocommerce-shipping-addon-class.php:176
+msgid "Failed to create Product!"
+msgstr ""
+
+#: Shipping/includes/woocommerce-shipping-addon-class.php:240
+msgid "Successfully Created!"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:277
+msgid "Select your Gift Card Value"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:281
+#: function/woocommerce-ultimate-gift-card-function.php:2423
+msgid "Enter Gift Card Value:"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:284
+msgid "Select Gift Card Price :"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:468
+msgid "Image cannot upload right now, please try later!"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:486
+msgid "Successfully Uploaded!"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:488
+#: function/woocommerce-ultimate-gift-card-function.php:1737
+msgid "Invalid file type."
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:491
+msgid "No file uploaded."
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:560
+msgid "Chosen Image"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:566
+msgid "File Name"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:694
+#: Shipping/woocommerce/customized_temp.php:117
+msgid "ED:"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:695
+#: admin/template/offline-gift.php:51 admin/template/offline-gift.php:523
+#: function/woocommerce-ultimate-gift-card-function.php:3025
+#: function/woocommerce-ultimate-gift-card-function.php:3585
+#: function/woocommerce-ultimate-gift-card-function.php:5499
+#: includes/woocommerce-ultimate-gift-card-class.php:896
+#: includes/woocommerce-ultimate-gift-card-class.php:924
+msgid "From"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:702
+msgid "ED-"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:702
+msgid "From:"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:813
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:839
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:864
+msgid "Receiver's Email"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:821
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:829
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:847
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:855
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:872
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:880
+msgid "Receiver's Name"
+msgstr ""
+
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:921
+#: Shipping/public/mwb-wgm-shipping-public-manager.php:964
+#: function/woocommerce-ultimate-gift-card-function.php:1143
+#: function/woocommerce-ultimate-gift-card-function.php:1499
+#: function/woocommerce-ultimate-gift-card-function.php:5280
+#: function/woocommerce-ultimate-gift-card-function.php:5316
+#: function/woocommerce-ultimate-gift-card-function.php:5350
+#: function/woocommerce-ultimate-gift-card-function.php:5756
+#: function/woocommerce-ultimate-gift-card-function.php:6198
+#: function/woocommerce-ultimate-gift-card-function.php:6234
+#: function/woocommerce-ultimate-gift-card-function.php:6268
+#: function/woocommerce-ultimate-gift-card-function.php:6334
+#: includes/woocommerce-ultimate-gift-card-class.php:296
+#: includes/woocommerce-ultimate-gift-card-class.php:460
+#: includes/woocommerce-ultimate-gift-card-class.php:1061
+#: includes/woocommerce-ultimate-gift-card-class.php:1357
+msgid "No Expiration"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:88
+msgid "Gift Card Design"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:111
+#: admin/template/offline-gift.php:615
+#: function/woocommerce-ultimate-gift-card-function.php:1697
+#: function/woocommerce-ultimate-gift-card-function.php:3233
+#: includes/woocommerce-ultimate-gift-card-class.php:630
+msgid "Preview"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:122
+msgid "A gift is waiting for you!"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:123
+#: Shipping/woocommerce/customized_temp.php:151
+msgid "From: "
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:123
+msgid "Your Name"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:132 mwb-wgm-gdpr.php:70
+msgid "Gift Card Details"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:140
+#: function/woocommerce-ultimate-gift-card-function.php:3014
+msgid "Select Date"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:146
+msgid "Gift Message "
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:147
+#: function/woocommerce-ultimate-gift-card-function.php:3030
+#: function/woocommerce-ultimate-gift-card-function.php:3592
+#: mwb-wgm-gdpr.php:151
+msgid "Gift Message"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:151
+msgid "Buyer's Name: "
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:156
+msgid "Buy Now"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:199
+#: Shipping/woocommerce/customized_temp.php:237
+#: admin/template/email-setting.php:141
+#: function/woocommerce-ultimate-gift-card-function.php:3169
+msgid "Upload Image"
+msgstr ""
+
+#: Shipping/woocommerce/customized_temp.php:200
+#: Shipping/woocommerce/customized_temp.php:238
+msgid "(Suggested Dimension: 600*400)"
+msgstr ""
+
+#: admin/template/coupon-template.php:12
+msgid "Hello, This is the notification for your coupon amount."
+msgstr ""
+
+#: admin/template/coupon-template.php:12 admin/template/email-setting.php:59
+msgid "You have left with amount of "
+msgstr ""
+
+#: admin/template/coupon-template.php:13 admin/template/email-setting.php:60
+msgid "Thank You"
+msgstr ""
+
+#: admin/template/discount-setting.php:37
+#: admin/template/thankyou-order-setting.php:44
+msgid "Settings Saved Successfully!"
+msgstr ""
+
+#: admin/template/discount-setting.php:51
+#: admin/template/discount-setting.php:59
+msgid "Enable Discount on Gift Card Products"
+msgstr ""
+
+#: admin/template/discount-setting.php:55
+msgid "Check this box to enable Discount for Gift Card Products"
+msgstr ""
+
+#: admin/template/discount-setting.php:65
+msgid "Select Discount Type"
+msgstr ""
+
+#: admin/template/discount-setting.php:69
+msgid "Choose the Discount Type for Gift Card Products"
+msgstr ""
+
+#: admin/template/discount-setting.php:74
+#: admin/template/thankyou-order-setting.php:130
+msgid "Fixed"
+msgstr ""
+
+#: admin/template/discount-setting.php:75
+#: admin/template/thankyou-order-setting.php:131
+msgid "Percentage"
+msgstr ""
+
+#: admin/template/discount-setting.php:82
+msgid "Enter Discount within Price Range"
+msgstr ""
+
+#: admin/template/discount-setting.php:88
+#: admin/template/thankyou-order-setting.php:159
+msgid "Minimum"
+msgstr ""
+
+#: admin/template/discount-setting.php:89
+#: admin/template/thankyou-order-setting.php:160
+msgid "Maximum"
+msgstr ""
+
+#: admin/template/discount-setting.php:93
+msgid "Discount Amount"
+msgstr ""
+
+#: admin/template/discount-setting.php:97
+msgid "Discount Percentage(%)"
+msgstr ""
+
+#: admin/template/discount-setting.php:101
+#: admin/template/thankyou-order-setting.php:172
+msgid "Action"
+msgstr ""
+
+#: admin/template/discount-setting.php:126
+#: admin/template/discount-setting.php:151
+#: admin/template/thankyou-order-setting.php:196
+#: admin/template/thankyou-order-setting.php:221
+#: includes/woocommerce-ultimate-gift-card-class.php:2163
+msgid "Remove"
+msgstr ""
+
+#: admin/template/discount-setting.php:159
+#: admin/template/thankyou-order-setting.php:229
+msgid "Add More"
+msgstr ""
+
+#: admin/template/email-setting.php:59
+msgid "Hello, This is the notification for your coupon amount. "
+msgstr ""
+
+#: admin/template/email-setting.php:91
+msgid "Manage Template"
+msgstr ""
+
+#: admin/template/email-setting.php:98
+msgid "Upload Default Logo"
+msgstr ""
+
+#: admin/template/email-setting.php:102
+msgid "Upload the image which is used as logo on your Email Template."
+msgstr ""
+
+#: admin/template/email-setting.php:106
+msgid "Upload Logo"
+msgstr ""
+
+#: admin/template/email-setting.php:119
+msgid "Logo Dimension( Height and Width )"
+msgstr ""
+
+#: admin/template/email-setting.php:123
+msgid "Set the height and width of the logo in the email template."
+msgstr ""
+
+#: admin/template/email-setting.php:126
+msgid "Height"
+msgstr ""
+
+#: admin/template/email-setting.php:127
+msgid "Width"
+msgstr ""
+
+#: admin/template/email-setting.php:133
+msgid "Email Default Event Image"
+msgstr ""
+
+#: admin/template/email-setting.php:137
+msgid ""
+"Upload image which is used as a default Event/Occasion in Email Template."
+msgstr ""
+
+#: admin/template/email-setting.php:153
+msgid "Email Background Color"
+msgstr ""
+
+#: admin/template/email-setting.php:157
+msgid "Set the background color of Email Template."
+msgstr ""
+
+#: admin/template/email-setting.php:168
+#: includes/woocommerce-ultimate-gift-card-class.php:673
+#: includes/woocommerce-ultimate-gift-card-class.php:698
+msgid "Custom CSS"
+msgstr ""
+
+#: admin/template/email-setting.php:172
+msgid "Write the custom CSS for the Email Template."
+msgstr ""
+
+#: admin/template/email-setting.php:182
+msgid "Gift Card Message Length"
+msgstr ""
+
+#: admin/template/email-setting.php:186
+msgid ""
+"Enter the Gift Card Message length, used to limit the number of characters "
+"entered by the customers."
+msgstr ""
+
+#: admin/template/email-setting.php:195
+msgid "Default Gift Card Message"
+msgstr ""
+
+#: admin/template/email-setting.php:199
+msgid "Set the Default Message for Gift Card."
+msgstr ""
+
+#: admin/template/email-setting.php:210
+#: function/woocommerce-ultimate-gift-card-function.php:4502
+#: function/woocommerce-ultimate-gift-card-function.php:4644
+msgid "Disclaimer Text"
+msgstr ""
+
+#: admin/template/email-setting.php:214
+msgid "Set the Disclaimer Text for Email Template."
+msgstr ""
+
+#: admin/template/email-setting.php:237
+msgid "Mail Setting"
+msgstr ""
+
+#: admin/template/email-setting.php:242
+msgid "Gift Card Email Subject"
+msgstr ""
+
+#: admin/template/email-setting.php:247
+msgid "Email Subject for Gift Card Mail."
+msgstr ""
+
+#: admin/template/email-setting.php:253
+msgid ""
+"Use [SITENAME] shortcode as the name of the site and [BUYEREMAILADDRESS] "
+"shortcode as buyer email address to be placed dynamically"
+msgstr ""
+
+#: admin/template/email-setting.php:260
+msgid "Email Subject to Sender"
+msgstr ""
+
+#: admin/template/email-setting.php:265
+msgid "Email Subject for notifying receiver about Gift Card Mail send."
+msgstr ""
+
+#: admin/template/email-setting.php:275 admin/template/email-setting.php:377
+msgid "Email Notification to Sender"
+msgstr ""
+
+#: admin/template/email-setting.php:280
+msgid ""
+"Write the Email Content for Buyer who should acknowledge that his/her Gift "
+"Card has been sent successfully"
+msgstr ""
+
+#: admin/template/email-setting.php:283
+msgid "You may use shortcode [TO] for placing the Recipient Email dynamically"
+msgstr ""
+
+#: admin/template/email-setting.php:303
+msgid "Downloadable Gift Card Email Subject for Buyer"
+msgstr ""
+
+#: admin/template/email-setting.php:308
+msgid ""
+"Downloadable Gift Card Email Subject for Gift Card Mail when received by the "
+"buyer."
+msgstr ""
+
+#: admin/template/email-setting.php:314
+msgid ""
+"Use [SITENAME] shortcode as the name of the site  to be placed dynamically"
+msgstr ""
+
+#: admin/template/email-setting.php:319
+msgid "Gift Card Email Subject for Admin"
+msgstr ""
+
+#: admin/template/email-setting.php:324
+msgid ""
+"This is the subject of the Gift Card mail that will be sent to the admin "
+"when the buyer purchases the Gift Card so that he can ship it to the "
+"shipping address."
+msgstr ""
+
+#: admin/template/email-setting.php:330
+msgid ""
+"Use [SITENAME] shortcode as the name of the site and [ORDERID] shortcode as "
+"the order id of the product to be placed dynamically"
+msgstr ""
+
+#: admin/template/email-setting.php:339
+msgid "Left Coupon Amount Mail Setting"
+msgstr ""
+
+#: admin/template/email-setting.php:344
+msgid "Disable Coupn Amount Notification Email"
+msgstr ""
+
+#: admin/template/email-setting.php:349
+msgid "Check this if you want to disable Coupon Amount Notification Email"
+msgstr ""
+
+#: admin/template/email-setting.php:352
+msgid "Disable Coupon Amount Notification Email"
+msgstr ""
+
+#: admin/template/email-setting.php:360
+msgid "Coupon Email Subject"
+msgstr ""
+
+#: admin/template/email-setting.php:365
+msgid "Email Subject for Coupon Mail."
+msgstr ""
+
+#: admin/template/email-setting.php:371
+msgid ""
+"Use [SITENAME] shortcode as the name of the site to be placed dynamically"
+msgstr ""
+
+#: admin/template/email-setting.php:383
+msgid ""
+"Write the Email Content to notify the user about their usage of coupon "
+"amount."
+msgstr ""
+
+#: admin/template/email-setting.php:386
+msgid ""
+"Use [COUPONAMOUNT] shortcode as coupon amount to be placed dynamically. Here "
+"the [DISCLAIMER] shortcode would be replaced by the above Disclaimer text "
+"field"
+msgstr ""
+
+#: admin/template/export-coupon.php:14
+msgid "Export Online Coupons Details"
+msgstr ""
+
+#: admin/template/export-coupon.php:18
+msgid ""
+"You can export a CSV report of all the generated coupons from the orders."
+msgstr ""
+
+#: admin/template/export-coupon.php:21 admin/template/export-coupon.php:33
+msgid "Export CSV"
+msgstr ""
+
+#: admin/template/export-coupon.php:26
+msgid "Export Offline Coupons Details"
+msgstr ""
+
+#: admin/template/export-coupon.php:30
+msgid "You can export all the offline generated coupons from the orders."
+msgstr ""
+
+#: admin/template/export-coupon.php:40
+msgid "Import Gift Coupons"
+msgstr ""
+
+#: admin/template/export-coupon.php:45 admin/template/export-coupon.php:80
+#: admin/template/offline-gift.php:637 admin/template/offline-gift.php:751
+msgid "Instructions"
+msgstr ""
+
+#: admin/template/export-coupon.php:46
+msgid ""
+"Import Gift Coupons for sending your codes rather than system generated one, "
+"we do not provide the Price field here as it will take the value of Gift "
+"Card on purchasing. You need to choose a CSV file and click Import"
+msgstr ""
+
+#: admin/template/export-coupon.php:47
+msgid ""
+"CSV for Gift Coupons must have 3 columns in this order ( Coupon Code, Expiry "
+"Date, Usage Limit. Also, the first row must be the respective headings. )"
+msgstr ""
+
+#: admin/template/export-coupon.php:48
+msgid ""
+"You may leave the Expiry Date field empty if you want to set your gift "
+"coupons with \"No Expiry\". The Expiry Date should be in days, which will be "
+"calculated after it will get assigned to particular product"
+msgstr ""
+
+#: admin/template/export-coupon.php:52 admin/template/export-coupon.php:88
+#: admin/template/offline-gift.php:644 admin/template/offline-gift.php:793
+msgid "Choose a CSV file:"
+msgstr ""
+
+#: admin/template/export-coupon.php:58 admin/template/export-coupon.php:94
+#: admin/template/offline-gift.php:650 admin/template/offline-gift.php:799
+msgid "Maximum size:128 MB"
+msgstr ""
+
+#: admin/template/export-coupon.php:61 admin/template/export-coupon.php:97
+#: admin/template/offline-gift.php:653 admin/template/offline-gift.php:802
+msgid "Export Demo CSV"
+msgstr ""
+
+#: admin/template/export-coupon.php:68 admin/template/export-coupon.php:104
+#: admin/template/offline-gift.php:660 admin/template/offline-gift.php:809
+#: includes/woocommerce-ultimate-gift-card-class.php:2474
+msgid "Import"
+msgstr ""
+
+#: admin/template/export-coupon.php:75
+msgid "Import Gift Products"
+msgstr ""
+
+#: admin/template/export-coupon.php:81
+msgid ""
+"Import Gift Products along with your own custom codes. You need to choose a "
+"CSV file and click Import"
+msgstr ""
+
+#: admin/template/export-coupon.php:82
+msgid ""
+"CSV for Gift Products must have 6 columns in this order (Product Image URL, "
+"Gift Card Name, Gift Card Price, Gift Card Codes, Gift Card Expiry, Gift "
+"Card Template Name. Also first row must have the respective headings. )"
+msgstr ""
+
+#: admin/template/export-coupon.php:83
+msgid ""
+"You may leave Gift Card Expiry field empty if you want to set your \"Gift "
+"Card Expiry\" with \"No Expiry\" & also you may leave blank \"Gift Card "
+"Codes\" if you want to assign that product with system generated code"
+msgstr ""
+
+#: admin/template/export-coupon.php:84
+msgid ""
+"Gift Card Expiry should be in Days(i.e 2 or 3). It will be calculated after "
+"purchasing"
+msgstr ""
+
+#: admin/template/export-coupon.php:168
+msgid "Coupons Imported Successfully!"
+msgstr ""
+
+#: admin/template/export-coupon.php:174
+msgid "Fail Due To Some Error"
+msgstr ""
+
+#: admin/template/export-coupon.php:232 admin/template/export-coupon.php:269
+#: admin/template/export-coupon.php:292 admin/template/offline-gift.php:703
+msgid "Fail due to some error"
+msgstr ""
+
+#: admin/template/export-coupon.php:273
+msgid "Product name or price empty !!"
+msgstr ""
+
+#: admin/template/export-coupon.php:277
+msgid "Columns are not appropriate"
+msgstr ""
+
+#: admin/template/export-coupon.php:283
+msgid "File Can not be opened"
+msgstr ""
+
+#: admin/template/export-coupon.php:288
+msgid "File does not exist"
+msgstr ""
+
+#: admin/template/export-coupon.php:298
+msgid "Gift Card Products Imported Successfully!"
+msgstr ""
+
+#: admin/template/export-coupon.php:387 admin/template/offline-gift.php:582
+#: admin/template/offline-gift.php:763
+#: function/woocommerce-ultimate-gift-card-function.php:2200
+#: includes/woocommerce-ultimate-gift-card-class.php:1801
+#: includes/woocommerce-ultimate-gift-card-class.php:1803
+#: includes/woocommerce-ultimate-gift-card-class.php:2020
+#: includes/woocommerce-ultimate-gift-card-class.php:2586
+#: woocommerce-ultimate-gift-card.php:1012
+#: woocommerce-ultimate-gift-card.php:1026
+#: woocommerce-ultimate-gift-card.php:1027
+msgid "Gift Card"
+msgstr ""
+
+#: admin/template/general-setting.php:132
+msgid "Check this box to enable Gift Card"
+msgstr ""
+
+#: admin/template/general-setting.php:136
+msgid "Enable WooCommerce Gift Card"
+msgstr ""
+
+#: admin/template/general-setting.php:142
+msgid "Enable Tax"
+msgstr ""
+
+#: admin/template/general-setting.php:146
+msgid "Check this box to enable tax for Gift Card product."
+msgstr ""
+
+#: admin/template/general-setting.php:150
+msgid "Enable Tax Calculation for Gift Card"
+msgstr ""
+
+#: admin/template/general-setting.php:156
+msgid "Enable Date feature"
+msgstr ""
+
+#: admin/template/general-setting.php:160
+msgid ""
+"Check this box to enable Gift Card send to the receiver on selected date."
+msgstr ""
+
+#: admin/template/general-setting.php:164
+msgid "Enable Gift Card Product send on selected date"
+msgstr ""
+
+#: admin/template/general-setting.php:171
+msgid "Date format"
+msgstr ""
+
+#: admin/template/general-setting.php:175
+msgid "Select the date format which is used on the front end."
+msgstr ""
+
+#: admin/template/general-setting.php:180
+msgid "Select Date Format"
+msgstr ""
+
+#: admin/template/general-setting.php:265
+msgid "Enable Listing Shop Page"
+msgstr ""
+
+#: admin/template/general-setting.php:269
+msgid "Check this box to enable Gift Card product listing on shop page."
+msgstr ""
+
+#: admin/template/general-setting.php:273
+msgid "Enable Gift Card Product listing on shop page"
+msgstr ""
+
+#: admin/template/general-setting.php:280
+msgid "Individual Use"
+msgstr ""
+
+#: admin/template/general-setting.php:284
+msgid ""
+"Check this box if the Gift Card Coupon cannot be used in conjunction with "
+"other Gift Cards/Coupons."
+msgstr ""
+
+#: admin/template/general-setting.php:288
+msgid "Allow Gift Card to use Individually"
+msgstr ""
+
+#: admin/template/general-setting.php:295
+msgid "Free Shipping"
+msgstr ""
+
+#: admin/template/general-setting.php:299
+msgid ""
+"Check this box if the coupon grants free shipping. A free shipping method "
+"must be enabled in your shipping zone and be set to require \"a valid free "
+"shipping coupon\" (see the \"Free Shipping Requires\" setting)."
+msgstr ""
+
+#: admin/template/general-setting.php:303
+msgid "Allow Gift Card on Free Shipping"
+msgstr ""
+
+#: admin/template/general-setting.php:309
+msgid "Gift Card Before Tax Calculation "
+msgstr ""
+
+#: admin/template/general-setting.php:313
+msgid "Check this box if Gift Card Coupon is applied after amount calculation."
+msgstr ""
+
+#: admin/template/general-setting.php:317
+msgid "Apply Gift Card Before Tax"
+msgstr ""
+
+#: admin/template/general-setting.php:324
+msgid "Gift Card Coupon Length"
+msgstr ""
+
+#: admin/template/general-setting.php:328
+msgid ""
+"Enter Gift Card coupon length excluding the prefix.(Minimum length is set to "
+"5)"
+msgstr ""
+
+#: admin/template/general-setting.php:337
+msgid "Gift Card Prefix"
+msgstr ""
+
+#: admin/template/general-setting.php:341
+msgid "Enter Gift Card Prefix. Ex: PREFIX_CODE"
+msgstr ""
+
+#: admin/template/general-setting.php:349
+msgid "Gift Card Expiry After Days"
+msgstr ""
+
+#: admin/template/general-setting.php:353
+msgid ""
+"Enter number of days after purchased Gift Card is expired. Keep value \"1\" "
+"for one day expiry when order is completed. Keep value \"0\" for no expiry."
+msgstr ""
+
+#: admin/template/general-setting.php:361
+msgid "Minimum Spend"
+msgstr ""
+
+#: admin/template/general-setting.php:365
+msgid ""
+"This field allows you to set the minimum spend (subtotal, including taxes) "
+"allowed to use the Gift Card coupon."
+msgstr ""
+
+#: admin/template/general-setting.php:373
+msgid "Maximum Spend"
+msgstr ""
+
+#: admin/template/general-setting.php:377
+msgid ""
+"This field allows you to set the maximum spend (subtotal, including taxes) "
+"allowed when using the Gift Card coupon."
+msgstr ""
+
+#: admin/template/general-setting.php:385
+msgid "Gift Card No of time usage"
+msgstr ""
+
+#: admin/template/general-setting.php:389
+msgid "How many times this coupon can be used before Gift Card is void."
+msgstr ""
+
+#: admin/template/general-setting.php:398
+msgid "Enable Payment Gateways for Gift Card"
+msgstr ""
+
+#: admin/template/general-setting.php:403
+msgid ""
+"If you want to enable selected payment gateways then choose those payment "
+"gateways here Otherwise default payment gateways is enabled for Gift Card."
+msgstr ""
+
+#: admin/template/general-setting.php:424
+msgid ""
+"Note: Enabling COD is just for testing purpose for Shipping functionality, "
+"Try to avoid it if Shipping functionality is not enable"
+msgstr ""
+
+#: admin/template/general-setting.php:433
+msgid "Disable Category"
+msgstr ""
+
+#: admin/template/general-setting.php:437
+msgid ""
+"Check this box to do not assign Gift Card categories to Gift Card products "
+"forcefully."
+msgstr ""
+
+#: admin/template/general-setting.php:441
+msgid "Enable it for changing the Gift Card category"
+msgstr ""
+
+#: admin/template/general-setting.php:443
+msgid ""
+"Note: Check this box only if you want to change the category for Gift Card "
+"Product.You have to select the category everytime you create a Gift Card "
+"product. Default Gift Card category will not be assigned automatically."
+msgstr ""
+
+#: admin/template/offline-gift.php:29
+msgid "Not Scheduled"
+msgstr ""
+
+#: admin/template/offline-gift.php:35
+msgid "RESEND"
+msgstr ""
+
+#: admin/template/offline-gift.php:48
+msgid "ID"
+msgstr ""
+
+#: admin/template/offline-gift.php:49
+msgid "Order Date"
+msgstr ""
+
+#: admin/template/offline-gift.php:50 admin/template/offline-gift.php:509
+#: function/woocommerce-ultimate-gift-card-function.php:3579
+#: function/woocommerce-ultimate-gift-card-function.php:5496
+#: includes/woocommerce-ultimate-gift-card-class.php:895
+#: includes/woocommerce-ultimate-gift-card-class.php:923
+msgid "To"
+msgstr ""
+
+#: admin/template/offline-gift.php:52
+msgid "Messsage"
+msgstr ""
+
+#: admin/template/offline-gift.php:53
+#: includes/woocommerce-ultimate-gift-card-class.php:2131
+#: includes/woocommerce-ultimate-gift-card-class.php:2145
+msgid "Price"
+msgstr ""
+
+#: admin/template/offline-gift.php:54
+msgid "Gift Card Coupon"
+msgstr ""
+
+#: admin/template/offline-gift.php:55 admin/template/offline-gift.php:494
+msgid "Schedule Date"
+msgstr ""
+
+#: admin/template/offline-gift.php:56
+msgid "Resend"
+msgstr ""
+
+#: admin/template/offline-gift.php:80
+msgid "Delete"
+msgstr ""
+
+#: admin/template/offline-gift.php:105
+msgid "Offline Gift Card Deleted"
+msgstr ""
+
+#: admin/template/offline-gift.php:107 admin/template/offline-gift.php:740
+msgid "Dismiss this notice."
+msgstr ""
+
+#: admin/template/offline-gift.php:204 admin/template/offline-gift.php:213
+#: admin/template/offline-gift.php:218 admin/template/offline-gift.php:222
+#: admin/template/offline-gift.php:226
+msgid "File not imported due to some error."
+msgstr ""
+
+#: admin/template/offline-gift.php:231 admin/template/offline-gift.php:474
+msgid "Please create Gift Card Product First."
+msgstr ""
+
+#: admin/template/offline-gift.php:253
+msgid "File imported successfully."
+msgstr ""
+
+#: admin/template/offline-gift.php:379
+msgid "No Expiry"
+msgstr ""
+
+#: admin/template/offline-gift.php:456
+msgid "Gift Card Created and Mail is sent to Sender and Receiver. Code is"
+msgstr ""
+
+#: admin/template/offline-gift.php:465
+msgid "Gift Card Created and Mail will be sent on the scheduled date."
+msgstr ""
+
+#: admin/template/offline-gift.php:488
+#: includes/woocommerce-ultimate-gift-card-class.php:1805
+msgid "Add New Gift Card"
+msgstr ""
+
+#: admin/template/offline-gift.php:489
+msgid "VIEW LIST"
+msgstr ""
+
+#: admin/template/offline-gift.php:498
+msgid ""
+"Select the scheduled date for sending the gift card on the specified date."
+msgstr ""
+
+#: admin/template/offline-gift.php:503
+msgid "Leave this field empty if you want to send the Gift Card right now."
+msgstr ""
+
+#: admin/template/offline-gift.php:513
+msgid "Enter the email id of the recipient."
+msgstr ""
+
+#: admin/template/offline-gift.php:517
+#: function/woocommerce-ultimate-gift-card-function.php:1531
+#: function/woocommerce-ultimate-gift-card-function.php:6444
+#: includes/woocommerce-ultimate-gift-card-class.php:476
+msgid "to@example.com"
+msgstr ""
+
+#: admin/template/offline-gift.php:527
+msgid "Enter the email id of the sender."
+msgstr ""
+
+#: admin/template/offline-gift.php:531
+#: function/woocommerce-ultimate-gift-card-function.php:1530
+#: function/woocommerce-ultimate-gift-card-function.php:6443
+#: includes/woocommerce-ultimate-gift-card-class.php:475
+msgid "from@example.com"
+msgstr ""
+
+#: admin/template/offline-gift.php:538
+msgid "Amount"
+msgstr ""
+
+#: admin/template/offline-gift.php:542
+msgid "Enter the Gift Card amount."
+msgstr ""
+
+#: admin/template/offline-gift.php:552
+msgid "Custom Coupon Code"
+msgstr ""
+
+#: admin/template/offline-gift.php:556
+msgid ""
+"Enter the Gift Coupon Manual, Leave blank if you need system generated code"
+msgstr ""
+
+#: admin/template/offline-gift.php:567
+#: function/woocommerce-ultimate-gift-card-function.php:5502
+#: includes/woocommerce-ultimate-gift-card-class.php:897
+#: includes/woocommerce-ultimate-gift-card-class.php:925
+msgid "Message"
+msgstr ""
+
+#: admin/template/offline-gift.php:571
+msgid "Enter the Gift Card message."
+msgstr ""
+
+#: admin/template/offline-gift.php:586 admin/template/offline-gift.php:767
+msgid "Select the Gift card product."
+msgstr ""
+
+#: admin/template/offline-gift.php:604
+msgid "No Gift Card Product Present, Please Add Gift Card Product first"
+msgstr ""
+
+#: admin/template/offline-gift.php:622
+msgid "Save & Send"
+msgstr ""
+
+#: admin/template/offline-gift.php:632
+msgid "Import Offline Coupons"
+msgstr ""
+
+#: admin/template/offline-gift.php:638
+msgid ""
+"It just provides you the way from where you can import your coupons in bulk "
+"and can provide them Manually to your Customers. You need to choose a CSV "
+"file and click Import"
+msgstr ""
+
+#: admin/template/offline-gift.php:639
+msgid ""
+"CSV for Offline Coupons must have 4 columns in this order ( Coupon Code, "
+"Expiry Date, Usage Limit, Price. Also, the first row must be the respective "
+"headings. )"
+msgstr ""
+
+#: admin/template/offline-gift.php:640
+msgid ""
+"You may leave Expiry Date field empty if you want to set your gift coupons "
+"with \"No Expiration\". The Expiry Date format must be in (YYYY-MM-DD), also "
+"may leave Usage Limit for setting this for \"No Usage Limit\""
+msgstr ""
+
+#: admin/template/offline-gift.php:700
+msgid "Coupons imported successfully."
+msgstr ""
+
+#: admin/template/offline-gift.php:707
+msgid "Coupon Code Fields are empty."
+msgstr ""
+
+#: admin/template/offline-gift.php:711
+msgid "Columns are not appropriate."
+msgstr ""
+
+#: admin/template/offline-gift.php:716
+msgid "File cannot be opened."
+msgstr ""
+
+#: admin/template/offline-gift.php:720
+msgid "File does not exist."
+msgstr ""
+
+#: admin/template/offline-gift.php:724
+msgid "File type not supported."
+msgstr ""
+
+#: admin/template/offline-gift.php:728
+msgid "Please choose a valid file"
+msgstr ""
+
+#: admin/template/offline-gift.php:732
+msgid "Offline Gift Card List"
+msgstr ""
+
+#: admin/template/offline-gift.php:752
+msgid ""
+"Import Offline Gift Card CSV for sending offline gift cards. You need to "
+"choose a CSV file and click Upload"
+msgstr ""
+
+#: admin/template/offline-gift.php:753
+msgid ""
+"CSV for Offline Gift Card must have 5 columns in this order ( To, From, "
+"Message, Price, Schedule Date. Also, the first row must be the respective "
+"headings. )"
+msgstr ""
+
+#: admin/template/offline-gift.php:754
+msgid ""
+"You may leave Schedule Date field empty if you want to send gift card today. "
+"The Schedule Date format must be in ( YYYY-MM-DD )"
+msgstr ""
+
+#: admin/template/offline-gift.php:785
+msgid "No Gift Card Product Present"
+msgstr ""
+
+#: admin/template/offline-gift.php:817
+#: includes/woocommerce-ultimate-gift-card-class.php:1804
+msgid "Add New"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:155
+msgid "Enable Bcc option for Gift Card Mails"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:159
+msgid "After Enabling this buyer will get exact same mail as recipient"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:163
+msgid "Enable Bcc Option For Gift Card Mails"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:169
+msgid "Disable Apply Coupon Fields "
+msgstr ""
+
+#: admin/template/other-additional-setting.php:173
+msgid ""
+"Check this if you want to disable Apply Coupon Fields if there only Gift "
+"Card Products are on Cart Page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:177
+msgid "Disable Apply Coupon Fields"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:184
+#: admin/template/other-additional-setting.php:192
+msgid "Disable Resend Button"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:188
+msgid "Check this if you want to disable Resend Button At Front End"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:198
+#: admin/template/other-additional-setting.php:206
+msgid "Disable Send Today Button"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:202
+msgid "Check this if you want to disable Send Today Button At Front End"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:212
+#: admin/template/other-additional-setting.php:220
+msgid "Disable Preview Button"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:216
+msgid "Check this if you want to disable Preview Button At Front End"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:226
+msgid "Enable Pdf Feature"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:230
+msgid ""
+"After Enabling this customer will get gift card mails along with an attached "
+"pdf"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:234
+msgid ""
+"Enable PDF option for Gift Card Mails ( Please import pdf supported "
+"templates. )"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:240
+#: admin/template/other-additional-setting.php:244
+msgid "Select the Pdf Library"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:254
+msgid "MPdf"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:257
+msgid "WKHTMLTOPDF"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:263
+msgid "Select the Pdf Template Size"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:267
+msgid "Select the Pdf Template Size (i.e A3 or A4)"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:272
+msgid "A3 Format"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:273
+msgid "A4 Format"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:280
+msgid "Enable Browse Image for Gift Card"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:284
+msgid ""
+"Check this box to enable image browse option for customers on purchasing "
+"Gift Card."
+msgstr ""
+
+#: admin/template/other-additional-setting.php:288
+msgid "Enable Browse image for customers for gift card products"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:294
+msgid "\"Email To Recipient\" Text"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:298
+#: admin/template/other-additional-setting.php:322
+#: admin/template/other-additional-setting.php:346
+msgid "The entered text will get displayed on Gift Card Product Single Page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:306
+#: admin/template/other-additional-setting.php:330
+#: admin/template/other-additional-setting.php:354
+msgid "Description for Above"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:310
+msgid ""
+"The entered text will get displayed on Gift Card Product Single Page, below "
+"the \"Email to Recipient Option\""
+msgstr ""
+
+#: admin/template/other-additional-setting.php:318
+msgid "\"You Print & Give\" Text"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:334
+msgid ""
+"The entered text will get displayed on Gift Card Product Single Page,below "
+"the \"You Print & give to recepient\" option"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:342
+msgid "\"Ship Your Card\" Text"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:358
+msgid ""
+"The entered text will get displayed on Gift Card Product Single Page,below "
+"the \"Want to ship your card\" option"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:366
+msgid "Making Optional \"To\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:370
+msgid "Check this if you want to remove validation from \"To\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:374
+msgid "Remove Validation from \"To\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:382
+msgid "Making Optional \"To Name\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:386
+msgid "Check this if you want to remove validation from \"To Name\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:390
+msgid "Remove Validation from \"To Name\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:399
+msgid "Making Optional \"From\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:403
+msgid "Check this if you want to remove validation from \"From\" field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:407
+msgid "Remove Validation from \"From\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:414
+msgid "Making Optional \"Gift Message\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:418
+msgid "Check this if you want to remove validation from \"Gift Message\""
+msgstr ""
+
+#: admin/template/other-additional-setting.php:422
+msgid "Remove Validation from \"Gift Message\" Field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:428
+msgid "Manual Increment usage count for Gift Coupon"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:432
+msgid ""
+"Check this if you want to increment usage count of gift coupons manually"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:436
+msgid "Update usage count for Gift Coupons manually"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:443
+msgid "Enable Product for Custom Page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:447
+msgid ""
+"Check this, If you want to display the Gift Card product in any custom pages "
+"you want (like: through product_page id=\"xyz\" shortcode)"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:451
+msgid "Display Gift Card Product in custom page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:457
+#: admin/template/other-additional-setting.php:466
+msgid "Select Custom Page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:461
+msgid ""
+"Select that custom page where you want to display the Gift Card with the "
+"shortcode product_page id=\"xyz\""
+msgstr ""
+
+#: admin/template/other-additional-setting.php:496
+#: admin/template/other-additional-setting.php:504
+msgid "Hide Gift Card Notice"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:500
+msgid "Check this if you want to hide \"Gift Card Notice\" from product page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:510
+#: admin/template/other-additional-setting.php:518
+msgid "Hide Featured/Thumbnail Image"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:514
+msgid ""
+"Check this if you want to hide \"Featured/Thumbnail image from Single "
+"Product Page\" from product page"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:524
+msgid "Disable Buyer Notification"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:528
+msgid ""
+"Check this if you want to disable the Buyer Notification about the \"Gift "
+"Card has been sent\""
+msgstr ""
+
+#: admin/template/other-additional-setting.php:532
+msgid "Disable the Notification"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:539
+msgid "Disable Quantity field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:543
+msgid "Check this if you want to disable the Quantity field\""
+msgstr ""
+
+#: admin/template/other-additional-setting.php:547
+msgid "Disable the Quantity field"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:554
+msgid "Email for Ship your Card Delivery Method"
+msgstr ""
+
+#: admin/template/other-additional-setting.php:558
+msgid ""
+"Enter the email where you want to email your gift card when the customer has "
+"chosen the \"Ship Your Card\" delivery method, Leave blank if you want to "
+"send this to Admin Default Email-Id"
+msgstr ""
+
+#: admin/template/product-setting.php:106
+msgid "Exclude Sale Items"
+msgstr ""
+
+#: admin/template/product-setting.php:110
+msgid ""
+"Check this box if the Gift Card Coupon should not apply to items on sale. "
+"Per-item coupons will only work if the item is not on sale. Per-cart coupons "
+"will only work if there are no sale items in the cart."
+msgstr ""
+
+#: admin/template/product-setting.php:114
+msgid "Enable to exclude Sale Items"
+msgstr ""
+
+#: admin/template/product-setting.php:120
+#: includes/woocommerce-ultimate-gift-card-class.php:2263
+#: includes/woocommerce-ultimate-gift-card-class.php:2284
+msgid "Exclude Products"
+msgstr ""
+
+#: admin/template/product-setting.php:124
+msgid ""
+"Products which must not be in the cart to use Gift Card coupon or, for "
+"\"Product Discounts\", which products are not discounted."
+msgstr ""
+
+#: admin/template/product-setting.php:130
+#: admin/template/product-setting.php:150
+#: admin/template/product-setting.php:212
+#: includes/woocommerce-ultimate-gift-card-class.php:2264
+#: includes/woocommerce-ultimate-gift-card-class.php:2285
+#: includes/woocommerce-ultimate-gift-card-class.php:2330
+#: includes/woocommerce-ultimate-gift-card-class.php:2351
+msgid "Search for a product&hellip;"
+msgstr ""
+
+#: admin/template/product-setting.php:170
+msgid "Exclude Product Category"
+msgstr ""
+
+#: admin/template/product-setting.php:174
+msgid ""
+"Product must not be in this category for the Gift Card coupon to remain "
+"valid or, for \"Product Discounts\", products in these categories will not "
+"be discounted."
+msgstr ""
+
+#: admin/template/product-setting.php:204
+#: includes/woocommerce-ultimate-gift-card-class.php:2329
+#: includes/woocommerce-ultimate-gift-card-class.php:2350
+msgid "Include Products"
+msgstr ""
+
+#: admin/template/product-setting.php:208
+msgid ""
+"Product that the coupon will be applied to, or that need to be in the cart "
+"in order for the \"Gift Card discount\" to be applied."
+msgstr ""
+
+#: admin/template/product-setting.php:228
+msgid "Include Product Category"
+msgstr ""
+
+#: admin/template/product-setting.php:232
+msgid ""
+"Product categories that the coupon will be applied to, or that need to be in "
+"the cart in order for the \"Gift Card discount\" to be applied."
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:139
+msgid "License Updated Successfully"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:142
+msgid "Domain Updated Successfully"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:145
+msgid "License & Domain Updated Successfully"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:170
+msgid "Get me My FREE redeem Link"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:171
+msgid "(you can delete your redeem link anytime)"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:176
+msgid "Hello Dear"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:177
+msgid "We are thrilled to announce that we have launched a"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:177
+msgid "FREE"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:177
+msgid ""
+"service to simplify the problem of redeeming gift cards at a retail store"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:179
+msgid ""
+"We have made this just on your demand so we would love your suggestion to "
+"improve it"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:181
+msgid "What it Contains"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:183
+msgid "Scan"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:184
+msgid "Redeem"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:185
+msgid "Recharge"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:186
+msgid "Reports"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:194
+msgid "Your Gift Card Redeem Details"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:200
+msgid "Gift Card Redeem Link"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:204
+msgid "please open the link to redeem the gift card"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:226
+msgid "Embedded Link"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:230
+msgid "Enter this code to add the redeem page in your site"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:254
+msgid "Open Shop"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:263
+msgid "To use redeem link as it is, follow the steps below"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:265
+msgid ""
+"Click on Open Shop button and login using the credentials provided in the "
+"received email"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:266
+#: admin/template/redeem-giftcard-settings.php:286
+msgid "Start Scan/Fetch and Redeem/Recharge"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:268
+msgid "To use the redeem link on the web store follow the steps below"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:270
+msgid "Create a page"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:271
+msgid "Copy the embed link and paste it in the created page"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:275
+msgid ""
+"Login using the credentials given in the received email Start Scan/Fetch and "
+"Redeem/Recharge"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:282
+msgid "To use the redeem link on this POS system, follow the steps below"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:284
+msgid "Copy the embed link and paste it on any page at POS"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:285
+msgid "Login using the credentials given in the received email"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:292
+msgid "See it in Action"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:303
+msgid "Email"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:307
+msgid "Enter the email for account creation"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:317
+msgid "Name"
+msgstr ""
+
+#: admin/template/redeem-giftcard-settings.php:321
+msgid "Enter the name for account creation"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:65
+msgid "Want to give ThankYou Gift coupon to your customers ?"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:69
+msgid ""
+"Check this box to enable gift coupon for those customers who had placed "
+"orders in your site"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:73
+msgid "Enable ThankYou Gift Coupon to Customers"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:79
+msgid "Select the Order Status"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:83
+msgid "Select the status when the ThankYou Gift Coupon would be send"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:88
+msgid "Order Creation"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:89
+msgid "Order is in Processing"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:90
+msgid "Order is in Complete"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:97
+msgid "Number of Orders, after which the thankyou gift card would sent"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:101
+msgid ""
+"Enter the number of orders, after that you want to give a thank you gift "
+"card to your customers"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:109
+msgid "ThankYou Coupon Expiry"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:113
+msgid ""
+"Enter number of days for Coupon Expiry,  Keep value \"1\" for one day expiry "
+"after generating coupon, Keep value \"0\" for no expiry."
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:121
+msgid "Select ThankYou Gift Coupon Type"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:125
+msgid "Choose the ThankYou Gift Coupon Type for Customers"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:138
+msgid "Enter a Thankyou Message for your customers"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:142
+msgid "This message will print inside the Thankyou Gift coupon Template"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:145
+msgid "You may use shortcodes [COUPONCODE], [COUPONAMOUNT] and [COUPONEXPIRY]"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:153
+msgid "Enter Coupon Amount within Order Range"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:164
+msgid "ThankYou Gift Coupon Amount"
+msgstr ""
+
+#: admin/template/thankyou-order-setting.php:168
+msgid "ThankYou Gift Coupon Percentage(%)"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:90
+msgid "Activate the License Key before "
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:93
+msgid ""
+" days of activation - You might risk losing data by then, and you will not "
+"be able to use the plugin !"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:93
+msgid " Activate now "
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:103
+msgid "Gift Card Settings"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:106
+msgid "General"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:107
+msgid "Products"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:108
+#: includes/woocommerce-ultimate-gift-card-class.php:2198
+msgid "Email Template"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:109
+msgid "Offline Gift Card"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:110
+msgid "Import/Export"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:111
+msgid "Other Setting"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:112
+msgid "Discount"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:113
+msgid "Thank You Order"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:114
+msgid "Gift Card Redeem"
+msgstr ""
+
+#: admin/woocommerce-ultimate-gift-card-setting.php:114
+msgid "New"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:139
+msgid "Terms And Conditions"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:265
+#: includes/woocommerce-ultimate-gift-card-class.php:165
+#: includes/woocommerce-ultimate-gift-card-class.php:971
+#: includes/woocommerce-ultimate-gift-card-class.php:1164
+#: includes/woocommerce-ultimate-gift-card-class.php:3020
+msgid "Mail sending failed due to some issue. Please try again."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:327
+#: function/woocommerce-ultimate-gift-card-function.php:376
+msgid "Mail already send on the scheduled date."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:470
+#: function/woocommerce-ultimate-gift-card-function.php:575
+msgid "Gift card  is Sent Successfully"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:635
+#: function/woocommerce-ultimate-gift-card-function.php:658
+msgid "Send Today"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:687
+msgid "Processing"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:688
+msgid "Completed"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1177
+#: function/woocommerce-ultimate-gift-card-function.php:5653
+#: includes/woocommerce-ultimate-gift-card-class.php:362
+#: includes/woocommerce-ultimate-gift-card-class.php:1095
+#: includes/woocommerce-ultimate-gift-card-class.php:1427
+msgid " Hurry!!! Gift Card is Received"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1204
+#: function/woocommerce-ultimate-gift-card-function.php:5712
+#: includes/woocommerce-ultimate-gift-card-class.php:410
+#: includes/woocommerce-ultimate-gift-card-class.php:1122
+#: includes/woocommerce-ultimate-gift-card-class.php:1479
+msgid " Gift Card is Sent Successfully"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1210
+#: function/woocommerce-ultimate-gift-card-function.php:5718
+#: includes/woocommerce-ultimate-gift-card-class.php:414
+#: includes/woocommerce-ultimate-gift-card-class.php:1128
+#: includes/woocommerce-ultimate-gift-card-class.php:1485
+msgid " Gift Card is Sent Successfully to the Email Id: [TO]"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1272
+msgid "Delivery Method: Please Select One Method"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1279
+msgid "Recipient Email: Field is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1282
+msgid "Recipient Email: Invalid email format"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1292
+msgid "Recipient Name: Field is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1301
+msgid "Message: Field is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1304
+#, php-format
+msgid "%1$sMessage: %2$sMessage length cannot exceed %3$s characters."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1311
+msgid "From: Field is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1532
+#: function/woocommerce-ultimate-gift-card-function.php:6445
+#: includes/woocommerce-ultimate-gift-card-class.php:477
+msgid "Your gift message will appear here which you send to your receiver. "
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1802
+#: function/woocommerce-ultimate-gift-card-function.php:1811
+#: function/woocommerce-ultimate-gift-card-function.php:1818
+msgid "Gift Card Notice"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1803
+#, php-format
+msgid "This gift card will expire  %s days after purchase."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1812
+#, php-format
+msgid "This gift card will expire %s days after purchase."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1819
+msgid "Gift Card has no expiration."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1909
+msgid "Download PDF"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1949
+msgid "Resend Gift Card Email"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1953
+msgid ""
+"If the recipient has not received your gift card email then you can resend "
+"the email."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:1955
+#: includes/woocommerce-ultimate-gift-card-class.php:1722
+msgid "Resend Mail"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2010
+#, php-format
+msgid "Price: %1$sField is empty"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2011
+#, php-format
+msgid "Send Date: %1$sField is empty"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2012
+#, php-format
+msgid "Recipient Email: %1$sField is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2013
+#, php-format
+msgid "Recipient Name: %1$sField is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2014
+#, php-format
+msgid "Recipient Email: %1$sInvalid email format."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2015
+#, php-format
+msgid "From: %1$sField is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2016
+#, php-format
+msgid "Delivery Method: %1$sPlease Select One Method"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2018
+#, php-format
+msgid "Message: %1$s Field is empty."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2019
+#, php-format
+msgid "Message: %1$sMessage length cannot exceed %2$scharacters."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2021
+#: function/woocommerce-ultimate-gift-card-function.php:2026
+#, php-format
+msgid "Price Range: %1$sPlease enter price within Range."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2023
+msgid "Please browse image files only"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2024
+#: function/woocommerce-ultimate-gift-card-function.php:2594
+#: function/woocommerce-ultimate-gift-card-function.php:2616
+#: function/woocommerce-ultimate-gift-card-function.php:2634
+#: function/woocommerce-ultimate-gift-card-function.php:2879
+#: function/woocommerce-ultimate-gift-card-function.php:2901
+#: function/woocommerce-ultimate-gift-card-function.php:2918
+msgid "Discounted Gift Card Price: "
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2025
+#: function/woocommerce-ultimate-gift-card-function.php:2600
+#: function/woocommerce-ultimate-gift-card-function.php:2622
+#: function/woocommerce-ultimate-gift-card-function.php:2640
+#: function/woocommerce-ultimate-gift-card-function.php:2713
+#: function/woocommerce-ultimate-gift-card-function.php:2725
+#: function/woocommerce-ultimate-gift-card-function.php:2734
+#: function/woocommerce-ultimate-gift-card-function.php:2885
+#: function/woocommerce-ultimate-gift-card-function.php:2907
+#: function/woocommerce-ultimate-gift-card-function.php:2924
+msgid "Gift Card Value: "
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2027
+#, php-format
+msgid "Price: %1$sEnter Valid Price"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2174
+#: function/woocommerce-ultimate-gift-card-function.php:5868
+msgid "Fields cannot be empty!"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2175
+msgid "Entered Code is not Valid"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2176
+msgid "Entered Email is not Valid"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2477
+msgid "VIEW CARD"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2665
+#: function/woocommerce-ultimate-gift-card-function.php:2678
+#: function/woocommerce-ultimate-gift-card-function.php:2686
+msgid "Enter Price Within Above Range"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2750
+msgid "Choose Gift Card Selected Price"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:2947
+#: function/woocommerce-ultimate-gift-card-function.php:2958
+#: function/woocommerce-ultimate-gift-card-function.php:2966
+msgid "Enter Gift Card Price"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3016
+msgid "(Recipient will receive the gift card on selected date)"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3026
+msgid "Enter the sender name"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3042
+msgid "Characters:"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3058
+msgid "Enter the Recipient Email (Required)"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3059
+#: function/woocommerce-ultimate-gift-card-function.php:3071
+#: function/woocommerce-ultimate-gift-card-function.php:3083
+#: function/woocommerce-ultimate-gift-card-function.php:3103
+#: function/woocommerce-ultimate-gift-card-function.php:3113
+#: function/woocommerce-ultimate-gift-card-function.php:3123
+#: function/woocommerce-ultimate-gift-card-function.php:3148
+#: function/woocommerce-ultimate-gift-card-function.php:3157
+msgid "Enter the Recipient Name"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3102
+#: function/woocommerce-ultimate-gift-card-function.php:3135
+msgid "Enter the Recipient Email"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3136
+msgid "Enter the Recipient Name "
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3170
+msgid "(Uploaded Image will replace the product image in template)"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3567
+#: function/woocommerce-ultimate-gift-card-function.php:5508
+msgid "Send Date"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3573
+#: function/woocommerce-ultimate-gift-card-function.php:5493
+msgid "To Name"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3598
+#: function/woocommerce-ultimate-gift-card-function.php:5532
+msgid "Mail to recipient"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:3602
+msgid "shipping"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:4495
+#: function/woocommerce-ultimate-gift-card-function.php:4635
+msgid "Coupon Amount Notification"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5073
+#: function/woocommerce-ultimate-gift-card-function.php:5974
+msgid "Hurry! Coupon Code is received"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5075
+#: function/woocommerce-ultimate-gift-card-function.php:5976
+msgid "Thankyou Gift Card Coupon"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5511
+msgid "Original Price"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5514
+msgid "Selected Template"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5517
+msgid "Image"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5803
+msgid "Balance cannot be checked yet, Please Try again later!"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5818
+#: function/woocommerce-ultimate-gift-card-function.php:5837
+#: function/woocommerce-ultimate-gift-card-function.php:5842
+#: function/woocommerce-ultimate-gift-card-function.php:5847
+msgid "Amount Left is: "
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5821
+#: function/woocommerce-ultimate-gift-card-function.php:5840
+#: function/woocommerce-ultimate-gift-card-function.php:5845
+#: function/woocommerce-ultimate-gift-card-function.php:5850
+msgid "Data Match Successfully!!"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5824
+msgid "Recipient Email should be correct!!"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5853
+msgid "Details Do Not Match!"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5859
+msgid "Balance cannot be checked for this coupon."
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:5863
+msgid "Coupon is Invalid!"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:6298
+msgid "Demo"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:6299
+msgid "Documentation"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:6300
+msgid "Video"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:6301
+msgid "Support"
+msgstr ""
+
+#: function/woocommerce-ultimate-gift-card-function.php:6302
+msgid "Services"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:110
+msgid "Import A4 Size PDF Supported Templates"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:111
+msgid ""
+"If you want to use pdf feature we suggest you to delete all previous "
+"templates and import pdf supported templates"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:119
+msgid "Import Christmas Template"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:127
+msgid "Import New Year"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:135
+msgid "Import New Format"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:143
+msgid "Import Mothers Day"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:149
+msgid "Update All Gift Card Template at Once"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:425
+msgid "Coupon amount is changed and Mail is Successfully Send."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:633
+msgid "Export PDF"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:635
+msgid "Update Template"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:893
+msgid "Order Id"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:894
+#: includes/woocommerce-ultimate-gift-card-class.php:922
+msgid "Coupon Code"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:898
+msgid "Usage Count"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:899
+msgid "Coupon Amount Left"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:921
+msgid "Id"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:926
+msgid "Coupon Amount"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1004
+msgid "Mail not sent as the scheduled date is not reached."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1144
+msgid "Mail Sent Successfully."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1243
+#: includes/woocommerce-ultimate-gift-card-class.php:1319
+msgid "Gift card Scheduled Date has not been reached for some products."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1370
+msgid "Your Gift Card Coupon is expired."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1497
+msgid "Email successfully sent"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1562
+msgid "Resend Gift Card Mail"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1563
+msgid "Resend Gift Card by changing amount"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1564
+msgid "Edit Email Address"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1649
+msgid "You can resend the Gift Card Coupon by increasing its amount."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1654
+msgid "Select the product"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1659
+msgid "Select the product coupon for changing the amount"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1663
+msgid "Select Coupons"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1676
+msgid "Enter the price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1681
+msgid "Enter the new amount of the coupon."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1690
+msgid "Change amount and send mail"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1720
+msgid "If user is not received gift card email then resend mail."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1771
+msgid "Gift Coupon"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1800
+#: includes/woocommerce-ultimate-gift-card-class.php:1802
+msgid "Gift Cards"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1806
+msgid "New Gift Card"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1807
+msgid "Edit Gift Card"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1808
+msgid "View Gift Card"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1809
+msgid "All Gift Cards"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1810
+msgid "Search Gift Cards"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1811
+msgid "Parent Gift Cards:"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1812
+msgid "No gift cards found."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1813
+msgid "No gift cards were found in the Trash."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1818
+msgid "Description."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1870
+msgid "Instruction for using Shortcode"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1874
+msgid "SHORTCODE"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1875
+msgid "DESCRIPTION."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1879
+msgid "Replace with logo of company on email template."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1883
+msgid "Replace with email of user to which gift card send."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1887
+msgid "Replace with the name of the user who sends the gift card."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1891
+msgid "Replace with the email of the user who sends the gift card."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1895
+msgid "Replace with the Message of user who sends the gift card."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1899
+msgid "Replace with Gift Card Amount."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1903
+msgid "Replace with Gift Card Coupon Code."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1907
+msgid "Replace with Default event image set on Setting."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1911
+msgid "Replace with Gift Card Expiry Date."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1915
+msgid "Replace with Disclaimer on Gift Card."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1919
+msgid "Replace with Featured Image on Gift Card."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1923
+msgid "Replaced with Product Name having the link also"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1927
+msgid "Replaced with Order ID"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1931
+msgid "Replace with Gift Card Purchase Date."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1976
+#: includes/woocommerce-ultimate-gift-card-class.php:1979
+#: includes/woocommerce-ultimate-gift-card-class.php:1982
+msgid "WooCommerce Gift Manager"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1976
+#: includes/woocommerce-ultimate-gift-card-class.php:1979
+msgid "Gift Manager"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:1982
+msgid "Gift Manager License"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2080
+#: includes/woocommerce-ultimate-gift-card-class.php:2440
+msgid "Default Price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2082
+msgid "Gift card default price."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2095
+msgid "Pricing type"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2106
+msgid "From Price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2108
+msgid "Gift card price range start from."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2118
+msgid "To Price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2120
+msgid "Gift card price range end to."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2133
+msgid "Enter a price using separator |. Ex : (10 | 20)"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2144
+msgid "Description"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2171
+msgid "Add"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2176
+#: includes/woocommerce-ultimate-gift-card-class.php:2181
+msgid "Instruction"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2177
+msgid "WooCommerce Product regular price is used as a gift card price."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2182
+msgid "User can purchase any amount of Gift Card."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2189
+msgid "Give Discount ?"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2228
+msgid "Which template you want to be selected by default?"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2235
+#: includes/woocommerce-ultimate-gift-card-class.php:2491
+msgid "Select the template from above field"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2301
+msgid "Exclude Category"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2367
+msgid "Include Category"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2396
+msgid "Overwrite Delivery"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2412
+msgid "Download"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2441
+msgid "Price Range"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2442
+msgid "Selected Price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2443
+msgid "User Price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2444
+msgid "Variable Price"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2466
+#, php-format
+msgid "Please enter in decimal (%s) format without thousand separators."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2468
+#, php-format
+msgid ""
+"Please enter in monetary decimal (%s) format without thousand separators and "
+"currency symbols."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2469
+msgid "Please enter in country code with two capital letters."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2470
+msgid "Please enter in a value less than the regular price."
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2475
+msgid "Export"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2807
+#: includes/woocommerce-ultimate-gift-card-class.php:2822
+msgid "Fail due to an error"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2863
+#: includes/woocommerce-ultimate-gift-card-class.php:2891
+msgid "Manually Increment Usage"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2864
+#: includes/woocommerce-ultimate-gift-card-class.php:2892
+msgid "Increment Usage"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2865
+#: includes/woocommerce-ultimate-gift-card-class.php:2893
+msgid "Number of times coupon has been used"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2986
+msgid ""
+"Enter your new Email Address if previous one was not correctly entered, "
+"After successful update you have to Resend the Email once"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:2991
+msgid "Enter the new Email"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3001
+msgid "Update Email"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3049
+msgid "Email Id has been updated, now you may Resend your Email"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3052
+msgid "Enter a valid Email Id"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3056
+msgid "Email field should not be empty"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3099
+msgid "Select Gift Cards"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3100
+msgid "Online Gift Cards"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3101
+msgid "Offline Gift Cards"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3102
+msgid "Imported Gift Coupons"
+msgstr ""
+
+#: includes/woocommerce-ultimate-gift-card-class.php:3196
+msgid "Successfully Verified"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:16
+msgid "Store Recipient Details for sending Gift Card"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:17
+msgid ""
+"We store your recipient's email address, recipient's name, gift message, "
+"your name so that we can send them again your Gift Card with all proper "
+"details that have been filled by you at the time of purchasing Gift Card "
+"Product if they have arrived"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:43 mwb-wgm-gdpr.php:195
+msgid "Recipient Details"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:133
+msgid "Recipient Name/Email"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:139
+msgid "Recipient Name"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:145
+msgid "Buyer Name/Email"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:157
+msgid "Uploaded Image"
+msgstr ""
+
+#: mwb-wgm-gdpr.php:266
+msgid "Removed key \"TO\""
+msgstr ""
+
+#: mwb-wgm-gdpr.php:275
+msgid "Removed key \"TO Name\""
+msgstr ""
+
+#: mwb-wgm-gdpr.php:284
+msgid "Removed key \"From\""
+msgstr ""
+
+#: mwb-wgm-gdpr.php:293
+msgid "Removed key \"Message\""
+msgstr ""
+
+#: mwb-wgm-gdpr.php:302
+msgid "Removed key \"Image\""
+msgstr ""
+
+#: mwb-wgm-update.php:190
+msgid "Plugin Description"
+msgstr ""
+
+#: mwb-wgm-update.php:194
+msgid "Plugin Change Log"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:160
+msgid "Enter buyer email or your email/name"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:161
+msgid "Enter Email/Name"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:162
+msgid "Enter gift card coupon code"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:163
+msgid "Enter Code"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:165
+msgid "Check Balance"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:221
+msgid "Love You Mom"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:284
+msgid "Custom Template"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:345
+msgid "New Birthday Template"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:408
+msgid "Merry Christmas"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:652
+msgid "Thanks Giving Day"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:671
+msgid "President Day"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:690
+msgid "Halloween"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:710
+msgid "Easter"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:730
+msgid "Fathers Day"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:750
+msgid "Mothers Day"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:770
+msgid "Christmas"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:789
+msgid "Black Friday"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:809
+msgid "Independence Day"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:828
+msgid "Happy New Year"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:848
+msgid "Happy Birthday Template"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:868
+msgid "Happy Anniversary"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:888
+msgid "Happy Eid"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:908
+msgid "Valentine's Day Special 1"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:928
+msgid "Valentine's Day Special 2"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:948
+msgid "Happy Rakhi"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:968
+msgid "Happy Diwali"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:1003
+msgid "Template"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:1041
+#: woocommerce-ultimate-gift-card.php:1042
+msgid "Gift Card Balance"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:1181
+msgid "Settings"
+msgstr ""
+
+#: woocommerce-ultimate-gift-card.php:1400
+msgid ""
+"Woocommerce is not activated, Please activate Woocommerce first to install "
+"WooCommerce Ultimate Gift Card."
+msgstr ""

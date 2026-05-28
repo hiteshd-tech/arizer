@@ -1,0 +1,25 @@
+div#azagelimit form{
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -moz-flex;
+  display: -webkit-flex;
+  display: flex;
+}
+.col-md-4 {
+  width: 100%;
+	padding: 0 5px;
+	-webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+
+}
+select#age_limit_country,select#age_limit_state,input#age_limit_age {width: 100%;max-width: 500px;height: 40px;}
+.age_limit_row_add input.button-primary {height: 36px;}
+.col-md-4.age_limit_row_add p {
+    margin-top: 28px;
+}
+.col-md-4 p {
+    margin-top: 5px;
+}

@@ -1,0 +1,251 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: Greek\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Αποδοχή πληρωμών Apple Pay"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Αποδοχή πληρωμών με πιστωτική/χρεωστική κάρτα"
+
+msgid "Accept Google Pay Payments"
+msgstr "Αποδοχή πληρωμών Google Pay"
+
+msgid "Accept MobilePay Payments"
+msgstr "Αποδοχή πληρωμών MobilePay"
+
+msgid "Accept Swish Payments"
+msgstr "Αποδοχή πληρωμών Swish"
+
+msgid "Accepted Currencies"
+msgstr "Αποδεκτά νομίσματα"
+
+msgid "API key"
+msgstr "Κλειδί API"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr ""
+"Οι μέθοδοι πληρωμής NoPayn έχουν απενεργοποιηθεί λόγω έλλειψης κλειδιού API\n"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"Δεν εντοπίστηκε κλειδί API. Παρακαλούμε εισάγετε το κλειδί API του NoPayn "
+"και προσπαθήστε ξανά."
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr ""
+"Μη έγκυρο κλειδί API: %s. Οι μέθοδοι πληρωμής NoPayn έχουν απενεργοποιηθεί"
+
+msgid "API key provided by NoPayn"
+msgstr "Το κλειδί API του NoPayn (παρέχεται από το NoPayn)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Αυτόματη ολοκλήρωση παραγγελιών"
+
+msgid "Capture on complete"
+msgstr "Σύλληψη σε πλήρη"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr ""
+"Καταγράφει την πληρωμή όταν μια παραγγελία χαρακτηρίζεται ως ολοκληρωμένη"
+
+msgid "Checkout Page"
+msgstr "Σελίδα πληρωμής"
+
+msgid "Credit Card/Debit Card"
+msgstr "Πιστωτική κάρτα/χρεωστική κάρτα"
+
+msgid "cURL CA bundle"
+msgstr "Χρήση δέσμης πιστοποιητικών cURL"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "Το νόμισμα %s δεν υποστηρίζεται από το %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Ενεργοποίηση πληρωμών μέσω Apple Pay"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr ""
+"Σημειώστε αυτόματα τις παραγγελίες ως «Ολοκληρωμένες» μόλις λάβετε την "
+"πληρωμή"
+
+msgid "Enable Credit Card Payments"
+msgstr "Ενεργοποίηση πληρωμών με πιστωτική κάρτα"
+
+msgid "Enable Google Pay Payments"
+msgstr "Ενεργοποίηση πληρωμών μέσω Google Pay"
+
+msgid "Enable MobilePay Payments"
+msgstr "Ενεργοποίηση πληρωμών μέσω MobilePay"
+
+msgid "Enable Swish Payments"
+msgstr "Ενεργοποίηση πληρωμών μέσω Swish"
+
+msgid "Enable/Disable"
+msgstr "Ενεργοποίηση πληρωμών NoPayn"
+
+msgid "Failed payment page"
+msgstr "Σελίδα ανακατεύθυνσης για αποτυχημένη πληρωμή"
+
+msgid "Gateway Disabled"
+msgstr "Απενεργοποιημένη πύλη πληρωμών"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Αφήστε το κενό για να επιτρέψετε όλα τα υποστηριζόμενα νομίσματα."
+
+msgid "Library"
+msgstr "Βιβλιοθήκη"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro ή V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - Πληρωμές Apple Pay"
+
+msgid "NoPayn - Library"
+msgstr "Ενεργοποίηση της πύλης NoPayn & διαμόρφωση ρυθμίσεων"
+
+msgid "NoPayn Payment Library"
+msgstr "Βιβλιοθήκη πληρωμών NoPayn"
+
+msgid "Only completed orders can be refunded"
+msgstr "Μόνο ολοκληρωμένες παραγγελίες μπορούν να επιστραφούν"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"Αυτή είναι η σελίδα στην οποία ανακατευθύνονται οι πελάτες εάν η πληρωμή "
+"τους αποτύχει."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr ""
+"Σημείωση: Οι επιστροφές χρημάτων για τραπεζικές συναλλαγές διεκπεραιώνονται "
+"απευθείας μέσω της πύλης."
+
+msgid "Plugin"
+msgstr "Ρυθμίσεις"
+
+msgid "Refund order is not completed"
+msgstr "Η παραγγελία επιστροφής δεν έχει ολοκληρωθεί"
+
+msgid "Refund order is not completed: %s"
+msgstr "Η εντολή επιστροφής χρημάτων δεν έχει ολοκληρωθεί: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Επιστροφές χρημάτων είναι δυνατές μόνο όταν συλλαμβάνονται"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Διορθώνει προβλήματα όταν λείπει η διαδρομή curl.cacert στο PHP.ini."
+
+msgid "Select currencies..."
+msgstr "Επιλέξτε νομίσματα..."
+
+msgid "Shopping Cart"
+msgstr "Καλάθι αγορών"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Κλειδί API δοκιμαστικής λειτουργίας"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "Το νόμισμα %s δεν υποστηρίζεται από το NoPayn."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr ""
+"Αυτές οι μέθοδοι πληρωμής δεν είναι διαθέσιμες για το επιλεγμένο νόμισμα:"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"Η συναλλαγή απέτυχε. Προσπαθήστε ξανά ή επιλέξτε διαφορετική μέθοδο πληρωμής."
+"\n"
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Εμφανίζεται το όνομα της μεθόδου πληρωμής στο ταμείο."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"Αυτή η ενότητα περιέχει γενικές ρυθμίσεις και δεν είναι ορατή στους πελάτες "
+"κατά τη διάρκεια της πληρωμής."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr ""
+"Αυτή η πύλη πληρωμής θα είναι διαθέσιμη μόνο για τα επιλεγμένα νομίσματα."
+
+msgid "Title"
+msgstr "Τίτλος μεθόδου πληρωμής"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"Δεν μπορούμε να επεξεργαστούμε την αγορά σας αυτή τη στιγμή. Παρακαλούμε "
+"επιλέξτε μια διαφορετική μέθοδο πληρωμής."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr "Ενεργοποίηση του πακέτου cURL CA"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Το κλειδί API σας δεν διαθέτει τα απαιτούμενα δικαιώματα για αυτή την "
+"ενέργεια: %s. Επικοινωνήστε με την τεχνική υποστήριξη για βοήθεια."
+
+msgid "Your order %s at %s"
+msgstr "Επιβεβαίωση παραγγελίας: %s στο %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr ""
+"Η συναλλαγή σας βρίσκεται σε εξέλιξη. Θα σας ενημερώσουμε μόλις αλλάξει η "
+"κατάσταση."

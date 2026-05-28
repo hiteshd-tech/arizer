@@ -1,0 +1,348 @@
+/* Menu Icon */
+#toplevel_page_ph_canada_post .wp-menu-image img {
+    width: 18px;
+}
+
+/* Services, Box packing & package templates table */
+#service_options {
+	padding-left:0px;
+}
+
+#ckbCheckAll {
+	float: left;
+	margin: 3px 10px 0 0px;
+}
+.ph_canadapost_rates_tab .titledesc,
+.ph_canadapost_packaging_tab .titledesc,
+.ph_canadapost_packages_tab .titledesc {
+	padding-left: 0;
+}
+
+.canada_post_services th, 
+.canada_post_boxes th,
+.canada_post_packages th {
+	padding: 20px 0;
+}
+
+.canada_post_services td,
+.canada_post_boxes td,
+.canada_post_packages td {
+	vertical-align: middle;
+	padding: 10px 0;
+}
+
+.canada_post_boxes td input,
+.canada_post_packages td input {
+	margin-right: 4px;
+}
+
+.canada_post_boxes .select-check-box,
+.canada_post_packages .select-check-box {
+	vertical-align: middle;
+	padding: 0 20px;
+}
+
+.canada_post_boxes th.bulk-select-box,
+.canada_post_packages .bulk-select-box {
+    padding: 20px 0 0 12px;
+}
+
+.canada_post_boxes .canada_post_services .help_tip {
+	float: none;
+}
+
+.canada_post_boxes .insert,
+.canada_post_packages .addnew {
+	margin-left: 15px;
+	margin-right: 5px;
+}
+
+.canada_post_services th.sort {
+	width: 16px;
+}
+
+.canada_post_services td.sort {
+	cursor: move;
+	width: 16px;
+	padding: 0 16px;
+	cursor: move;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAHUlEQVQYV2O8f//+fwY8gJGgAny6QXKETRgEVgAAXxAVsa5Xr3QAAAAASUVORK5CYII=) no-repeat center;
+}
+
+/* Help & Support */
+.ph_canadapost_help_support_tab td {
+	padding: 0px;
+}
+
+.ph_canada_post_important_links {
+	margin-left: 45px !important;
+	list-style-type: square !important;
+}
+
+.ph_canada_post_important_links li {
+	margin-bottom: 10px !important;
+}
+
+.ph_canada_post_video_links {
+	width: 100%;
+}
+
+.ph_canada_post_video_links td {
+	text-align: center;
+}
+
+.ph_canada_post_submit_ticket {
+	background: #1e3368 !important;
+	border-color: #1e3368 !important;
+	color: white !important;
+}
+
+.ph_canada_post_submit_ticket:hover {
+	background: #15254f !important;
+	border-color: #15254f !important;
+	color: white !important;
+}
+
+.required_field {
+	border: 1px solid red !important;
+}
+
+.ph_canada_post_help_table {
+	margin-top: 15px !important;
+}
+.ph_canada_post_help_table tr td {
+	padding: 0px !important;
+}
+
+.ph_canada_post_ticket_number_error {
+
+	color: red;
+	font-size: small;
+	padding: 10px !important;
+	vertical-align: sub;
+	display: none;
+}
+
+.ph_canada_post_consent_error {
+	color: red;
+	font-size: small;
+	vertical-align: sub;
+	display: none;
+}
+
+/* Package view on edit order */
+table.ph-canada-post-rates-table{
+	margin: 0;
+	margin-bottom: 3px;
+	width: 100%;
+	border: 1px solid #000;
+	border-spacing: 0;
+	background-color: #f9f9f9;
+	overflow: scroll;
+}
+
+table.ph-canada-post-rates-table th{
+	font-size: 12px;
+	border-bottom: 1px solid;
+	text-align:left;
+	padding: 7px 0 7px 10px;
+}
+
+table.ph-canada-post-rates-table td{
+	background-color: #FFFFFF;
+	padding: 10px;
+}
+
+table.ph-canada-post-rates-table td select{
+	width: 95% !important;
+}
+
+table.ph-canada-post-shipment-package-meta-table {
+	border: 1px solid #000;
+	border-spacing: 0;
+	width: 100%;
+	background-color: #f9f9f9;
+	overflow: scroll;
+}
+
+table.ph-canada-post-shipment-package-meta-table th{
+	font-size: 12px;
+	border-bottom: 1px solid;
+	text-align:left;
+	padding: 7px 0 7px 10px;
+}
+
+table.ph-canada-post-shipment-package-meta-table td{
+	background-color: #FFFFFF;
+	padding: 10px;
+}
+
+table.ph-canada-post-shipment-package-meta-table td select{
+	width: 100% !important;
+}
+
+div.shipment-package-dimensions {
+    text-align: center;
+    position: relative;
+    left: 40%;
+    transform: translateX(-50%);	
+}
+
+div.manualdiv{
+	width: 95% !important;
+	margin-bottom: 3px;
+}
+
+table .ph_canadapost_package_products{
+	width: 100% !important;
+	text-align: center;
+}
+
+table .ph_canadapost_package_products td{
+	text-align: center;
+}
+
+.package_action_button{
+
+	text-align: center;
+	margin: 0 3px !important;
+}
+
+.ph_canadapost_package_template{
+
+	text-align: center;
+	margin: 3px 3px !important;
+}
+
+
+.ph_canada_post_generate_packages_rates, .ph_canada_post_generate_packages, .canadapost_create_shipment{
+	 width: 170px !important;
+	 text-align: center;
+	 margin: 0px !important;
+	 margin-top: 5px !important;
+	 min-width: max-content !important;
+
+}
+
+.error_package_message {
+	text-align: left;
+	color: red;
+	font-size: 15px;
+	padding: 10px 0px;
+	font-style: italic;
+}
+
+.error_package_row td{
+	background-color: #ff00003b !important;
+}
+
+.error_add_options_message {
+	text-align: left;
+	color: red;
+	font-size: 15px;
+	padding: 10px 0px;
+	font-style: italic;
+}
+.ph_canadapost_variation_text_input {
+	width: 100% !important;
+	min-height: 40px !important;
+}
+
+.ph_canada_post_other_details
+{
+	font-size: 15px !important;
+	margin: 0px 10px 10px 10px !important;
+	padding: 0px !important;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.canada_post_toggle_symbol, .canada_post_var_toggle_symbol
+{
+	float: right;
+}
+
+.canada_post_toggle_symbol::after,
+.canada_post_var_toggle_symbol::after
+{
+	content: '\25B6';
+	
+}
+
+.canada_post_toggle_symbol_click::after,
+.canada_post_var_toggle_symbol_click::after
+{
+	content: '\25BC' !important;
+	
+}
+
+/* Lettermail & Letterpost */
+
+table.ph-lettermail-boxes th,
+table.ph-lettermail-boxes td,
+table.ph-letterpost-boxes th,
+table.ph-letterpost-boxes td  {
+
+	text-align: center;
+}
+
+#ph_lettermail_boxes,
+#ph_letterpost_boxes {
+	
+	border: 1px solid #e0e0e0;
+	background-color: #eaeaea;
+}
+
+.ph_canada_post_lettermail_boxes,
+.ph_canada_post_letterpost_boxes {
+
+	cursor:pointer; 
+	padding:15px 0;
+}
+
+.ph_api_key_activation_steps {
+
+	list-style: disc !important;
+	margin-left: 30px;
+}
+
+.ph_cp_qr_code {
+
+	margin: 10px 0;
+}
+
+.ph_cp_qr_code_img {
+
+	max-width: 150px;
+	height: auto;
+	border: 1px solid #000;
+	box-sizing: border-box;
+}
+
+.ph-cp-copy-button-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 10px;
+}
+
+.ph-cp-email-copy-btn {
+	flex: 0 1 auto;
+	min-width: 120px;
+	width: auto;
+	white-space: nowrap;
+	box-sizing: content-box;
+}
+
+.ph-cp-copy-message {
+	display: none;
+	margin-top: 10px;
+	font-size: 14px;
+	color: #28a745;
+}
+
+.ph-cp-copy-message .tick {
+	color: #28a745;
+	font-weight: bold;
+	margin-right: 5px;
+}

@@ -1,0 +1,22 @@
+.bogo-cell-label {
+	width:110px!important;
+}
+
+.bogo-cell-type {
+	width:110px!important;
+}
+
+.bogo-item {
+	background:#f6f6f6;
+	padding:20px;
+	margin-bottom:20px;
+}
+
+.bogo-cell-button {
+	width:80px;
+	text-align:right;
+}
+
+.bogo-bottom-row > * {
+	border-bottom:1px solid #efefef;
+}

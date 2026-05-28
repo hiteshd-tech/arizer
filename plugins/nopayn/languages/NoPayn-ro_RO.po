@@ -1,0 +1,250 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: Romanian\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: ro_RO\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 :(((n%100>19)||(( n%100==0)&&(n!"
+"=0)))? 2 : 1));\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Acceptarea plăților Apple Pay"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Acceptarea plăților cu card de credit/debit"
+
+msgid "Accept Google Pay Payments"
+msgstr "Acceptarea plăților Google Pay"
+
+msgid "Accept MobilePay Payments"
+msgstr "Acceptarea plăților MobilePay"
+
+msgid "Accept Swish Payments"
+msgstr "Acceptați plăți Swish"
+
+msgid "Accepted Currencies"
+msgstr "Valute acceptate"
+
+msgid "API key"
+msgstr "Cheie API"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr ""
+"Metodele de plată NoPayn au fost dezactivate din cauza lipsei unei chei API"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"Nu a fost detectată nicio cheie API. Vă rugăm să introduceți cheia API "
+"NoPayn și să încercați din nou"
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr "Cheie API invalidă: %s. Metodele de plată NoPayn au fost dezactivate"
+
+msgid "API key provided by NoPayn"
+msgstr "Cheia dvs. API NoPayn (furnizată de NoPayn)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Finalizarea automată a comenzilor"
+
+msgid "Capture on complete"
+msgstr "Captură completă"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Captează plata atunci când o comandă este marcată ca fiind finalizată"
+
+msgid "Checkout Page"
+msgstr "Pagina de checkout"
+
+msgid "Credit Card/Debit Card"
+msgstr "Card de credit/card de debit"
+
+msgid "cURL CA bundle"
+msgstr "Utilizați pachetul de certificate cURL"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "Moneda %s nu este acceptată de %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Activează plățile Apple Pay"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr ""
+"Marcați automat comenzile ca fiind „Completate” odată ce plata este primită"
+
+msgid "Enable Credit Card Payments"
+msgstr "Activați plățile cu cardul de credit"
+
+msgid "Enable Google Pay Payments"
+msgstr "Activează plățile Google Pay"
+
+msgid "Enable MobilePay Payments"
+msgstr "Activează plățile MobilePay"
+
+msgid "Enable Swish Payments"
+msgstr "Activează plățile Swish"
+
+msgid "Enable/Disable"
+msgstr "Activați plățile NoPayn"
+
+msgid "Failed payment page"
+msgstr "Pagină de redirecționare pentru plăți eșuate"
+
+msgid "Gateway Disabled"
+msgstr "Gateway de plată dezactivat"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Lăsați gol pentru a permite toate monedele acceptate."
+
+msgid "Library"
+msgstr "Bibliotecă"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro sau V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - Plăți Apple Pay"
+
+msgid "NoPayn - Library"
+msgstr "Activați NoPayn Gateway și configurați setările"
+
+msgid "NoPayn Payment Library"
+msgstr "Biblioteca de plăți NoPayn"
+
+msgid "Only completed orders can be refunded"
+msgstr "Numai comenzile finalizate pot fi rambursate"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"Aceasta este pagina în care clienții sunt redirecționați dacă plata lor "
+"eșuează."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr ""
+"Notă: Rambursările pentru tranzacțiile bancare sunt procesate direct prin "
+"gateway."
+
+msgid "Plugin"
+msgstr "Setări"
+
+msgid "Refund order is not completed"
+msgstr "Comanda de rambursare nu este finalizată"
+
+msgid "Refund order is not completed: %s"
+msgstr "Comanda de rambursare nu este finalizată: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Restituirile sunt posibile numai atunci când sunt capturate"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Rezolvă problemele atunci când calea curl.cacert lipsește în PHP.ini."
+
+msgid "Select currencies..."
+msgstr "Selectați monedele..."
+
+msgid "Shopping Cart"
+msgstr "Coș de cumpărături"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Cheie API pentru modul de testare"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "Moneda %s nu este acceptată de NoPayn."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr ""
+"Aceste metode de plată nu sunt disponibile pentru moneda selectată:\n"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"Tranzacția a eșuat. Vă rugăm să încercați din nou sau să alegeți o altă "
+"metodă de plată."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Numele afișat al metodei de plată la checkout."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"Această secțiune conține setări generale și nu este vizibilă pentru clienți "
+"în timpul procesului de checkout."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr ""
+"Această poartă de plată va fi disponibilă numai pentru monedele selectate."
+
+msgid "Title"
+msgstr "Titlul metodei de plată"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"Nu suntem în măsură să procesăm achiziția dvs. în acest moment. Vă rugăm să "
+"selectați o altă metodă de plată."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr ""
+"Activare cURL CA Bundle\n"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Cheia dvs. API nu are permisiunile necesare pentru această acțiune: %s. "
+"Contactați asistența tehnică pentru asistență."
+
+msgid "Your order %s at %s"
+msgstr "Confirmarea comenzii: %s la %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr ""
+"Tranzacția dvs. este în desfășurare. Vă vom informa de îndată ce statutul se "
+"schimbă."

@@ -1,0 +1,641 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Table Rate Shipping for WooCommerce\n"
+"POT-Creation-Date: 2022-02-17 07:40-0500\n"
+"PO-Revision-Date: 2020-04-06 17:08-0400\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.3\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-KeywordsList: esc_html__;esc_html_e;esc_html_x;_n\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+"X-Poedit-SearchPathExcluded-1: inc/envato-market-installer.php\n"
+"X-Poedit-SearchPathExcluded-2: languages\n"
+"X-Poedit-SearchPathExcluded-3: README.md\n"
+
+#: compatibility/comp.currency_switcher.php:22 compatibility/comp.dokan.php:22
+#: compatibility/comp.measurement_price_calc.php:22
+#: compatibility/comp.polylang.php:22 compatibility/comp.wmc.php:22
+#: compatibility/comp.wpc_bundles.php:22 compatibility/comp.wpml.php:22
+#: inc/class.calculate-rates.php:32 inc/class.settings-method-conditions.php:32
+#: inc/class.shipping-method.php:44 woocommerce-table-rate-shipping.php:66
+msgid "Cloning this class could cause catastrophic disasters!"
+msgstr ""
+
+#: compatibility/comp.currency_switcher.php:31 compatibility/comp.dokan.php:31
+#: compatibility/comp.measurement_price_calc.php:31
+#: compatibility/comp.polylang.php:31 compatibility/comp.wmc.php:31
+#: compatibility/comp.wpc_bundles.php:31 compatibility/comp.wpml.php:31
+#: inc/class.calculate-rates.php:41 inc/class.settings-method-conditions.php:41
+#: inc/class.shipping-method.php:53 woocommerce-table-rate-shipping.php:75
+msgid "Unserializing is forbidden!"
+msgstr ""
+
+#: compatibility/comp.dokan.php:120
+msgid "Table Rate Shipping Methods"
+msgstr ""
+
+#: compatibility/comp.dokan.php:178
+msgid ""
+"Table Rate options can only be modified by administrators. Please contact "
+"the marketplace order for help making any changes to your shipping options."
+msgstr ""
+
+#: compatibility/comp.dokan.php:189 inc/class.settings-table-rates.php:304
+msgid "Shipping Option Title"
+msgstr ""
+
+#: compatibility/comp.dokan.php:193 compatibility/comp.dokan.php:206
+#: inc/admin/class.user-management.php:138
+#: inc/class.settings-table-rates.php:308 inc/class.table-rate_options.php:210
+#: woocommerce-table-rate-shipping.php:274
+msgid "Description"
+msgstr ""
+
+#: compatibility/comp.dokan.php:204 inc/class.table-rate_options.php:208
+msgid "Conditions"
+msgstr ""
+
+#: compatibility/comp.dokan.php:205 inc/class.table-rate_options.php:209
+msgid "Costs"
+msgstr ""
+
+#: compatibility/comp.dokan.php:206 inc/class.table-rate_options.php:210
+msgid "Can override or add on to option's description (optional)"
+msgstr ""
+
+#: compatibility/comp.dokan.php:321 inc/class.settings-table-rates.php:317
+msgid "Additional Settings"
+msgstr ""
+
+#: compatibility/comp.dokan.php:322 inc/class.settings-table-rates.php:319
+msgid "Default Selection"
+msgstr ""
+
+#: compatibility/comp.dokan.php:323 compatibility/comp.dokan.php:325
+#: compatibility/comp.dokan.php:327 compatibility/comp.dokan.php:329
+msgid "Yes"
+msgstr ""
+
+#: compatibility/comp.dokan.php:323 compatibility/comp.dokan.php:325
+#: compatibility/comp.dokan.php:327 compatibility/comp.dokan.php:329
+msgid "No"
+msgstr ""
+
+#: compatibility/comp.dokan.php:324 inc/class.settings-table-rates.php:329
+msgid "Hide Other Options"
+msgstr ""
+
+#: compatibility/comp.dokan.php:326 inc/class.settings-table-rates.php:339
+msgid "Disable Option"
+msgstr ""
+
+#: compatibility/comp.dokan.php:328 inc/class.settings-table-rates.php:349
+msgid "Combine Descriptions"
+msgstr ""
+
+#: compatibility/comp.dokan.php:370
+msgid "Specific Vendors"
+msgstr ""
+
+#: compatibility/comp.dokan.php:398
+msgid "Vendors"
+msgstr ""
+
+#: compatibility/comp.wpc_bundles.php:128
+msgid "Unavailable"
+msgstr ""
+
+#: compatibility/comp.wpc_bundles.php:130
+msgid ""
+"This option cannot be used in combination with the WPC Product Bundles "
+"plugin active on this site."
+msgstr ""
+
+#: inc/admin/class.user-management.php:48
+#: inc/admin/class.user-management.php:49 inc/admin/view.user-management.php:11
+msgid "Manage Shipping"
+msgstr ""
+
+#: inc/admin/class.user-management.php:68
+msgid "The changes you made will be lost if you navigate away from this page."
+msgstr ""
+
+#: inc/admin/class.user-management.php:131
+msgid "Zone regions"
+msgstr ""
+
+#: inc/admin/class.user-management.php:136
+msgid "Shipping Method"
+msgstr ""
+
+#: inc/admin/class.user-management.php:137
+msgid "Enabled"
+msgstr ""
+
+#: inc/admin/class.user-management.php:156
+msgid "Manage"
+msgstr ""
+
+#: inc/admin/class.user-management.php:187
+#: inc/admin/class.user-management.php:293
+#: inc/admin/class.user-management.php:324
+#: inc/admin/class.user-management.php:356
+#: inc/class.settings-table-rates.php:731
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: inc/admin/class.user-management.php:221
+msgid "Return to list of shipping zones"
+msgstr ""
+
+#: inc/admin/class.user-management.php:253
+msgid "Empty"
+msgstr ""
+
+#: inc/admin/class.user-management.php:266 inc/instance-settings-fields.php:64
+msgid "None"
+msgstr ""
+
+#: inc/admin/class.user-management.php:278 inc/class.shipping-method.php:176
+#: inc/class.shipping-method.php:238
+msgid "Table of Rates"
+msgstr ""
+
+#: inc/admin/view.user-management.php:11
+msgid "Edit Shipping Method"
+msgstr ""
+
+#: inc/admin/view.user-management.php:22
+msgid "Save changes"
+msgstr ""
+
+#: inc/class.calculate-rates.php:755 inc/class.settings-table-rates.php:88
+msgid "multiplied by"
+msgstr ""
+
+#: inc/class.calculate-rates.php:756 inc/class.settings-table-rates.php:89
+msgid "for every"
+msgstr ""
+
+#: inc/class.settings-method-conditions.php:82
+msgid "Method Conditions"
+msgstr ""
+
+#: inc/class.settings-method-conditions.php:86
+msgid ""
+"These conditions are optional. They are applied to the order as a whole "
+"regardless of your 'Base Table Rates' selection above. All conditions listed "
+"here must be true or else shipping will not be calculated."
+msgstr ""
+
+#: inc/class.settings-method-conditions.php:192
+#: inc/class.table-rate_options.php:122
+msgid "Add Condition"
+msgstr ""
+
+#: inc/class.settings-shipping-classes.php:50
+msgid "Priority"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:96
+msgid "Item(s)"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:100
+#: inc/class.settings-table-rates.php:120
+msgid "Weight"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:101
+#: inc/class.settings-table-rates.php:110
+#: inc/class.settings-table-rates.php:123
+msgid "Length"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:102
+#: inc/class.settings-table-rates.php:111
+#: inc/class.settings-table-rates.php:122
+msgid "Width"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:103
+#: inc/class.settings-table-rates.php:112
+#: inc/class.settings-table-rates.php:121
+msgid "Height"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:104
+#: inc/class.settings-table-rates.php:113
+#: inc/class.settings-table-rates.php:124
+msgid "Surface Area"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:105
+#: inc/class.settings-table-rates.php:114
+#: inc/class.settings-table-rates.php:125
+msgid "Volume"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:106
+msgid "Item Quantity"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:118
+msgid "Subtotal"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:119
+msgid "Quantity"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:126
+msgid "Shipping Class"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:127
+msgid "Products"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:128
+msgid "Categories"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:129
+msgid "Date Range"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:130
+msgid "Time"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:131
+msgid "Day of Week"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:132
+msgid "Coupon"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:137
+msgid "Greater than"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:142
+msgid "Less than"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:147
+msgid "Equal to"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:152
+msgid "Includes"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:157
+msgid "Excludes"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:162
+msgid "Has Free Shipping"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:221
+msgid "How many shipping options are you giving your customers?"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:251
+msgid "No items found."
+msgstr ""
+
+#: inc/class.settings-table-rates.php:261
+msgid "Add Another Option"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:300
+msgid "Remove Shipping Option"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:305
+msgid "Enter the title customers will see (required)"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:309
+msgid "Additional text shown below the title (optional)"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:359
+msgid "Recursive Pricing"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:373
+msgid "Move Option Up"
+msgstr ""
+
+#: inc/class.settings-table-rates.php:374
+msgid "Move Option Down"
+msgstr ""
+
+#: inc/class.shipping-method.php:67
+msgid "Table Rate"
+msgstr ""
+
+#: inc/class.shipping-method.php:68
+msgid "Charge varying rates based on user defined conditions"
+msgstr ""
+
+#: inc/class.shipping-method.php:231
+msgid "Settings from Other Plugins"
+msgstr ""
+
+#: inc/class.table-rate_options.php:92
+msgid "Add Table Row"
+msgstr ""
+
+#: inc/class.table-rate_options.php:93
+msgid "Delete Selected Rows"
+msgstr ""
+
+#: inc/class.table-rate_options.php:96
+msgid "Import"
+msgstr ""
+
+#: inc/class.table-rate_options.php:97
+msgid "Export"
+msgstr ""
+
+#: inc/class.table-rate_options.php:108
+msgid "No shipping options have been added yet"
+msgstr ""
+
+#: inc/class.table-rate_options.php:143
+msgid "Add another cost"
+msgstr ""
+
+#: inc/class.table-rate_options.php:512
+msgid "Before"
+msgstr ""
+
+#: inc/class.table-rate_options.php:513
+msgid "After"
+msgstr ""
+
+#: inc/instance-settings-fields.php:35
+#, php-format
+msgid "%1$s (#%2$s &ndash; %3$s)"
+msgstr ""
+
+#: inc/instance-settings-fields.php:48
+msgid "General Settings"
+msgstr ""
+
+#: inc/instance-settings-fields.php:51
+msgid "Method Title"
+msgstr ""
+
+#: inc/instance-settings-fields.php:53
+msgid "For your reference"
+msgstr ""
+
+#: inc/instance-settings-fields.php:54
+msgid "Table Rate Shipping"
+msgstr ""
+
+#: inc/instance-settings-fields.php:58
+msgid "Tax Status"
+msgstr ""
+
+#: inc/instance-settings-fields.php:63
+msgid "Taxable"
+msgstr ""
+
+#: inc/instance-settings-fields.php:68
+msgid "Base Table Rules"
+msgstr ""
+
+#: inc/instance-settings-fields.php:73
+msgid "Per Order"
+msgstr ""
+
+#: inc/instance-settings-fields.php:74
+msgid "Per Item"
+msgstr ""
+
+#: inc/instance-settings-fields.php:75
+msgid "Per Line Item"
+msgstr ""
+
+#: inc/instance-settings-fields.php:76
+msgid "Per Class"
+msgstr ""
+
+#: inc/instance-settings-fields.php:83
+msgid "User Permissions"
+msgstr ""
+
+#: inc/instance-settings-fields.php:86
+msgid "Shipping options appear for"
+msgstr ""
+
+#: inc/instance-settings-fields.php:91
+msgid "Everyone"
+msgstr ""
+
+#: inc/instance-settings-fields.php:92 inc/instance-settings-fields.php:109
+msgid "Specific Roles"
+msgstr ""
+
+#: inc/instance-settings-fields.php:96
+msgid "Ship to roles"
+msgstr ""
+
+#: inc/instance-settings-fields.php:103
+msgid "Settings can be modified by"
+msgstr ""
+
+#: inc/instance-settings-fields.php:108
+msgid "Admins Only"
+msgstr ""
+
+#: inc/instance-settings-fields.php:110
+msgid "Specific Users"
+msgstr ""
+
+#: inc/instance-settings-fields.php:114
+msgid "User Roles"
+msgstr ""
+
+#: inc/instance-settings-fields.php:121
+msgid "Users"
+msgstr ""
+
+#: inc/instance-settings-fields.php:139
+msgid "Volumetric Settings"
+msgstr ""
+
+#: inc/instance-settings-fields.php:143 inc/instance-settings-fields.php:145
+msgid "Volumetric Number"
+msgstr ""
+
+#: inc/instance-settings-fields.php:145
+msgid "Equation"
+msgstr ""
+
+#: inc/instance-settings-fields.php:152
+msgid "Operand"
+msgstr ""
+
+#: inc/instance-settings-fields.php:158
+msgid "Divide"
+msgstr ""
+
+#: inc/instance-settings-fields.php:159
+msgid "Multiply"
+msgstr ""
+
+#: inc/instance-settings-fields.php:164
+msgid "Exclude Weight"
+msgstr ""
+
+#: inc/instance-settings-fields.php:166
+msgid ""
+"Do not compare product weight to calculated volumetric weight. Weight "
+"condition should always equal the volumetric weight."
+msgstr ""
+
+#: inc/instance-settings-fields.php:171
+msgid "Require Dimensions"
+msgstr ""
+
+#: inc/instance-settings-fields.php:173
+msgid ""
+"Require one or more dimensional fields, otherwise physical weight is used."
+msgstr ""
+
+#: inc/instance-settings-fields.php:180
+msgid "Additional Options"
+msgstr ""
+
+#: inc/instance-settings-fields.php:184
+msgid "Include Tax"
+msgstr ""
+
+#: inc/instance-settings-fields.php:186
+msgid "Calculate shipping based on prices AFTER tax"
+msgstr ""
+
+#: inc/instance-settings-fields.php:191
+msgid "Include Coupons"
+msgstr ""
+
+#: inc/instance-settings-fields.php:193
+msgid "Subtotal is calculated based on cart value after coupons"
+msgstr ""
+
+#: inc/instance-settings-fields.php:198
+msgid "Single Class Only"
+msgstr ""
+
+#: inc/instance-settings-fields.php:202
+msgid "Disabled"
+msgstr ""
+
+#: inc/instance-settings-fields.php:203
+msgid "Highest Priority"
+msgstr ""
+
+#: inc/instance-settings-fields.php:204
+msgid "Highest Costing Class"
+msgstr ""
+
+#: inc/instance-settings-fields.php:205
+msgid "Lowest Costing Class"
+msgstr ""
+
+#: inc/instance-settings-fields.php:211
+msgid "Round Weight"
+msgstr ""
+
+#: inc/instance-settings-fields.php:213
+msgid "Rounds weight value up to the next whole number"
+msgstr ""
+
+#: inc/instance-settings-fields.php:218
+msgid "Hide This Method"
+msgstr ""
+
+#: inc/instance-settings-fields.php:220
+msgid "Hide This Shipping Method When the Free Shipping Method is Available"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:302
+msgid "Shipping Description"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:398
+msgid "WooCommerce"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:414
+msgid "OK"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:415
+msgid "Edit"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:416
+msgid "Error"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:417
+msgid "Upload"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:418
+msgid "Cancel"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:419
+msgid "Are you sure you want to do this? Delete actions cannot be undone."
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:420
+msgid "Import Table of Rates"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:421
+msgid "Select a CSV file"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:422
+msgid "Delete existing rows before importing"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:423
+msgid "Exporting"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:424
+msgid "Please select which rows you wish to export"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:425
+msgid "Please review the documentation and enable the required server settings"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:449
+msgid "Settings"
+msgstr ""
+
+#: woocommerce-table-rate-shipping.php:450
+msgid "Support"
+msgstr ""

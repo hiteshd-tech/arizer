@@ -1,0 +1,747 @@
+# Translation of YITH WooCommerce Custom Order Status in Spanish (Spain)
+# This file is distributed under the same license as the YITH WooCommerce Custom Order Status package.
+msgid ""
+msgstr ""
+"Project-Id-Version: YITH WooCommerce Custom Order Status\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/yith-woocommerce-"
+"custom-order-status.premium\n"
+"POT-Creation-Date: 2025-09-04 11:23:46+00:00\n"
+"PO-Revision-Date: 2024-05-24 10:47:02+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/3.0.0-alpha.2\n"
+
+#: includes/class.yith-wccos-admin.php:167
+msgid ""
+"This status cannot be deleted or moved to trash because it is currently "
+"being used in one or more orders!"
+msgstr ""
+"¡Este estado no se puede borrar ni mover a la papelera porque se está "
+"utilizando actualmente en uno o más pedidos!"
+
+#: includes/class.yith-wccos-admin.php:168
+msgid ""
+"Before deleting it, you should change the status of the orders that have "
+"this specific status."
+msgstr ""
+"Antes de borrarlo, debes cambiar el estado de los pedidos que tengan este "
+"estado específico."
+
+#: includes/class.yith-wccos-admin.php:174
+msgid "Error"
+msgstr "Error"
+
+#. translators: %s: status name.
+#: includes/class.yith-wccos-admin.php:178
+msgid "See orders with the \"%s\" status"
+msgstr "Ver pedidos con el estado «%s»"
+
+#: includes/class.yith-wccos-admin.php:194
+#: plugin-options/metabox/custom-order-status-options.php:98
+#: plugin-options/metabox/custom-order-status-options.php:105
+msgid "Icon"
+msgstr "Icono"
+
+#: includes/class.yith-wccos-admin.php:202
+msgid "Name"
+msgstr "Nombre"
+
+#: includes/class.yith-wccos-admin.php:210
+#: plugin-options/metabox/custom-order-status-options.php:139
+msgid "User can cancel"
+msgstr "El usuario puede cancelar"
+
+#: includes/class.yith-wccos-admin.php:211
+#: plugin-options/metabox/custom-order-status-options.php:145
+msgid "User can pay"
+msgstr "El usuario puede pagar"
+
+#: includes/class.yith-wccos-admin.php:212
+msgid "Order is paid"
+msgstr "El pedido está pagado"
+
+#: includes/class.yith-wccos-admin.php:213
+msgid "Allow Downloads"
+msgstr "Permitir descargas"
+
+#: includes/class.yith-wccos-admin.php:214
+msgid "Display in Reports"
+msgstr "Mostrar en informes"
+
+#: includes/class.yith-wccos-admin.php:215
+#: plugin-options/metabox/custom-order-status-options.php:196
+msgid "Restore Stock"
+msgstr "Restaurar el inventario"
+
+#: includes/class.yith-wccos-admin.php:216
+msgid "Show always in Actions"
+msgstr "Mostrar siempre en acciones"
+
+#: includes/class.yith-wccos-admin.php:217
+msgid "Send email to"
+msgstr "Enviar correo electrónico a"
+
+#: includes/class.yith-wccos-admin.php:221
+#: plugin-options/metabox/custom-order-status-options.php:55
+msgid "Status Type"
+msgstr "Tipo de estado"
+
+#: includes/class.yith-wccos-admin.php:222
+#: plugin-options/metabox/custom-order-status-options.php:74
+msgid "Slug"
+msgstr "Slug"
+
+#: includes/class.yith-wccos-admin.php:223
+msgid "Next Actions"
+msgstr "Próximas acciones"
+
+#: includes/class.yith-wccos-admin.php:300
+msgid "None"
+msgstr "Ninguno"
+
+#: includes/class.yith-wccos-admin.php:330
+msgid "BACK TO ORDER STATUSES TABLE"
+msgstr "VOLVER A LA TABLA DE ESTADOS DE PEDIDOS"
+
+#: includes/class.yith-wccos-admin.php:344
+msgid "Import Statuses"
+msgstr "Importar estados"
+
+#: includes/class.yith-wccos-admin.php:388
+#: includes/class.yith-wccos-admin.php:389
+#: includes/class.yith-wccos-admin.php:391
+msgid "Status updated."
+msgstr "Estado actualizado."
+
+#: includes/class.yith-wccos-admin.php:390
+msgid "Status deleted."
+msgstr "Estado borrado."
+
+#: includes/class.yith-wccos-admin.php:393
+msgid "Status published."
+msgstr "Estado publicado."
+
+#: includes/class.yith-wccos-admin.php:394
+msgid "Status saved."
+msgstr "Estado guardado."
+
+#: includes/class.yith-wccos-admin.php:395
+msgid "Status submitted."
+msgstr "Estado enviado."
+
+#: includes/class.yith-wccos-admin.php:397
+msgid "The status draft has been updated."
+msgstr "El borrador del estado ha sido actualizado."
+
+#: includes/class.yith-wccos-admin.php:412
+msgid "%s status moved to trash."
+msgid_plural "%s statuses moved to trash."
+msgstr[0] "%s estado movido a la papelera."
+msgstr[1] "%s estados movidos a la papelera."
+
+#: includes/class.yith-wccos-admin.php:431
+msgid "Change status: "
+msgstr "Cambiar estado:"
+
+#: includes/class.yith-wccos-admin.php:503
+#: includes/class.yith-wccos-admin.php:704
+#: includes/class.yith-wccos-admin.php:706
+msgid "Order Statuses"
+msgstr "Estados de pedido"
+
+#: includes/class.yith-wccos-admin.php:504
+msgid "Order Status"
+msgstr "Estado del pedido"
+
+#: includes/class.yith-wccos-admin.php:505
+msgid "Add Order Status"
+msgstr "Añadir estado de pedido"
+
+#: includes/class.yith-wccos-admin.php:506
+msgid "New Order Status"
+msgstr "Nuevo estado del pedido"
+
+#: includes/class.yith-wccos-admin.php:507
+msgid "Edit Order Status"
+msgstr "Editar estado de pedido"
+
+#: includes/class.yith-wccos-admin.php:508
+msgid "View Order Status"
+msgstr "Ver estado del pedido"
+
+#: includes/class.yith-wccos-admin.php:509
+msgid "Order Status not found"
+msgstr "Estado del pedido no encontrado"
+
+#: includes/class.yith-wccos-admin.php:510
+msgid "Order Status not found in trash"
+msgstr "Estado del pedido no encontrado en la papelera"
+
+#: includes/class.yith-wccos-admin.php:511
+msgid "Search Status"
+msgstr "Buscar estado"
+
+#: includes/class.yith-wccos-admin.php:534
+msgid "Status Options"
+msgstr "Opciones de estado"
+
+#: includes/class.yith-wccos-admin.php:549
+msgid "Save status"
+msgstr "Guardar estado"
+
+#: includes/class.yith-wccos-admin.php:710
+msgid "Create and manage custom order statuses for your shop."
+msgstr "Crea y gestiona estados de pedidos personalizados para tu tienda."
+
+#: includes/class.yith-wccos-admin.php:713
+#: plugin-options/metabox/custom-order-status-options.php:38
+#: plugin-options/settings-options.php:16
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/class.yith-wccos-admin.php:715
+msgid "Set the general options for the plugin behavior."
+msgstr "Establece las opciones generales para el comportamiento del plugin."
+
+#: includes/class.yith-wccos-admin.php:965
+msgid "Mark"
+msgstr "Marca"
+
+#. translators: 1. the item ID; 2. the variation ID; 3. the initial quantity;
+#. 4. the final quantity.
+#: includes/class.yith-wccos-admin.php:1386
+msgid "Item %1$s variation #%2$s: stock increased from %3$s to %4$s."
+msgstr ""
+"Variación %1$s artículo #%2$s: inventario incrementado desde %3$s hasta %4$s."
+
+#. translators: 1. the item ID; 2. the initial quantity; 3. the final quantity.
+#: includes/class.yith-wccos-admin.php:1389
+msgid "Item %1$s: stock increased from %2$s to %3$s."
+msgstr "Stock incrementado del %1$s artículo desde %2$s hasta %3$s."
+
+#: includes/class.yith-wccos-admin.php:1440
+#: includes/class.yith-wccos-admin.php:1516
+msgid "Complete"
+msgstr "Completa"
+
+#: includes/class.yith-wccos-admin.php:1561
+msgid ""
+"No statuses have been imported. If you created order statuses with another "
+"plugin, make sure it is active and try again."
+msgstr ""
+"No se ha importado ningún estado. Si has creado estados de pedido con otro "
+"plugin, asegúrate de que está activo e inténtalo de nuevo."
+
+#: includes/class.yith-wccos-admin.php:1582
+msgid "Statuses imported"
+msgstr "Estados importados"
+
+#: includes/class.yith-wccos-email.php:86
+#, fuzzy
+msgid "Dummy Product"
+msgstr "Producto"
+
+#: includes/class.yith-wccos-email.php:129
+msgid "Direct bank transfer"
+msgstr ""
+
+#: includes/class.yith-wccos-email.php:160
+msgid "Custom Order Status Mail"
+msgstr "Correo personalizado del estado del pedido"
+
+#: includes/class.yith-wccos-email.php:161
+msgid "YITH WooCommerce Custom Order Status Mail"
+msgstr "YITH WooCommerce Custom Order Status Mail"
+
+#: includes/class.yith-wccos-email.php:346
+msgid "Enable/Disable"
+msgstr "Activar/desactivar"
+
+#: includes/class.yith-wccos-email.php:348
+msgid "Enable this email notification"
+msgstr "Activa este aviso de correo electrónico"
+
+#: includes/class.yith-wccos-email.php:352
+msgid "Email type"
+msgstr "Tipo de correo electrónico"
+
+#: includes/class.yith-wccos-email.php:354
+msgid "Choose which format of email to send."
+msgstr "Elige qué formato de correo electrónico enviar"
+
+#: includes/functions.yith-wccos.php:61
+msgid "Administrator"
+msgstr "Administrador"
+
+#: includes/functions.yith-wccos.php:62
+msgid "Customer"
+msgstr "Cliente"
+
+#: includes/functions.yith-wccos.php:63
+msgid "Custom Email Address"
+msgstr "Dirección de correo electrónico personalizada"
+
+#: includes/integrations/class.yith-wccos-multi-vendor-integration.php:60
+msgid "Vendor"
+msgstr "Vendedor"
+
+#: includes/integrations/class.yith-wccos-wpml-integration.php:74
+msgid "Title"
+msgstr "Título"
+
+#: includes/integrations/class.yith-wccos-wpml-integration.php:78
+msgid "Email Custom Message"
+msgstr "Mensaje personalizado de correo electrónico"
+
+#: includes/integrations/class.yith-wccos-wpml-integration.php:83
+#: plugin-options/metabox/custom-order-status-options.php:250
+msgid "Email Heading"
+msgstr "Encabezado del correo electrónico"
+
+#: includes/integrations/class.yith-wccos-wpml-integration.php:87
+#: plugin-options/metabox/custom-order-status-options.php:243
+msgid "Email Subject"
+msgstr "Asunto del correo electrónico"
+
+#: includes/integrations/class.yith-wccos-wpml-integration.php:134
+msgid "WPML Traslations"
+msgstr "Traducciones WPML"
+
+#: init.php:37
+msgid ""
+"YITH WooCommerce Custom Order Status Premium is enabled but not effective. "
+"It requires WooCommerce in order to work."
+msgstr ""
+"YITH WooCommerce Custom Order Status Premium está activo pero no es "
+"efectivo. Requiere WooCommerce para funcionar."
+
+#: plugin-options/metabox/custom-order-status-options.php:41
+msgid "General options"
+msgstr "Opciones generales"
+
+#: plugin-options/metabox/custom-order-status-options.php:45
+msgid "Status Name"
+msgstr "Nombre de estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:52
+msgid "Enter a name to identify this status"
+msgstr "Introduce un nombre para identificar este estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:56
+msgid "Select a type for your status"
+msgstr "Selecciona el tipo de estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:75
+msgid "Unique slug of your status"
+msgstr "Slug único de tu estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:81
+msgid "Style"
+msgstr "Estilo"
+
+#: plugin-options/metabox/custom-order-status-options.php:85
+msgid "Status Color"
+msgstr "Color de estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:86
+msgid "Color of your status"
+msgstr "Color de tu estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:93
+msgid "Graphic Style"
+msgstr "Estilo gráfico"
+
+#: plugin-options/metabox/custom-order-status-options.php:94
+msgid "Style of your status button and indicator"
+msgstr "Estilo de tu botón de estado e indicador"
+
+#: plugin-options/metabox/custom-order-status-options.php:99
+msgid "Text"
+msgstr "Texto"
+
+#: plugin-options/metabox/custom-order-status-options.php:106
+msgid "Icon of your status"
+msgstr "Icono de tu estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:112
+msgid "Default"
+msgstr "Por defecto"
+
+#: plugin-options/metabox/custom-order-status-options.php:113
+msgid "Set custom icon"
+msgstr "Establecer un icono personalizado"
+
+#: plugin-options/metabox/custom-order-status-options.php:123
+msgid "Choose Icon"
+msgstr "Elegir icono"
+
+#: plugin-options/metabox/custom-order-status-options.php:135
+msgid "User permissions"
+msgstr "Permisos de usuario"
+
+#: plugin-options/metabox/custom-order-status-options.php:140
+msgid ""
+"Choose whether the customer can cancel orders when this status is applied or "
+"not"
+msgstr ""
+"Elige si el cliente puede cancelar los pedidos cuando este estado está "
+"aplicado o no"
+
+#: plugin-options/metabox/custom-order-status-options.php:146
+msgid ""
+"Choose whether the customer can pay orders when this status is applied or not"
+msgstr ""
+"Elige si el cliente puede pagar los pedidos cuando este estado está aplicado "
+"o no"
+
+#: plugin-options/metabox/custom-order-status-options.php:151
+msgid "User can download"
+msgstr "El usuario puede descargar"
+
+#: plugin-options/metabox/custom-order-status-options.php:152
+msgid ""
+"Choose whether you want to allow downloads when this status is applied or not"
+msgstr ""
+"Elige si quieres permitir descargas cuando este estado esté aplicado o no"
+
+#: plugin-options/metabox/custom-order-status-options.php:157
+msgid "Extra options"
+msgstr "Opciones extra"
+
+#: plugin-options/metabox/custom-order-status-options.php:161
+msgid "Next Status"
+msgstr "Siguiente estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:162
+msgid "Select statuses that will be enabled by this status"
+msgstr "Selecciona los estados que este estado activará"
+
+#: plugin-options/metabox/custom-order-status-options.php:174
+msgid "Set order as paid"
+msgstr "Establece el pedido como pagado"
+
+#: plugin-options/metabox/custom-order-status-options.php:175
+msgid "Enable to set the order as paid"
+msgstr "Activa para establecer el pedido como pagado"
+
+#: plugin-options/metabox/custom-order-status-options.php:184
+msgid "Display in reports"
+msgstr "Muestra en informes"
+
+#: plugin-options/metabox/custom-order-status-options.php:185
+msgid "Enable to include orders marked with this status in your store reports"
+msgstr ""
+"Activa para incluir pedidos marcados con este estado en los informes de tu "
+"tienda"
+
+#: plugin-options/metabox/custom-order-status-options.php:190
+msgid "Show in WooCommerce order actions"
+msgstr "Muestra en las acciones del pedido WooCommerce"
+
+#: plugin-options/metabox/custom-order-status-options.php:191
+msgid "Enable to always show this status in WooCommerce order actions"
+msgstr ""
+"Activa para mostrar siempre este estado en las acciones de pedido de "
+"WooCommerce"
+
+#: plugin-options/metabox/custom-order-status-options.php:197
+msgid "Enable to restore stock quantities when this status is applied"
+msgstr ""
+"Activa para restaurar las cantidades de stock cuando se aplica este estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:202
+#: plugin-options/metabox/custom-order-status-options.php:210
+msgid "Email Settings"
+msgstr "Ajustes de correo electrónico"
+
+#: plugin-options/metabox/custom-order-status-options.php:203
+msgid "To set emails for WooCommerce default status, use WooCommerce Panel in "
+msgstr ""
+"Para establecer emails para los estados predeterminados de WooCommerce, usa "
+"el Panel WooCommerce en "
+
+#: plugin-options/metabox/custom-order-status-options.php:203
+msgid "WooCommerce -> Settings -> Emails"
+msgstr "WooCommerce -> Ajustes -> Correos electrónicos"
+
+#: plugin-options/metabox/custom-order-status-options.php:213
+msgid "Recipients"
+msgstr "Destinatarios"
+
+#: plugin-options/metabox/custom-order-status-options.php:214
+msgid "Choose recipients of email notifications for this status"
+msgstr ""
+"Elige los destinatarios de los avisos de correo electrónico para este estado"
+
+#: plugin-options/metabox/custom-order-status-options.php:222
+msgid "Recipient Email Address"
+msgstr "Dirección de correo electrónico del receptor"
+
+#: plugin-options/metabox/custom-order-status-options.php:223
+msgid ""
+"Type here the email address to notify when the selected status is selected"
+msgstr ""
+"Escribe aquí la dirección de correo electrónico a la que avisar cuando el "
+"estado seleccionado se seleccione"
+
+#: plugin-options/metabox/custom-order-status-options.php:229
+msgid "\"From\" Name"
+msgstr "«De» - nombre"
+
+#: plugin-options/metabox/custom-order-status-options.php:230
+msgid "Enter the email sender name which will appear to recipients"
+msgstr ""
+"Introduce el nombre de la dirección de correo electrónico del destinatario "
+"que aparecerá para los receptores"
+
+#: plugin-options/metabox/custom-order-status-options.php:236
+msgid "\"From\" Email Address"
+msgstr "«De» - dirección de correo electrónico"
+
+#: plugin-options/metabox/custom-order-status-options.php:237
+msgid "Enter the email address which will appear to recipients"
+msgstr ""
+"Introduce la dirección de correo electrónico que aparecerá para los "
+"destinatarios"
+
+#: plugin-options/metabox/custom-order-status-options.php:244
+msgid "Enter the email subject which will appear to recipients of the email"
+msgstr ""
+"Introduce el asunto del correo electrónico que aparecerá para los "
+"destinatarios del mismo"
+
+#: plugin-options/metabox/custom-order-status-options.php:251
+msgid "Enter the heading you want to appear in the email sent"
+msgstr ""
+"Introduce el encabezado que quieres que aparezca en el correo electrónico "
+"enviado"
+
+#: plugin-options/metabox/custom-order-status-options.php:257
+msgid "Custom Message"
+msgstr "Mensaje personalizado"
+
+#: plugin-options/metabox/custom-order-status-options.php:258
+msgid ""
+"Available Shortcodes: {customer_first_name} , {customer_last_name} , "
+"{order_date} , {order_number} , {order_value} , {billing_address} , "
+"{shipping_address}"
+msgstr ""
+"Marcadores de posición disponibles: {customer_first_name} , "
+"{customer_last_name} , {order_date} , {order_number} , {order_value} , "
+"{billing_address} , {shipping_address}"
+
+#: plugin-options/metabox/custom-order-status-options.php:264
+msgid "Include Order Information"
+msgstr "Incluye información del pedido"
+
+#: plugin-options/metabox/custom-order-status-options.php:265
+msgid ""
+"Select whether you want to include order information (billing and shipping "
+"address, order items, total, etc)"
+msgstr ""
+"Selecciona si quieres incluir información del pedido (dirección de envío y "
+"facturación, artículos del pedido, total, etc)"
+
+#: plugin-options/settings-options.php:23
+msgid "Allow shop manager to manage order statuses"
+msgstr "Permite al responsable de la tienda gestionar el estado de los pedidos"
+
+#: plugin-options/settings-options.php:24
+msgid ""
+"Enable to allow your shop manager to create and edit custom order statuses."
+msgstr ""
+"Activa esta opción para que el administrador de tu tienda pueda crear y "
+"editar estados de pedido personalizados."
+
+#. translators: %s is the order number.
+#: templates/pretty-emails/emails/custom_status_email_template.php:35
+msgid "Order #%s"
+msgstr "Pedido #%s"
+
+#: templates/pretty-emails/emails/custom_status_email_template.php:42
+msgid "Product"
+msgstr "Producto"
+
+#: templates/pretty-emails/emails/custom_status_email_template.php:43
+msgid "Quantity"
+msgstr "Cantidad"
+
+#: templates/pretty-emails/emails/custom_status_email_template.php:44
+msgid "Price"
+msgstr "Precio"
+
+#. Description of the plugin/theme
+msgid ""
+"<code><strong>YITH WooCommerce Custom Order Status</strong></code> allows "
+"you to create and manage new custom order statuses. For example, you can "
+"create \"in shipping\" or \"shipped\" before setting orders with those "
+"statuses to completed. A big advantage for your internal management. <a "
+"href=\"https://yithemes.com/\" target=\"_blank\">Get more plugins for your e-"
+"commerce shop on <strong>YITH</strong></a>"
+msgstr ""
+"<code><strong>YITH WooCommerce Custom Order Status</strong></code> te "
+"permite crear y gestionar nuevos estados de pedido. Por ejemplo, puedes "
+"crear ‘’en envío” o “enviado” antes de establecer esos pedidos con esos "
+"estados a completado. Una gran ventaja para tu gestionamiento interno <a "
+"href=\"https://yithemes.com/\" target=\"_blank\">Obtén más plugins para tu "
+"comercio electrónico en <strong>YITH</strong></a>"
+
+#: includes/class.yith-wccos-admin.php:255
+#: plugin-options/metabox/custom-order-status-options.php:60
+msgctxt "Select status type"
+msgid "Custom Status"
+msgstr "Estado personalizado"
+
+#: includes/class.yith-wccos-admin.php:256
+#: plugin-options/metabox/custom-order-status-options.php:61
+msgctxt "Select status type"
+msgid "Pending Payment"
+msgstr "Pago pendiente"
+
+#: includes/class.yith-wccos-admin.php:257
+#: plugin-options/metabox/custom-order-status-options.php:62
+msgctxt "Select status type"
+msgid "Processing"
+msgstr "Procesando"
+
+#: includes/class.yith-wccos-admin.php:258
+#: plugin-options/metabox/custom-order-status-options.php:63
+msgctxt "Select status type"
+msgid "On Hold"
+msgstr "En espera"
+
+#: includes/class.yith-wccos-admin.php:259
+#: plugin-options/metabox/custom-order-status-options.php:64
+msgctxt "Select status type"
+msgid "Completed"
+msgstr "Completado"
+
+#: includes/class.yith-wccos-admin.php:260
+#: plugin-options/metabox/custom-order-status-options.php:65
+msgctxt "Select status type"
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: includes/class.yith-wccos-admin.php:261
+#: plugin-options/metabox/custom-order-status-options.php:66
+msgctxt "Select status type"
+msgid "Refunded"
+msgstr "Reembolsado"
+
+#: includes/class.yith-wccos-admin.php:262
+#: plugin-options/metabox/custom-order-status-options.php:67
+msgctxt "Select status type"
+msgid "Failed"
+msgstr "Fallido"
+
+#: includes/class.yith-wccos-admin.php:746
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Request a "
+"Quote"
+msgid ""
+"Hide prices and/or the \"Add to cart\" button and let your customers request "
+"a custom quote for every product."
+msgstr ""
+"Oculta los precios y/o el botón «añadir al carrito» y permite que tus "
+"clientes soliciten un presupuesto personalizado para cada producto."
+
+#: includes/class.yith-wccos-admin.php:758
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Ajax Search"
+msgid ""
+"Add an intelligent search engine to your store so that your customers can "
+"quickly find the products they are looking for."
+msgstr ""
+"Añade un motor de búsqueda inteligente a tu tienda para que tus clientes "
+"puedan encontrar rápidamente los productos que buscan."
+
+#: includes/class.yith-wccos-admin.php:770
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Ajax Product "
+"Filter"
+msgid ""
+"Help your customers to easily find the products they are looking for and "
+"improve the user experience of your shop."
+msgstr ""
+"Ayuda a tus clientes a encontrar fácilmente los productos que buscan y "
+"mejora la experiencia de usuario de tu tienda."
+
+#: includes/class.yith-wccos-admin.php:782
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Gift Cards"
+msgid ""
+"Sell gift cards in your shop to increase your earnings and attract new "
+"customers."
+msgstr ""
+"Vende tarjetas regalo en tu tienda para aumentar tus ingresos y atraer a "
+"nuevos clientes."
+
+#: includes/class.yith-wccos-admin.php:794
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Dynamic "
+"Pricing and Discounts"
+msgid ""
+"Increase conversions through dynamic discounts and price rules, and build "
+"powerful and targeted offers."
+msgstr ""
+"Aumenta las conversiones mediante descuentos dinámicos y reglas de precios, "
+"y crea ofertas potentes y específicas."
+
+#: includes/class.yith-wccos-admin.php:806
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Wishlist"
+msgid ""
+"Allow your customers to create lists of products they want and share them "
+"with family and friends."
+msgstr ""
+"Permite a tus clientes crear listas de productos que quieran y compartirlas "
+"con familiares y amigos."
+
+#: includes/class.yith-wccos-admin.php:818
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Customize My "
+"Account"
+msgid ""
+"Customize the My Account page of your customers by creating custom sections "
+"with promotions and ad-hoc content based on your needs."
+msgstr ""
+"Personaliza la página Mi cuenta de tus clientes creando secciones "
+"personalizadas con promociones y contenido ad hoc en función de tus "
+"necesidades."
+
+#: includes/class.yith-wccos-admin.php:830
+msgctxt ""
+"[YOUR STORE TOOLS TAB] Description for plugin YITH WooCommerce Points and "
+"Rewards"
+msgid ""
+"Loyalize your customers with an effective points-based loyalty program and "
+"instant rewards."
+msgstr ""
+"Fideliza a tus clientes con un eficaz programa de fidelización basado en "
+"puntos y recompensas instantáneas."
+
+#: includes/class.yith-wccos-admin.php:844
+msgctxt "Help tab - Video title"
+msgid "Check this video to learn how to configure the plugin:"
+msgstr ""
+
+#: plugin-options/metabox/custom-order-status-options.php:49
+msgctxt "placeholder for new status title"
+msgid "Enter name"
+msgstr "Introduce el nombre"
+
+#~ msgid "and start the adventure!"
+#~ msgstr "¡y comienza la aventura!"
+
+#~ msgid "Create your first order status"
+#~ msgstr "Crea tu primer estado de pedido"
+
+#~ msgid ""
+#~ "Manage your order statuses in an advanced way and create custom labels "
+#~ "for your orders"
+#~ msgstr ""
+#~ "Gestiona los estados de tus pedidos de forma avanzada y crea etiquetas "
+#~ "personalizadas para tus pedidos"

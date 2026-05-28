@@ -1,0 +1,118 @@
+a.button.tips.print_label, a.button.tips.track_package, a.button.tips.void_shipment {
+	display: block;
+    text-indent: -9999px;
+    position: relative;
+    padding: 0!important;
+    height: 2em!important;
+    width: 2em;
+}
+
+a.button.tips.print_label::after {
+	font-family: Dashicons;
+	text-indent: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    line-height: 1.85;
+    margin: 0;
+    text-align: center;
+    font-weight: 400;
+    top: 0;
+    speak: none;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    content: "\f123";
+}
+
+a.button.tips.track_package::after {
+	font-family: Dashicons;
+	text-indent: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    line-height: 1.85;
+    margin: 0;
+    text-align: center;
+    font-weight: 400;
+    top: 0;
+    speak: none;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    content: "\f231";
+}
+
+a.button.tips.void_shipment::after {
+	font-family: Dashicons;
+	text-indent: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    line-height: 1.85;
+    margin: 0;
+    text-align: center;
+    font-weight: 400;
+    top: 0;
+    speak: none;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    content: "\f153";
+}
+
+a.print_label::after {
+    content: "\f190";
+	font-size: 18px;
+    top: -4px !important;
+}
+a.wc-action-button-track_package::after {
+	content: "\f16b";
+    font-size: 20px;
+    top: -5px !important;
+}
+a.wc-action-button-void_shipment::after {
+	content: "\f117";
+    font-size: 20px;
+    top: -5px !important;
+}
+#purolator-poup-div{
+	width: 100%;
+    margin: 0px auto;
+    background: rgba(0,0,0,0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: block;
+    border: 1px solid #ccc;
+    padding: 15px;
+    height: 100%;
+    bottom: 0;
+    z-index: 9999999999;
+}
+#purolator-poup-div p{color:#000;}
+.tracking-puro-table{}
+#puro-internal-div{
+	width: 50%;
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    background: #fff;
+    top: 24%;
+    min-height: 150px;
+	padding-bottom: 25px;
+	border-radius: 5px;
+}
+#closePurolatorPop{top:3px;background: #fff;position: absolute;right: 7px;width: 16px;height: 16px;text-align: center;cursor: pointer;color:#000;font-weight: bolder;}
+#loading-puro-pop{text-align:center;background:#fff;position: relative;top: 38%;width: 90%;margin: 0 auto;color:#000;max-height: 250px;overflow: auto;}
+#closePurolatorPop::after {
+	content: "\f158";
+    font-size: 26px;
+    top: -5px !important;
+}
+#closePurolatorPop{font-family: Dashicons;}

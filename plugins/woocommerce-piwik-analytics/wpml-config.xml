@@ -1,0 +1,5 @@
+<wpml-config>  
+    <admin-texts>
+	    <key name="woopiwik_piwik_idsite" />
+    </admin-texts>    
+</wpml-config>

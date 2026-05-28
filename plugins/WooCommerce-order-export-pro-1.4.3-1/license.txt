@@ -1,0 +1,8 @@
+=== Woocommerce Order Export + Pro ===
+Author: http://www.jem-products.com
+Tags: woocommerce, table rate shipping
+Requires at least: 4.0
+Tested up to: 4.1.1
+Stable tag: 1.0
+License: GPL2
+This license entitles you to one year of upgrades and support - starting from date of purchase.

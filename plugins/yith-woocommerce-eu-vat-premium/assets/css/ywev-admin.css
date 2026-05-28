@@ -1,0 +1,422 @@
+table#eu_vat_selection tbody, table#eu_vat_selection thead {
+    display: block;
+}
+
+.tax-class-table span.description {
+    padding-bottom: 15px;
+    display: block;
+}
+
+#plugin-fw-wc table#eu_vat_selection thead {
+    border-collapse: collapse;
+    border: 1pt solid rgb(226, 224, 224);
+    border-bottom-width: 0px;;
+}
+
+#plugin-fw-wc table#eu_vat_selection tbody#rates {
+    text-align: left;
+}
+
+#plugin-fw-wc table#eu_vat_selection tbody#rates {
+    border: 1px solid rgb(226, 224, 224);
+    border-top: 0;
+    border-collapse: collapse;
+}
+
+#plugin-fw-wc table#eu_vat_selection .city {
+    width: 35px;
+    min-width: 35px;
+    max-width: 35px;
+}
+
+#plugin-fw-wc table#eu_vat_selection .select-tax{
+  width: 120px;
+  min-width: 120px;
+  max-width: 120px;
+}
+
+#plugin-fw-wc table#eu_vat_selection .tax-name,
+#plugin-fw-wc table#eu_vat_selection .country-code,
+#plugin-fw-wc table#eu_vat_selection .post-code {
+    width: 110px;
+    min-width: 110px;
+    max-width: 110px;
+}
+
+#plugin-fw-wc table#eu_vat_selection .tax-class,
+#plugin-fw-wc table#eu_vat_selection .rate,
+#plugin-fw-wc table#eu_vat_selection .state-code {
+    width: 80px;
+    min-width: 80px;
+    max-width: 80px;
+}
+
+#plugin-fw-wc table#eu_vat_selection th{
+  padding: 15px 20px 15px 20px;
+}
+
+
+#plugin-fw-wc table.form-table div.tax-report table th {
+    padding: 10px;
+}
+
+div.ywev-import-tax-rates {
+  padding-bottom: 15px;
+  margin-top: -35px;
+}
+
+p#ywev-oss-tresshold-section{
+  font-size: 20px;
+  margin-top: -6px;
+}
+
+p#ywev-oss-tresshold-section span{
+  padding: 10px 5px;
+  border-radius: 3%;
+}
+
+.ywev-oss-tresshold-green{
+  background-color: #F4FEDF;
+  border: 1px solid #D0DC97;
+}
+
+.ywev-oss-tresshold-orange{
+  background-color: #FEF7DF;
+  border: 1px solid #ECC67F;
+
+}
+
+.ywev-oss-tresshold-red{
+  background-color: #FFF2EE;
+  border: 1px solid #FF907B;
+
+}
+
+select#ywev-tax-exemption-report-date-filter{
+  width: 12em;
+}
+
+.ywev-tax-exemption-filter-section input{
+  height: 38px;
+}
+
+#ywev-tax-exemption-settings-container a.ywev-tax-exemption-report-export-csv-button{
+  height: 38px;
+  width: 8em;
+  padding: 4px 15px;
+}
+
+#ywev-tax-exemption-settings-container table{
+  width: 50%;
+  border: 1pt solid rgb(226, 224, 224);
+}
+
+.start-date-custom-from, .start-date-custom-to{
+  margin: 10px 5px 10px 10px;
+}
+
+#ywev-date-filter-submit{
+  margin: 0px 10px;
+  width: 8em;
+}
+
+.ywev-empty-table{
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.ywev-empty-table-message{
+  text-align: center;
+}
+
+.ywev-empty-date-range-message{
+  color: red;
+}
+
+#yith_woocommerce_eu_vat_tax th.titledesc{
+  display: none;
+}
+
+
+#yith_woocommerce_eu_vat_tax span.description{
+  width: 100%;
+  max-width: 100%;
+}
+
+.ywev-oss-report-table th{
+  padding: 14px 20px;
+}
+
+#ywev-tax-exemption-settings-container .ywev-oss-report-table td{
+  padding: 24px 20px;
+}
+
+.yith-plugin-ui .form-table th.ioss_table_header, .yith-plugin-ui .form-table th.oss_table_header{
+    width: 10em;
+}
+
+/**
+ * Admin Modules
+ */
+.yith-ywev-modules {
+    max-width: 1152px;
+}
+
+.yith-ywev-modules .modules {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 24px;
+}
+
+.yith-ywev-modules .modules .module {
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    background: #fff;
+}
+
+.yith-ywev-modules .modules .module header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.yith-ywev-modules .modules .module header h3 {
+    flex: 1;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0f172a;
+}
+
+.yith-ywev-modules .modules .module .module__description {
+    margin: 10px 0;
+    flex: 1;
+}
+
+.yith-ywev-modules .modules .module .module__activation {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #cbd5e1;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.yith-ywev-modules .modules .module .module__activation .module__activation__label {
+    font-weight: 500;
+    color: #0f172a;
+}
+
+@media (max-width: 1800px) {
+    .yith-ywev-modules .modules {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 1400px) {
+    .yith-ywev-modules .modules {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1000px) {
+    .yith-ywev-modules .modules {
+        grid-template-columns: 1fr;
+    }
+}
+
+.yith-ywev-modules .premium-modules {
+    background: #fafafa;
+    margin: 60px -20px -20px;
+    padding: 60px 20px 20px;
+}
+
+.yith-ywev-modules .premium-modules .premium-modules__header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.yith-ywev-modules .premium-modules .premium-modules__title {
+    color: #c33c1d;
+    font-size: 1.3em;
+    font-weight: 600;
+    line-height: 1.5em;
+    margin-bottom: 10px;
+}
+
+.yith-ywev-modules .premium-modules .premium-modules__description {
+    font-size: 1.1em;
+    line-height: 1.5em;
+    margin-bottom: 20px;
+}
+
+.yith-ywev-modules .premium-modules .modules {
+    margin-bottom: 0;
+}
+
+@media (max-width: 1000px) {
+    .yith-ywev-modules .premium-modules .modules {
+        grid-template-columns: 1fr;
+    }
+}
+
+.yith-ywev-modules .premium-modules .modules .module {
+    border-color: #eeeeee;
+    box-shadow: none;
+}
+
+.yith-ywev-modules .premium-modules .modules .module i {
+    color: #0087c4;
+}
+/*End modules CSS*/
+
+#yith_woocommerce_eu_vat_tax .yith-plugin-fw__panel__content__page__heading {
+    display: flex;
+    flex-wrap: wrap;
+}
+#yith_woocommerce_eu_vat_tax .yith-plugin-fw__panel__content__page__heading .yith-ywev-import-tax-rates {
+    margin-left: 15px;
+}
+#yith_woocommerce_eu_vat_tax .yith-plugin-fw__panel__content__page__heading .yith-plugin-fw__panel__content__page__description {
+    flex: 100%;
+    min-width: 100%;
+}
+
+.yith-ywev-import-taxes-modal-content #step-upload .yith-plugin-fw-radio-field-wrapper {
+    padding: 15px;
+}
+
+
+.yith-ywev-import-taxes-modal-content ul.steps li {
+    display: inline-block;
+    border-color: #0e87b8;
+    color: #aaa;
+    margin-right: 30px;
+    padding-bottom: 5px;
+}
+
+.yith-ywev-import-taxes-modal-content .steps li.active {
+    font-weight: 700;
+    border-bottom: 4px solid #0e87b8;
+    color: #0073aa;
+}
+
+.yith-ywev-import-taxes-modal-content .single-step {
+    display: none;
+}
+
+.yith-ywev-import-taxes-modal-content .single-step.active {
+    display: block;
+}
+
+.yith-ywev-import-taxes-modal-content .single-step label {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.yith-ywev-import-taxes-modal-content .wrap-buttons{
+    margin-top: 20px;
+}
+
+.yith-ywev-import-taxes-modal-content .alert-notice {
+    margin-left: 15px;
+    color: #ff0000;
+    display: none;
+}
+
+.yith-ywev-import-taxes-modal-content .field-description{
+    font-size: 13px;
+}
+
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed ul.steps {
+    display: none;
+}
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed .yith-plugin-fw__modal__title {
+    display: none;
+}
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed .steps-content {
+    border: none;
+}
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed {
+    text-align: center;
+}
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed {
+    width: auto!important;
+    padding: 40px 100px;
+}
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed img {
+    width: 50px;
+}
+
+.yith-ywev-import-taxes-modal-content #step-completed.completed p {
+    color: #000;
+    font-size: 17px;
+    margin: 15px 0 30px 0;
+}
+
+.yith-ywev-import-taxes-modal-content button#close-modal {
+    padding: 0 40px;
+}
+
+#yith-ywev-import-modal-button{
+    float: right;
+}
+
+#ywev-import-radio-modal div.yith-plugin-fw-radio__row{
+    padding: 15px;
+    background-color: #F4F8FA;
+    border: 1px solid #f6f7f7;
+    border-radius: 5px;
+}
+
+#yith-ywev-import-modal-container{
+    width: 100%;
+    margin-top: 15px;
+}
+
+#ywev-import-radio-modal div.yith-plugin-fw-radio__row:first-child{
+    margin-bottom: 15px;
+}
+
+#ywev-import-radio-modal{
+    margin-top: 3em;
+}
+
+#yith_woocommerce_eu_vat_tax .yith-plugin-fw__panel__option__label{
+    display: none !important;
+}
+
+#start_date_custom, #end_date_custom {
+    width: 12em;
+    padding: 8px 10px;
+    height: 40px;
+    min-width: 90px;
+    margin-left: 5px;
+}
+
+.yith-plugin-fw__panel p.start-date-custom-from, .yith-plugin-fw__panel p.start-date-custom-to{
+    margin-top: 9px;
+}
+
+#yith_woocommerce_eu_vat_tax .yith-plugin-fw__panel__option--html{
+    max-width: unset;
+}

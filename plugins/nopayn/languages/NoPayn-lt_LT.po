@@ -1,0 +1,240 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:44+0000\n"
+"Last-Translator: \n"
+"Language-Team: Lithuanian\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: lt_LT\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 "
+"&&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Priimti „Apple Pay“ mokėjimus"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Priimti mokėjimus kreditinėmis / debetinėmis kortelėmis"
+
+msgid "Accept Google Pay Payments"
+msgstr "Priimti „Google Pay“ mokėjimus"
+
+msgid "Accept MobilePay Payments"
+msgstr "Priimti MobilePay mokėjimus"
+
+msgid "Accept Swish Payments"
+msgstr "Priimti Swish mokėjimus"
+
+msgid "Accepted Currencies"
+msgstr "Priimamos valiutos"
+
+msgid "API key"
+msgstr "API raktas"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr "„NoPayn“ mokėjimo metodai buvo išjungti dėl trūkstamo API rakto"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"Neaptiktas API raktas. Įveskite NoPayn API raktą ir bandykite dar kartą"
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr ""
+"Netinkamas API raktas: %s. NoPayn mokėjimo metodai buvo išjungti\n"
+
+msgid "API key provided by NoPayn"
+msgstr "Jūsų „NoPayn“ API raktas (pateikia „NoPayn“)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Automatiškai užbaigti užsakymus"
+
+msgid "Capture on complete"
+msgstr "Užfiksuoti užbaigtą"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Užfiksuoja mokėjimą, kai užsakymas pažymimas kaip užbaigtas."
+
+msgid "Checkout Page"
+msgstr "Atsiskaitymo puslapis"
+
+msgid "Credit Card/Debit Card"
+msgstr "Kredito kortelė / debeto kortelė"
+
+msgid "cURL CA bundle"
+msgstr "Naudokite cURL sertifikatų rinkinį"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "Valiuta %s nepalaikoma %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Įjungti Apple Pay mokėjimus"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr ""
+"Automatiškai pažymėti užsakymus kaip „Užbaigti“, kai gaunamas mokėjimas"
+
+msgid "Enable Credit Card Payments"
+msgstr "Įgalinti mokėjimus kredito kortelėmis"
+
+msgid "Enable Google Pay Payments"
+msgstr "Įjungti Google Pay mokėjimus"
+
+msgid "Enable MobilePay Payments"
+msgstr "Įjungti MobilePay mokėjimus"
+
+msgid "Enable Swish Payments"
+msgstr "Įjungti Swish mokėjimus"
+
+msgid "Enable/Disable"
+msgstr "Įjunkite „NoPayn“ mokėjimus"
+
+msgid "Failed payment page"
+msgstr "Mokėjimo nesėkmės nukreipimo puslapis"
+
+msgid "Gateway Disabled"
+msgstr "Mokėjimo vartai išjungti"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Palikite tuščią langelį, jei norite leisti visas palaikomas valiutas."
+
+msgid "Library"
+msgstr "Biblioteka"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro arba V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - „Apple Pay“ mokėjimai"
+
+msgid "NoPayn - Library"
+msgstr "Suaktyvinti „NoPayn Gateway“ ir sukonfigūruoti nustatymus"
+
+msgid "NoPayn Payment Library"
+msgstr "NoPayn mokėjimų biblioteka"
+
+msgid "Only completed orders can be refunded"
+msgstr "Grąžinti pinigus galima tik už įvykdytus užsakymus"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"Tai yra puslapis, į kurį klientai nukreipiami, jei jų mokėjimas nepavyksta."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr "Pastaba: bankinių operacijų grąžinimai tvarkomi tiesiogiai per vartus."
+
+msgid "Plugin"
+msgstr "Nustatymai"
+
+msgid "Refund order is not completed"
+msgstr "Grąžinimo užsakymas neužpildytas"
+
+msgid "Refund order is not completed: %s"
+msgstr "Grąžinimo užsakymas neužbaigtas: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Grąžinimai galimi tik užfiksavus"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Ištaisytos problemos, kai PHP.ini trūksta curl.cacert kelio."
+
+msgid "Select currencies..."
+msgstr "Pasirinkite valiutas..."
+
+msgid "Shopping Cart"
+msgstr "Pirkinių krepšelis"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Bandomojo režimo API raktas"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "NoPayn nepalaiko valiutos %s."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr "Šie mokėjimo būdai nėra galimi pasirinkta valiuta:"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"Operacija nepavyko. Bandykite dar kartą arba pasirinkite kitą mokėjimo būdą."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Kasoje rodomas mokėjimo būdo pavadinimas."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"Šiame skirsnyje pateikiami bendrieji nustatymai ir nėra matomi klientams "
+"kasos metu."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr "Šie mokėjimo vartai bus prieinami tik pasirinktoms valiutoms."
+
+msgid "Title"
+msgstr "Mokėjimo būdo pavadinimas"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"Šiuo metu negalime apdoroti jūsų pirkimo. Prašome pasirinkti kitą mokėjimo "
+"būdą."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr "Įjungti cURL CA paketą"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Jūsų API raktas neturi šiam veiksmui reikalingų leidimų: %s. Dėl pagalbos "
+"kreipkitės į techninę pagalbą."
+
+msgid "Your order %s at %s"
+msgstr "Užsakymo patvirtinimas: %s at %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr "Jūsų sandoris yra vykdomas. Kai tik būsena pasikeis, jus informuosime."

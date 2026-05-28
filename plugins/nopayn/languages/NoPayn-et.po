@@ -1,0 +1,246 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:41+0000\n"
+"Last-Translator: \n"
+"Language-Team: Estonian\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: et\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr ""
+"Võtke vastu Apple Pay makseid\n"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr ""
+"Võtke vastu krediit- ja deebetkaardimakseid\n"
+
+msgid "Accept Google Pay Payments"
+msgstr ""
+"Aktsepteeri Google Pay makseid\n"
+
+msgid "Accept MobilePay Payments"
+msgstr "Aktsepteeri MobilePay makseid"
+
+msgid "Accept Swish Payments"
+msgstr ""
+"Aktsepteeri Swish makseid\n"
+
+msgid "Accepted Currencies"
+msgstr ""
+"Aktsepteeritud valuutad\n"
+
+msgid "API key"
+msgstr "API võti"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr "NoPayn makseviisid on puuduva API võtme tõttu välja lülitatud"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"API võtit ei ole tuvastatud. Palun sisestage oma NoPayn API võti ja proovige "
+"uuesti."
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr "Vale API võti: %s. NoPayn makseviisid on keelatud"
+
+msgid "API key provided by NoPayn"
+msgstr "Teie NoPayni API võti (NoPayni poolt antud)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Tellimuste automaatne täitmine"
+
+msgid "Capture on complete"
+msgstr "Capture on täielik"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Registreerib makse, kui tellimus on märgitud lõpetatuks."
+
+msgid "Checkout Page"
+msgstr "Makseleht"
+
+msgid "Credit Card/Debit Card"
+msgstr "Krediitkaart / deebetkaart"
+
+msgid "cURL CA bundle"
+msgstr "Kasutage cURL sertifikaadi paketti"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "Valuuta %s ei toeta %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Luba Apple Pay maksed"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr "Märgista tellimused automaatselt „Lõpetatud“, kui makse on laekunud."
+
+msgid "Enable Credit Card Payments"
+msgstr "Luba krediitkaardimaksed"
+
+msgid "Enable Google Pay Payments"
+msgstr "Luba Google Pay maksed"
+
+msgid "Enable MobilePay Payments"
+msgstr "Luba MobilePay maksed"
+
+msgid "Enable Swish Payments"
+msgstr "Luba Swish maksed"
+
+msgid "Enable/Disable"
+msgstr "Lubage NoPayn makseid"
+
+msgid "Failed payment page"
+msgstr "Ebaõnnestunud makse ümbersuunamise leht"
+
+msgid "Gateway Disabled"
+msgstr "Maksevärav on välja lülitatud"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr ""
+"Jätke tühjaks, et lubada kõiki toetatud valuutasid.\n"
+
+msgid "Library"
+msgstr "Teek"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro või V PAY – NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr ""
+"NoPayn - Apple Pay maksed\n"
+
+msgid "NoPayn - Library"
+msgstr "NoPayn Gateway aktiveerimine ja seadete konfigureerimine"
+
+msgid "NoPayn Payment Library"
+msgstr ""
+"NoPayn maksebiblioteek\n"
+
+msgid "Only completed orders can be refunded"
+msgstr "Tagastada saab ainult lõpetatud tellimusi"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"See on lehekülg, kuhu kliendid suunatakse ümber, kui nende makse ei õnnestu."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr "Märkus: Pangatehingute tagasimaksed töödeldakse otse värava kaudu."
+
+msgid "Plugin"
+msgstr "Seaded"
+
+msgid "Refund order is not completed"
+msgstr "Tagasimaksekorraldus ei ole lõpetatud"
+
+msgid "Refund order is not completed: %s"
+msgstr "Tagastamistellimus ei ole lõpetatud: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Tagasimaksed on võimalikud ainult siis, kui need on jäädvustatud"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Parandab probleemid, kui curl.cacert'i tee puudub PHP.ini failis."
+
+msgid "Select currencies..."
+msgstr "Valige valuutad..."
+
+msgid "Shopping Cart"
+msgstr "Ostukorv"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Testrežiimi API võti"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr ""
+"Valuuta %s ei toeta NoPayn.\n"
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr "Need makseviisid ei ole valitud valuuta puhul saadaval:"
+
+msgid "There was a problem processing your transaction."
+msgstr "Tehing ebaõnnestus. Palun proovige uuesti või valige teine makseviis."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Makseviisi nimi, mis kuvatakse kassas."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"See jaotis sisaldab üldisi seadeid ja ei ole klientidele kassas nähtavad."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr ""
+"See maksevärav on saadaval ainult valitud valuutade jaoks.\n"
+
+msgid "Title"
+msgstr "Makseviis Pealkiri"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"Me ei saa praegu teie ostu töödelda. Palun valige teine makseviis.\n"
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr ""
+"Aktiveerige cURL CA Bundle\n"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Teie API võtmel puuduvad selle toimingu jaoks vajalikud õigused: %s. Võtke "
+"abi saamiseks ühendust tehnilise toega."
+
+msgid "Your order %s at %s"
+msgstr "Tellimuse kinnitus: %s aadressil %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr "Teie tehing on käimas. Me teavitame teid, kui staatus muutub."

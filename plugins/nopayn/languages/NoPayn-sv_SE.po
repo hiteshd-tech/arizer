@@ -1,0 +1,245 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: Swedish\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: sv_SE\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Acceptera Apple Pay-betalningar"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Acceptera betalningar med kredit- och betalkort"
+
+msgid "Accept Google Pay Payments"
+msgstr "Acceptera Google Pay-betalningar"
+
+msgid "Accept MobilePay Payments"
+msgstr "Acceptera MobilePay-betalningar"
+
+msgid "Accept Swish Payments"
+msgstr "Acceptera Swish-betalningar"
+
+msgid "Accepted Currencies"
+msgstr "Accepterade valutor"
+
+msgid "API key"
+msgstr "API-nyckel"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr ""
+"NoPayn-betalningsmetoder har inaktiverats på grund av att en API-nyckel "
+"saknas"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"Ingen API-nyckel upptäcktes. Ange din NoPayn API-nyckel och försök igen"
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr "Ogiltig API-nyckel: %s. NoPayn-betalningsmetoder har inaktiverats"
+
+msgid "API key provided by NoPayn"
+msgstr "Din NoPayn API-nyckel (tillhandahålls av NoPayn)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Slutför beställningar automatiskt"
+
+msgid "Capture on complete"
+msgstr "Fånga på komplett"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Fångar betalning när en order markeras som slutförd"
+
+msgid "Checkout Page"
+msgstr "Utcheckningssida"
+
+msgid "Credit Card/Debit Card"
+msgstr "Kreditkort/Debitkort"
+
+msgid "cURL CA bundle"
+msgstr "Använd cURL-certifikatpaket"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "Valutan %s stöds inte av %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Aktivera Apple Pay-betalningar"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr ""
+"Markera automatiskt beställningar som ”slutförda” när betalningen har "
+"mottagits"
+
+msgid "Enable Credit Card Payments"
+msgstr "Aktivera kreditkortsbetalningar"
+
+msgid "Enable Google Pay Payments"
+msgstr "Aktivera Google Pay-betalningar"
+
+msgid "Enable MobilePay Payments"
+msgstr "Aktivera MobilePay-betalningar"
+
+msgid "Enable Swish Payments"
+msgstr "Aktivera Swish-betalningar"
+
+msgid "Enable/Disable"
+msgstr "Aktivera NoPayn-betalningar"
+
+msgid "Failed payment page"
+msgstr "Omdirigeringssida för misslyckad betalning"
+
+msgid "Gateway Disabled"
+msgstr "Betalningsgateway inaktiverad"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Lämna tomt för att tillåta alla valutor som stöds."
+
+msgid "Library"
+msgstr "Bibliotek"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro eller V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - Apple Pay-betalningar"
+
+msgid "NoPayn - Library"
+msgstr "Aktivera NoPayn Gateway och konfigurera inställningar"
+
+msgid "NoPayn Payment Library"
+msgstr "NoPayn Betalningsbibliotek"
+
+msgid "Only completed orders can be refunded"
+msgstr "Endast slutförda beställningar kan återbetalas"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"Det här är den sida där kunderna omdirigeras om deras betalning misslyckas."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr ""
+"Obs: Återbetalningar för banktransaktioner behandlas direkt via gatewayen."
+
+msgid "Plugin"
+msgstr "Inställningar"
+
+msgid "Refund order is not completed"
+msgstr "Återbetalningsordern är inte slutförd"
+
+msgid "Refund order is not completed: %s"
+msgstr "Återbetalningsordern är inte slutförd: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Återbetalningar endast möjliga när de fångats"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Åtgärdar problem när curl.cacert-sökvägen saknas i PHP.ini."
+
+msgid "Select currencies..."
+msgstr "Välj valutor..."
+
+msgid "Shopping Cart"
+msgstr "Kundvagn"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "API-nyckel för testläge"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "Valutan %s stöds inte av NoPayn."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr ""
+"Dessa betalningsmetoder är inte tillgängliga för den valda valutan:\n"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"Transaktionen misslyckades. Försök igen eller välj en annan betalningsmetod."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Visat namn på betalningsmetoden i kassan."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"Det här avsnittet innehåller allmänna inställningar och är inte synligt för "
+"kunder i kassan."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr ""
+"Denna betalningsgateway kommer endast att vara tillgänglig för de valda "
+"valutorna."
+
+msgid "Title"
+msgstr "Betalningsmetodens titel"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"Vi kan inte behandla ditt köp just nu. Vänligen välj en annan "
+"betalningsmetod."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr "Aktivera cURL CA-paket"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Din API-nyckel saknar de behörigheter som krävs för den här åtgärden: %s. "
+"Kontakta teknisk support för hjälp."
+
+msgid "Your order %s at %s"
+msgstr "Orderbekräftelse: %s vid %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr "Din transaktion pågår. Vi uppdaterar dig när statusen ändras."

@@ -1,0 +1,241 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 13:12+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: English (UK)\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Accept Apple Pay Payments"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Accept Credit/Debit Card Payments"
+
+msgid "Accept Google Pay Payments"
+msgstr "Accept Google Pay Payments"
+
+msgid "Accept MobilePay Payments"
+msgstr "Accept MobilePay Payments"
+
+msgid "Accept Swish Payments"
+msgstr "Accept Swish Payments"
+
+msgid "Accepted Currencies"
+msgstr "Accepted Currencies"
+
+msgid "API key"
+msgstr "API key"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr "NoPayn payment methods have been disabled due to a missing API key"
+
+msgid "API key is empty. Set API key and try again"
+msgstr "No API key detected. Please enter your NoPayn API key and try again"
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr "Invalid API Key: %s. NoPayn payment methods have been disabled"
+
+msgid "API key provided by NoPayn"
+msgstr "Your NoPayn API key (provided by NoPayn)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Automatically Complete Orders"
+
+msgid "Capture on complete"
+msgstr "Capture on complete"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Captures payment when an order is marked as complete"
+
+msgid "Checkout Page"
+msgstr "Checkout Page"
+
+msgid "Credit Card/Debit Card"
+msgstr "Credit Card/Debit Card"
+
+msgid "cURL CA bundle"
+msgstr "Use cURL Certificate Bundle"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "The currency %s is not supported by %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Enable Apple Pay Payments"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr "Automatically mark orders as 'Completed' once payment is received"
+
+msgid "Enable Credit Card Payments"
+msgstr "Enable Credit Card Payments"
+
+msgid "Enable Google Pay Payments"
+msgstr "Enable Google Pay Payments"
+
+msgid "Enable MobilePay Payments"
+msgstr "Enable MobilePay Payments"
+
+msgid "Enable Swish Payments"
+msgstr "Enable Swish Payments"
+
+msgid "Enable/Disable"
+msgstr "Enable NoPayn Payments"
+
+msgid "Failed payment page"
+msgstr "Payment Failed Redirect Page"
+
+msgid "Gateway Disabled"
+msgstr "Payment Gateway Disabled"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Leave blank to allow all supported currencies."
+
+msgid "Library"
+msgstr "Library"
+
+#| msgid "Mastercard, VISA, Maestro or V PAY - NoPayn Online"
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro or V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - Apple Pay Payments"
+
+msgid "NoPayn - Library"
+msgstr "Activate NoPayn Gateway & Configure Settings"
+
+msgid "NoPayn Payment Library"
+msgstr "NoPayn Payment Library"
+
+msgid "Only completed orders can be refunded"
+msgstr "Only completed orders can be refunded"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"This is the page where customers are redirected if their payment fails."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr ""
+"Note: Refunds for bank transactions are processed directly through the "
+"gateway."
+
+msgid "Plugin"
+msgstr "Settings"
+
+msgid "Refund order is not completed"
+msgstr "Refund order is not completed"
+
+msgid "Refund order is not completed: %s"
+msgstr "Refund order is not completed: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Refunds only possible when captured"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Fixes issues when the curl.cacert path is missing in PHP.ini."
+
+msgid "Select currencies..."
+msgstr "Select currencies..."
+
+msgid "Shopping Cart"
+msgstr "Shopping Cart"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Test Mode API Key"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "The currency %s is not supported by NoPayn."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr "These payment methods are not available for the selected currency:"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"Transaction failed. Please try again or choose a different payment method."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Displayed name of the payment method at checkout."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"This section contains general settings and is not visible to customers "
+"during checkout."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr ""
+"This payment gateway will only be available for the selected currencies."
+
+msgid "Title"
+msgstr "Payment Method Title"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"We’re unable to process your purchase at this time. Please select a "
+"different payment method."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr "Enable cURL CA Bundle"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+
+msgid "Your order %s at %s"
+msgstr "Order Confirmation: %s at %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr ""
+"Your transaction is in progress. We'll update you once the status changes."

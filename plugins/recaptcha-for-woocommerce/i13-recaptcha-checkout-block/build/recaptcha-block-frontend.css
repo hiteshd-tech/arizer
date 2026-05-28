@@ -1,0 +1,22 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./assets/js/recaptcha-block/style_frontend.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************/
+.wc-block-components-title.wc-block-components-title.i13_recaptcha_title {
+  padding-bottom: 5px;
+}
+
+#i13_submit_overlay {
+  opacity: 0.9;
+  background: #cccccc;
+  cursor: pointer;
+}
+
+.i13_recaptcha_v2 {
+  padding-bottom: 10px;
+}
+
+.i13_recaptcha_v2 > * {
+  margin: 0px !important;
+}
+
+/*# sourceMappingURL=recaptcha-block-frontend.css.map*/

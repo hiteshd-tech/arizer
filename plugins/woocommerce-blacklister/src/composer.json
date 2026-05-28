@@ -1,0 +1,11 @@
+{
+	"name": "aelia/woocommerce-blacklister",
+	"require-dev": {
+		"mockery/mockery": "*"
+  },
+	"autoload" : {
+		"classmap": [
+			"lib/classes/"
+		]
+	}
+}

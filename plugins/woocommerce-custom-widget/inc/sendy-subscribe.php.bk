@@ -1,0 +1,64 @@
+<?php
+add_shortcode('wp_newsletter_form', 'wp_newsletter_form_view');
+function wp_newsletter_form_view() {
+    $html = '<form class="swp-form mc4wp-form" action="" method="post"><div class="mc4wp-form-fields">';
+    $html .= '<input type="text" name="swp_name" id="swp_name" placeholder="NAME" class="field-name swp-field" >';
+    $html .= '<input type="text" name="swp_email" id="swp_email" placeholder="EMAIL" class="field-email swp-field" >';
+    $html .= '<input type="hidden" name="swp_ip" id="swp_ip" placeholder="ip" value="'.$_SERVER['REMOTE_ADDR'].'" class="field-name swp-field" >';
+    $html .= '<input type="submit" value="SIGN UP" class="field-submit swp-field-3" >';
+    $html .='<div class="swp-error" style="display:none;"></div>';
+    $html .='<div class="swp-success" style="display:none;"></div>';
+    $html .= '</div></form>';
+    return $html;
+}
+
+
+add_action( 'wp_ajax_swp_form_submit', 'swp_ajax_form_submit' );
+add_action( 'wp_ajax_nopriv_swp_form_submit', 'swp_ajax_form_submit' );
+function swp_ajax_form_submit() {
+    parse_str( $_POST['formdata'] , $fields );
+    $email = sanitize_email( $fields['swp_email'] );
+    $name = $fields['swp_name'];
+    $ip = $fields['swp_ip'];
+
+    //------------------- Edit here --------------------//
+    $sendy_url = 'https://arizer.com/sendy/';
+    //$list = 'v6wLjrQs5Jf0J25bOTDKsw';
+    $site_id = get_current_blog_id();
+    if($site_id == 1){
+        $list = 'GxV9JbUUVr65i2cgr7g892lg'; // Arizer Wholesale list    // .com
+    } else if($site_id ==2){
+        $list = 'grCCPXnHJhU7nNbtK6ZFxQ'; // Arizer Wholesale list    // .ca
+    } else {
+        $list = '0oJKKi1jqPKo22jEG9OPEg'; // Arizer Wholesale list    //.net(site id 5)
+    }
+    
+    $api_key = 'xVGsrjMPNyDoFK75vMj3'; //Can be retrieved from your Sendy's main settings
+    //------------------ /Edit here --------------------//
+
+    $ipdat = @json_decode(file_get_contents(
+    "http://www.geoplugin.net/json.gp?ip=" . $ip));
+    $countrycode = $ipdat->geoplugin_countryCode;
+    $regioncode = $ipdat->geoplugin_regionCode;
+
+    //subscribe
+    $postdata = http_build_query(
+        array(
+        'name'      => $name,
+        'email'     => $email,
+        'ipaddress' => $ip,
+        'country'   => $countrycode,
+        'Region'    => $regioncode,
+        'list'      => $list,
+        'api_key'   => $api_key,
+        'referrer'  => site_url(),
+        'boolean'   => 'true'
+        )
+    );
+    $opts = array('http' => array('method'  => 'POST', 'header'  => 'Content-type: application/x-www-form-urlencoded', 'content' => $postdata));
+    $context  = stream_context_create($opts);
+    $result = file_get_contents($sendy_url.'/subscribe', false, $context);
+    echo $result;
+    wp_send_json_success($result);
+    die;
+}

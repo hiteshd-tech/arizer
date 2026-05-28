@@ -1,0 +1,253 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: Portuguese (Portugal)\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Aceitar pagamentos Apple Pay"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Aceitar pagamentos com cartão de crédito/débito"
+
+msgid "Accept Google Pay Payments"
+msgstr "Aceitar pagamentos Google Pay"
+
+msgid "Accept MobilePay Payments"
+msgstr "Aceitar pagamentos MobilePay"
+
+msgid "Accept Swish Payments"
+msgstr "Aceitar pagamentos Swish"
+
+msgid "Accepted Currencies"
+msgstr "Moedas aceites"
+
+msgid "API key"
+msgstr "Chave API"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr ""
+"Os métodos de pagamento NoPayn foram desactivados devido à falta de uma "
+"chave API"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"Não foi detectada nenhuma chave de API. Introduza a sua chave de API da "
+"NoPayn e tente novamente"
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr ""
+"Chave de API inválida: %s. Os métodos de pagamento da NoPayn foram "
+"desactivados"
+
+msgid "API key provided by NoPayn"
+msgstr "A sua chave de API da NoPayn (fornecida pela NoPayn)"
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Concluir pedidos automaticamente"
+
+msgid "Capture on complete"
+msgstr "Captura completa"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Captura o pagamento quando uma encomenda é marcada como concluída"
+
+msgid "Checkout Page"
+msgstr "Página de checkout"
+
+msgid "Credit Card/Debit Card"
+msgstr "Cartão de crédito/Cartão de débito"
+
+msgid "cURL CA bundle"
+msgstr "Usar o pacote de certificados cURL"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "A moeda %s não é suportada por %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Ativar pagamentos com Apple Pay"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr ""
+"Marcar automaticamente as encomendas como “Concluídas” assim que o pagamento "
+"for recebido"
+
+msgid "Enable Credit Card Payments"
+msgstr "Ativar pagamentos com cartão de crédito"
+
+msgid "Enable Google Pay Payments"
+msgstr "Ativar pagamentos com Google Pay"
+
+msgid "Enable MobilePay Payments"
+msgstr "Ativar pagamentos com MobilePay"
+
+msgid "Enable Swish Payments"
+msgstr "Ativar pagamentos com Swish"
+
+msgid "Enable/Disable"
+msgstr "Ativar pagamentos da NoPayn"
+
+msgid "Failed payment page"
+msgstr "Página de redireccionamento de pagamento falhado"
+
+msgid "Gateway Disabled"
+msgstr "Gateway de pagamento desativado"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Deixe em branco para permitir todas as moedas suportadas."
+
+msgid "Library"
+msgstr "Biblioteca"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro ou V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - Pagamentos com Apple Pay"
+
+msgid "NoPayn - Library"
+msgstr "Ativar o NoPayn Gateway e configurar as definições"
+
+msgid "NoPayn Payment Library"
+msgstr "Biblioteca de pagamentos da NoPayn"
+
+msgid "Only completed orders can be refunded"
+msgstr "Apenas as encomendas concluídas podem ser reembolsadas"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"Esta é a página para onde os clientes são redireccionados se o pagamento "
+"falhar."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr ""
+"Nota: Os reembolsos de transacções bancárias são processados diretamente "
+"através do gateway."
+
+msgid "Plugin"
+msgstr "Definições"
+
+msgid "Refund order is not completed"
+msgstr "O pedido de reembolso não está concluído"
+
+msgid "Refund order is not completed: %s"
+msgstr "O pedido de reembolso não está concluído: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Os reembolsos só são possíveis quando capturados"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr ""
+"Corrige problemas quando o caminho curl.cacert está ausente no PHP.ini."
+
+msgid "Select currencies..."
+msgstr "Selecionar moedas..."
+
+msgid "Shopping Cart"
+msgstr "Carrinho de compras"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Chave da API do modo de teste"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "A moeda %s não é suportada pela NoPayn."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr ""
+"Estes métodos de pagamento não estão disponíveis para a moeda selecionada:\n"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"A transação falhou. Tente novamente ou escolha um método de pagamento "
+"diferente."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Nome exibido do método de pagamento no checkout."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"Esta secção contém definições gerais e não é visível para os clientes "
+"durante a finalização da compra."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr ""
+"Este gateway de pagamento só estará disponível para as moedas selecionadas."
+
+msgid "Title"
+msgstr "Título do método de pagamento"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"Não é possível processar a sua compra neste momento. Selecione um método de "
+"pagamento diferente."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr ""
+"Ativar o pacote cURL CA\n"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"A sua chave de API não tem as permissões necessárias para esta ação: %s. "
+"Contacte o apoio técnico para obter assistência."
+
+msgid "Your order %s at %s"
+msgstr "Confirmação da encomenda: %s a %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr ""
+"A sua transação está em curso. Iremos actualizá-lo quando o estado mudar."

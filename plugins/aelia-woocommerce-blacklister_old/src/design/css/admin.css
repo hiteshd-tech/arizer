@@ -1,0 +1,75 @@
+/* CSS Styles for Admin pages */
+
+#wc_aelia_blacklister_form .settings-section a {
+	color: #e57a25;
+}
+
+#wc_aelia_blacklister_form .buttons {
+	margin-top: 2em;
+}
+
+#wc_aelia_blacklister_form label,
+#wc_aelia_blacklister_form .label {
+	font-weight: bold;
+}
+
+#wc_aelia_blacklister_form label li,
+#wc_aelia_blacklister_form label p {
+	font-weight: normal;
+}
+
+#wc_aelia_blacklister_form ul.support_terms,
+#wc_aelia_blacklister_form ul.description {
+	list-style-type: disc;
+	list-style-position: outside;
+	padding-left: 1.5em;
+}
+
+#wc_aelia_blacklister_form ul.support_terms li {
+	font-size: 13px;
+}
+
+#wc_aelia_blacklister_form .description li {
+	font-style: italic;
+	color: #666;
+}
+
+#wc_aelia_blacklister_form .blacklist,
+#wc_aelia_blacklister_form .blacklist_message {
+	width: 90%;
+}
+
+#wc_aelia_blacklister_form #section-blacklists_section th {
+	width: 30%;
+}
+
+#wc_aelia_blacklister_form #contact_links .label,
+#wc_aelia_blacklister_form .request_consultation .title {
+	margin: 0;
+	color: #c93b2e;
+}
+
+#wc_aelia_blacklister_form .contact_support .title {
+	margin: 0;
+}
+
+#wc_aelia_blacklister_form #contact_links p {
+	margin: 0.5em 0 1em;
+}
+
+#wc_aelia_blacklister_form .contact_support p,
+#wc_aelia_blacklister_form .request_consultation p {
+	margin: 0.5em 0 0 0;
+}
+
+#wc_aelia_blacklister_form .request_consultation {
+	padding: 6px;
+	margin: 0.5em 0 1em 0;
+	border: 2px dashed #c93b2e;
+}
+
+#wc_aelia_blacklister_form .contact_support {
+	border-bottom: 1px dashed silver;
+	margin: 0.5em 0 1em 0;
+	padding-bottom: 1em;
+}

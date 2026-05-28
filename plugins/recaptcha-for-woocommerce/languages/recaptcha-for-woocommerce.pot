@@ -1,0 +1,1674 @@
+# Copyright (C) 2025 I Thirteen Web Solution
+# This file is distributed under the same license as the reCaptcha for WooCommerce plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: reCaptcha for WooCommerce 2.63\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/recaptcha-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-08-05T14:00:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: recaptcha-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: woo-recaptcha.php
+msgid "reCaptcha for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: woo-recaptcha.php
+msgid "https://wordpress.org/plugins/woo-recpatcha"
+msgstr ""
+
+#. Description of the plugin
+#: woo-recaptcha.php
+msgid "Protect your eCommerce site with google recptcha."
+msgstr ""
+
+#. Author of the plugin
+#: woo-recaptcha.php
+msgid "I Thirteen Web Solution"
+msgstr ""
+
+#. Author URI of the plugin
+#: woo-recaptcha.php
+msgid "https://www.i13websolution.com"
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:51
+msgid "Extensions cannot be empty"
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:70
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:79
+#: woo-recaptcha.php:139
+#: woo-recaptcha.php:151
+#: woo-recaptcha.php:167
+#: woo-recaptcha.php:175
+msgid "Order with an unknown origin is not allowed."
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:90
+msgid "Catpcha response cannot be empty"
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:444
+#: woo-recaptcha.php:1291
+#: woo-recaptcha.php:8952
+#: woo-recaptcha.php:10076
+msgid "Refresh Captcha"
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:548
+msgid "Check recaptcha value."
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:725
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:795
+#: woo-recaptcha.php:330
+#: woo-recaptcha.php:331
+#: woo-recaptcha.php:391
+#: woo-recaptcha.php:392
+#: woo-recaptcha.php:1877
+#: woo-recaptcha.php:1937
+#: woo-recaptcha.php:2263
+#: woo-recaptcha.php:2323
+#: woo-recaptcha.php:3356
+#: woo-recaptcha.php:3412
+#: woo-recaptcha.php:3703
+#: woo-recaptcha.php:3758
+#: woo-recaptcha.php:4038
+#: woo-recaptcha.php:4097
+#: woo-recaptcha.php:4390
+#: woo-recaptcha.php:4446
+#: woo-recaptcha.php:4734
+#: woo-recaptcha.php:4789
+#: woo-recaptcha.php:5182
+#: woo-recaptcha.php:5246
+#: woo-recaptcha.php:5328
+#: woo-recaptcha.php:5392
+#: woo-recaptcha.php:5772
+#: woo-recaptcha.php:5826
+#: woo-recaptcha.php:6130
+#: woo-recaptcha.php:6185
+#: woo-recaptcha.php:6488
+#: woo-recaptcha.php:6540
+#: woo-recaptcha.php:6908
+#: woo-recaptcha.php:7269
+#: woo-recaptcha.php:7327
+#: woo-recaptcha.php:11918
+#: woo-recaptcha.php:11988
+#: woo-recaptcha.php:12349
+#: woo-recaptcha.php:12420
+#: woo-recaptcha.php:13179
+#: woo-recaptcha.php:13239
+msgid "Invalid recaptcha."
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:745
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:806
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:990
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:1077
+#: woo-recaptcha.php:540
+#: woo-recaptcha.php:544
+#: woo-recaptcha.php:639
+#: woo-recaptcha.php:643
+#: woo-recaptcha.php:3538
+#: woo-recaptcha.php:3614
+#: woo-recaptcha.php:3869
+#: woo-recaptcha.php:3947
+#: woo-recaptcha.php:4219
+#: woo-recaptcha.php:4296
+#: woo-recaptcha.php:4566
+#: woo-recaptcha.php:4646
+#: woo-recaptcha.php:4917
+#: woo-recaptcha.php:4997
+#: woo-recaptcha.php:5573
+#: woo-recaptcha.php:5666
+#: woo-recaptcha.php:5953
+#: woo-recaptcha.php:6031
+#: woo-recaptcha.php:6312
+#: woo-recaptcha.php:6394
+#: woo-recaptcha.php:6658
+#: woo-recaptcha.php:6735
+#: woo-recaptcha.php:6940
+#: woo-recaptcha.php:7140
+#: woo-recaptcha.php:7471
+#: woo-recaptcha.php:7554
+#: woo-recaptcha.php:12155
+#: woo-recaptcha.php:12247
+#: woo-recaptcha.php:12594
+#: woo-recaptcha.php:12697
+#: woo-recaptcha.php:13368
+#: woo-recaptcha.php:13452
+msgid "Could not get response from reCAPTCHA server."
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:825
+#: woo-recaptcha.php:420
+#: woo-recaptcha.php:421
+#: woo-recaptcha.php:799
+#: woo-recaptcha.php:894
+#: woo-recaptcha.php:1967
+#: woo-recaptcha.php:2352
+#: woo-recaptcha.php:2668
+#: woo-recaptcha.php:2992
+#: woo-recaptcha.php:3435
+#: woo-recaptcha.php:3780
+#: woo-recaptcha.php:4125
+#: woo-recaptcha.php:4469
+#: woo-recaptcha.php:4812
+#: woo-recaptcha.php:5269
+#: woo-recaptcha.php:5415
+#: woo-recaptcha.php:5848
+#: woo-recaptcha.php:6208
+#: woo-recaptcha.php:6562
+#: woo-recaptcha.php:6972
+#: woo-recaptcha.php:7354
+#: woo-recaptcha.php:7706
+#: woo-recaptcha.php:7719
+#: woo-recaptcha.php:8005
+#: woo-recaptcha.php:8075
+#: woo-recaptcha.php:8105
+#: woo-recaptcha.php:8613
+#: woo-recaptcha.php:8624
+#: woo-recaptcha.php:8690
+#: woo-recaptcha.php:8697
+#: woo-recaptcha.php:9001
+#: woo-recaptcha.php:9045
+#: woo-recaptcha.php:9060
+#: woo-recaptcha.php:9172
+#: woo-recaptcha.php:9216
+#: woo-recaptcha.php:9232
+#: woo-recaptcha.php:9645
+#: woo-recaptcha.php:9704
+#: woo-recaptcha.php:10129
+#: woo-recaptcha.php:10584
+#: woo-recaptcha.php:10905
+#: woo-recaptcha.php:10908
+#: woo-recaptcha.php:11270
+#: woo-recaptcha.php:11597
+#: woo-recaptcha.php:11600
+#: woo-recaptcha.php:12016
+#: woo-recaptcha.php:12457
+#: woo-recaptcha.php:12814
+#: woo-recaptcha.php:12852
+#: woo-recaptcha.php:12882
+#: woo-recaptcha.php:13267
+msgid "Recaptcha is a required field."
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:954
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:970
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:1036
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:1061
+#: woo-recaptcha.php:498
+#: woo-recaptcha.php:502
+#: woo-recaptcha.php:519
+#: woo-recaptcha.php:523
+#: woo-recaptcha.php:592
+#: woo-recaptcha.php:596
+#: woo-recaptcha.php:616
+#: woo-recaptcha.php:620
+#: woo-recaptcha.php:2036
+#: woo-recaptcha.php:2052
+#: woo-recaptcha.php:2115
+#: woo-recaptcha.php:2135
+#: woo-recaptcha.php:2422
+#: woo-recaptcha.php:2438
+#: woo-recaptcha.php:2501
+#: woo-recaptcha.php:2520
+#: woo-recaptcha.php:3509
+#: woo-recaptcha.php:3523
+#: woo-recaptcha.php:3582
+#: woo-recaptcha.php:3599
+#: woo-recaptcha.php:3843
+#: woo-recaptcha.php:3856
+#: woo-recaptcha.php:3913
+#: woo-recaptcha.php:3931
+#: woo-recaptcha.php:4192
+#: woo-recaptcha.php:4205
+#: woo-recaptcha.php:4264
+#: woo-recaptcha.php:4281
+#: woo-recaptcha.php:4538
+#: woo-recaptcha.php:4552
+#: woo-recaptcha.php:4614
+#: woo-recaptcha.php:4631
+#: woo-recaptcha.php:4889
+#: woo-recaptcha.php:4902
+#: woo-recaptcha.php:4964
+#: woo-recaptcha.php:4982
+#: woo-recaptcha.php:5532
+#: woo-recaptcha.php:5547
+#: woo-recaptcha.php:5621
+#: woo-recaptcha.php:5649
+#: woo-recaptcha.php:5926
+#: woo-recaptcha.php:5939
+#: woo-recaptcha.php:5998
+#: woo-recaptcha.php:6016
+#: woo-recaptcha.php:6283
+#: woo-recaptcha.php:6297
+#: woo-recaptcha.php:6360
+#: woo-recaptcha.php:6378
+#: woo-recaptcha.php:6630
+#: woo-recaptcha.php:6643
+#: woo-recaptcha.php:6703
+#: woo-recaptcha.php:6720
+#: woo-recaptcha.php:7081
+#: woo-recaptcha.php:7109
+#: woo-recaptcha.php:7439
+#: woo-recaptcha.php:7455
+#: woo-recaptcha.php:7517
+#: woo-recaptcha.php:7536
+#: woo-recaptcha.php:12117
+#: woo-recaptcha.php:12133
+#: woo-recaptcha.php:12203
+#: woo-recaptcha.php:12229
+#: woo-recaptcha.php:12550
+#: woo-recaptcha.php:12572
+#: woo-recaptcha.php:12647
+#: woo-recaptcha.php:12673
+#: woo-recaptcha.php:13336
+#: woo-recaptcha.php:13352
+#: woo-recaptcha.php:13415
+#: woo-recaptcha.php:13434
+msgid "Google reCAPTCHA verification failed, please try again later."
+msgstr ""
+
+#: i13-recaptcha-checkout-block/woocommerce-blocks-integration.php:1095
+#: woo-recaptcha.php:661
+#: woo-recaptcha.php:665
+#: woo-recaptcha.php:2171
+#: woo-recaptcha.php:2555
+#: woo-recaptcha.php:3629
+#: woo-recaptcha.php:3960
+#: woo-recaptcha.php:4311
+#: woo-recaptcha.php:4660
+#: woo-recaptcha.php:5010
+#: woo-recaptcha.php:5683
+#: woo-recaptcha.php:6046
+#: woo-recaptcha.php:6410
+#: woo-recaptcha.php:6751
+#: woo-recaptcha.php:7167
+#: woo-recaptcha.php:7571
+#: woo-recaptcha.php:12263
+#: woo-recaptcha.php:12720
+#: woo-recaptcha.php:13468
+msgid "Google reCAPTCHA token is missing."
+msgstr ""
+
+#: includes/Settings.php:16
+msgid "reCaptcha"
+msgstr ""
+
+#: includes/Settings.php:49
+#: includes/Settings.php:504
+#: includes/Settings.php:653
+#: includes/Settings.php:772
+#: includes/Settings.php:987
+#: includes/Settings.php:1125
+#: includes/Settings.php:1233
+#: includes/Settings.php:1344
+#: includes/Settings.php:1451
+#: includes/Settings.php:1560
+#: includes/Settings.php:1669
+#: includes/Settings.php:1778
+#: includes/Settings.php:1894
+msgid "Instead of showing a CAPTCHA challenge, reCAPTCHA v3 returns a score so you can choose the most appropriate action for your website. The score is based on interactions with your site and enables you to take an appropriate action for your site. Recaptcha will rank traffic and interactions based on a score of 0.0 to 1.0, with a 1.0 being a good interaction and scores closer to 0.0 indicating a good likelihood that the traffic was generated by bots"
+msgstr ""
+
+#: includes/Settings.php:63
+msgid "Note :- "
+msgstr ""
+
+#: includes/Settings.php:98
+#: includes/Settings.php:1967
+msgid "Recaptcha V3 does not show any challenge like I am not robot etc. ReCaptcha V3 uses a behind-the-scenes scoring system to detect abusive traffic, and lets you decide the minimum passing score. Please note that there is no user interaction shown in reRecapcha V3 meaning that no recaptcha challenge is shown to solve."
+msgstr ""
+
+#: includes/Settings.php:310
+msgid "Note:- To use reCaptcha V2 along with reCaptcha V3, Please set reCaptcha V2 first and set all options as you need and then set reCaptcha V3"
+msgstr ""
+
+#: includes/Settings.php:363
+msgid "General Settings"
+msgstr ""
+
+#: includes/Settings.php:364
+msgid "Woo Registration Captcha"
+msgstr ""
+
+#: includes/Settings.php:365
+msgid "Woo Login Captcha"
+msgstr ""
+
+#: includes/Settings.php:366
+msgid "Woo Lost Password Captcha"
+msgstr ""
+
+#: includes/Settings.php:367
+msgid "Woo Checkout Captcha"
+msgstr ""
+
+#: includes/Settings.php:368
+msgid "Woo Add Payment Method Captcha"
+msgstr ""
+
+#: includes/Settings.php:369
+msgid "Woo Product Review Form Captcha"
+msgstr ""
+
+#: includes/Settings.php:370
+msgid "Woo Order Tracking"
+msgstr ""
+
+#: includes/Settings.php:371
+msgid "Woo Post Comment Form Captcha"
+msgstr ""
+
+#: includes/Settings.php:372
+msgid "WP Login Captcha"
+msgstr ""
+
+#: includes/Settings.php:373
+msgid "WP Registration Captcha"
+msgstr ""
+
+#: includes/Settings.php:374
+msgid "WP Lost Password Captcha"
+msgstr ""
+
+#: includes/Settings.php:375
+msgid "Jetpack Forms"
+msgstr ""
+
+#: includes/Settings.php:399
+#: includes/Settings.php:489
+msgid "Recaptcha On Registration Page"
+msgstr ""
+
+#: includes/Settings.php:405
+#: includes/Settings.php:495
+msgid "Enable Recaptcha on Signup"
+msgstr ""
+
+#: includes/Settings.php:410
+#: includes/Settings.php:576
+#: includes/Settings.php:707
+#: includes/Settings.php:831
+#: includes/Settings.php:1060
+#: includes/Settings.php:1168
+#: includes/Settings.php:1278
+#: includes/Settings.php:1386
+#: includes/Settings.php:1495
+#: includes/Settings.php:1604
+#: includes/Settings.php:1713
+#: includes/Settings.php:1822
+msgid "Recaptcha Field Title"
+msgstr ""
+
+#: includes/Settings.php:416
+#: includes/Settings.php:582
+#: includes/Settings.php:713
+#: includes/Settings.php:837
+#: includes/Settings.php:1066
+#: includes/Settings.php:1174
+#: includes/Settings.php:1284
+#: includes/Settings.php:1392
+#: includes/Settings.php:1501
+#: includes/Settings.php:1610
+#: includes/Settings.php:1719
+#: includes/Settings.php:1828
+msgid "Hide Label"
+msgstr ""
+
+#: includes/Settings.php:420
+#: includes/Settings.php:586
+#: includes/Settings.php:717
+#: includes/Settings.php:841
+#: includes/Settings.php:1070
+#: includes/Settings.php:1178
+#: includes/Settings.php:1288
+#: includes/Settings.php:1396
+#: includes/Settings.php:1505
+#: includes/Settings.php:1614
+#: includes/Settings.php:1723
+#: includes/Settings.php:1832
+msgid "Hide label on form?"
+msgstr ""
+
+#: includes/Settings.php:423
+#: includes/Settings.php:589
+#: includes/Settings.php:720
+#: includes/Settings.php:851
+#: includes/Settings.php:1073
+#: includes/Settings.php:1181
+#: includes/Settings.php:1291
+#: includes/Settings.php:1399
+#: includes/Settings.php:1508
+#: includes/Settings.php:1617
+#: includes/Settings.php:1726
+#: includes/Settings.php:1835
+msgid "Recaptcha Theme"
+msgstr ""
+
+#: includes/Settings.php:427
+#: includes/Settings.php:593
+#: includes/Settings.php:724
+#: includes/Settings.php:855
+#: includes/Settings.php:1077
+#: includes/Settings.php:1185
+#: includes/Settings.php:1295
+#: includes/Settings.php:1403
+#: includes/Settings.php:1512
+#: includes/Settings.php:1621
+#: includes/Settings.php:1730
+#: includes/Settings.php:1839
+msgid "Light"
+msgstr ""
+
+#: includes/Settings.php:428
+#: includes/Settings.php:594
+#: includes/Settings.php:725
+#: includes/Settings.php:856
+#: includes/Settings.php:1078
+#: includes/Settings.php:1186
+#: includes/Settings.php:1296
+#: includes/Settings.php:1404
+#: includes/Settings.php:1513
+#: includes/Settings.php:1622
+#: includes/Settings.php:1731
+#: includes/Settings.php:1840
+msgid "Dark"
+msgstr ""
+
+#: includes/Settings.php:433
+#: includes/Settings.php:599
+#: includes/Settings.php:730
+#: includes/Settings.php:861
+#: includes/Settings.php:1083
+#: includes/Settings.php:1191
+#: includes/Settings.php:1301
+#: includes/Settings.php:1409
+#: includes/Settings.php:1518
+#: includes/Settings.php:1627
+#: includes/Settings.php:1736
+#: includes/Settings.php:1845
+msgid "Recaptcha Size"
+msgstr ""
+
+#: includes/Settings.php:437
+#: includes/Settings.php:603
+#: includes/Settings.php:734
+#: includes/Settings.php:865
+#: includes/Settings.php:1087
+#: includes/Settings.php:1195
+#: includes/Settings.php:1305
+#: includes/Settings.php:1413
+#: includes/Settings.php:1522
+#: includes/Settings.php:1631
+#: includes/Settings.php:1740
+#: includes/Settings.php:1849
+msgid "Normal"
+msgstr ""
+
+#: includes/Settings.php:438
+#: includes/Settings.php:604
+#: includes/Settings.php:735
+#: includes/Settings.php:866
+#: includes/Settings.php:1088
+#: includes/Settings.php:1196
+#: includes/Settings.php:1306
+#: includes/Settings.php:1414
+#: includes/Settings.php:1523
+#: includes/Settings.php:1632
+#: includes/Settings.php:1741
+#: includes/Settings.php:1850
+msgid "Compact"
+msgstr ""
+
+#: includes/Settings.php:443
+#: includes/Settings.php:609
+#: includes/Settings.php:740
+#: includes/Settings.php:877
+#: includes/Settings.php:883
+#: includes/Settings.php:889
+#: includes/Settings.php:1093
+#: includes/Settings.php:1201
+#: includes/Settings.php:1311
+#: includes/Settings.php:1419
+#: includes/Settings.php:1528
+#: includes/Settings.php:1637
+#: includes/Settings.php:1746
+#: includes/Settings.php:1855
+msgid "Disable submit button"
+msgstr ""
+
+#: includes/Settings.php:444
+#: includes/Settings.php:610
+#: includes/Settings.php:741
+#: includes/Settings.php:1094
+#: includes/Settings.php:1202
+#: includes/Settings.php:1312
+#: includes/Settings.php:1420
+#: includes/Settings.php:1529
+#: includes/Settings.php:1638
+#: includes/Settings.php:1747
+#: includes/Settings.php:1856
+msgid "Disable submit button until recaptcha validate."
+msgstr ""
+
+#: includes/Settings.php:449
+#: includes/Settings.php:521
+msgid "Using ajax signup popup?"
+msgstr ""
+
+#: includes/Settings.php:452
+#: includes/Settings.php:524
+msgid "If your theme has ajax signup modal box"
+msgstr ""
+
+#: includes/Settings.php:455
+#: includes/Settings.php:527
+msgid "Using Buddy Press signup?"
+msgstr ""
+
+#: includes/Settings.php:458
+#: includes/Settings.php:530
+msgid "If your are using buddy press signup"
+msgstr ""
+
+#: includes/Settings.php:461
+#: includes/Settings.php:533
+msgid "Block REST API Registrations"
+msgstr ""
+
+#: includes/Settings.php:462
+#: includes/Settings.php:534
+msgid "Useful when you see lots of fake Registrations."
+msgstr ""
+
+#: includes/Settings.php:472
+#: includes/Settings.php:544
+msgid "Block V1 Registration endpoint"
+msgstr ""
+
+#: includes/Settings.php:473
+#: includes/Settings.php:545
+msgid "Block V2 Registration endpoint"
+msgstr ""
+
+#: includes/Settings.php:474
+#: includes/Settings.php:546
+msgid "Block V3 Registration endpoint"
+msgstr ""
+
+#: includes/Settings.php:500
+#: includes/Settings.php:649
+#: includes/Settings.php:768
+#: includes/Settings.php:983
+#: includes/Settings.php:1121
+#: includes/Settings.php:1229
+#: includes/Settings.php:1339
+#: includes/Settings.php:1447
+#: includes/Settings.php:1556
+#: includes/Settings.php:1665
+#: includes/Settings.php:1774
+#: includes/Settings.php:1890
+msgid "Recaptcha score threshold"
+msgstr ""
+
+#: includes/Settings.php:507
+#: includes/Settings.php:656
+#: includes/Settings.php:775
+#: includes/Settings.php:990
+#: includes/Settings.php:1128
+#: includes/Settings.php:1236
+#: includes/Settings.php:1347
+#: includes/Settings.php:1454
+#: includes/Settings.php:1563
+#: includes/Settings.php:1672
+#: includes/Settings.php:1781
+#: includes/Settings.php:1897
+msgid "Recaptcha Action Name"
+msgstr ""
+
+#: includes/Settings.php:511
+#: includes/Settings.php:660
+#: includes/Settings.php:779
+#: includes/Settings.php:994
+#: includes/Settings.php:1132
+#: includes/Settings.php:1240
+#: includes/Settings.php:1351
+#: includes/Settings.php:1458
+#: includes/Settings.php:1567
+#: includes/Settings.php:1676
+#: includes/Settings.php:1785
+#: includes/Settings.php:1901
+msgid "In reCAPTCHA v3, Google introducing a new concept called “Action” —a tag that you can use to define the key steps of your user journey and enable reCAPTCHA to run its risk analysis in context."
+msgstr ""
+
+#: includes/Settings.php:565
+#: includes/Settings.php:638
+msgid "Recaptcha On Login Page"
+msgstr ""
+
+#: includes/Settings.php:571
+#: includes/Settings.php:644
+msgid "Enable Recaptcha on Login"
+msgstr ""
+
+#: includes/Settings.php:615
+#: includes/Settings.php:663
+msgid "Have custom wp login form"
+msgstr ""
+
+#: includes/Settings.php:616
+#: includes/Settings.php:664
+msgid "Using custom login form with using wp_login_form"
+msgstr ""
+
+#: includes/Settings.php:621
+#: includes/Settings.php:676
+msgid "Using ajax login popup?"
+msgstr ""
+
+#: includes/Settings.php:624
+#: includes/Settings.php:679
+msgid "If your theme has ajax login modal box"
+msgstr ""
+
+#: includes/Settings.php:696
+#: includes/Settings.php:757
+msgid "Recaptcha On Lost Password Page"
+msgstr ""
+
+#: includes/Settings.php:702
+#: includes/Settings.php:763
+msgid "Enable Recaptcha on Lost Password"
+msgstr ""
+
+#: includes/Settings.php:803
+#: includes/Settings.php:948
+msgid "Recaptcha on Checkout"
+msgstr ""
+
+#: includes/Settings.php:809
+#: includes/Settings.php:954
+msgid "Enable Recaptcha on Guest Checkout"
+msgstr ""
+
+#: includes/Settings.php:814
+#: includes/Settings.php:959
+msgid "Enable Recaptcha on Login Checkout"
+msgstr ""
+
+#: includes/Settings.php:819
+#: includes/Settings.php:964
+msgid "Enable Captcha Block (beta)"
+msgstr ""
+
+#: includes/Settings.php:822
+#: includes/Settings.php:967
+msgid "When checked, It enable captcha for checkout block. If you are not using classic checkout and using checkout block. This option enable captcha for checkout block"
+msgstr ""
+
+#: includes/Settings.php:825
+#: includes/Settings.php:970
+msgid "Enable Recaptcha on Pay For Order"
+msgstr ""
+
+#: includes/Settings.php:828
+#: includes/Settings.php:973
+msgid "WooCommerce allow failed order to pay again. In this case captcha must be needed to prevent fraud"
+msgstr ""
+
+#: includes/Settings.php:844
+#: includes/Settings.php:976
+msgid "Recaptcha Validity"
+msgstr ""
+
+#: includes/Settings.php:848
+#: includes/Settings.php:980
+msgid "Some payment processor needs more time to process an order. So captcha will valid for a given number of minutes once reCaptcha is validate. 0 means require validation on each request. Default value is 3 minute will used if you leave blank."
+msgstr ""
+
+#: includes/Settings.php:871
+msgid "Recaptcha Refresh Title"
+msgstr ""
+
+#: includes/Settings.php:878
+msgid "Disable submit button until recaptcha validate for guest checkout."
+msgstr ""
+
+#: includes/Settings.php:884
+msgid "Disable submit button until recaptcha validate for login checkout."
+msgstr ""
+
+#: includes/Settings.php:890
+msgid "Disable submit button until recaptcha validate for pay for order."
+msgstr ""
+
+#: includes/Settings.php:895
+#: includes/Settings.php:896
+msgid "Refresh captcha on guest checkout error"
+msgstr ""
+
+#: includes/Settings.php:901
+#: includes/Settings.php:902
+msgid "Refresh captcha on login checkout error"
+msgstr ""
+
+#: includes/Settings.php:907
+#: includes/Settings.php:1004
+msgid "Enable captcha for express checkout buttons on product page"
+msgstr ""
+
+#: includes/Settings.php:908
+#: includes/Settings.php:1005
+msgid "If you have enabled express checkout buttons for checkout directly from product page you can enable captcha. For example Google Pay, Apple Pay available in stripe."
+msgstr ""
+
+#: includes/Settings.php:913
+#: includes/Settings.php:1010
+msgid "Enable captcha for express checkout buttons on cart page"
+msgstr ""
+
+#: includes/Settings.php:914
+#: includes/Settings.php:1011
+msgid "If you have enabled express checkout buttons for checkout directly from cart page you can enable captcha. For example Google Pay, Apple Pay available in stripe."
+msgstr ""
+
+#: includes/Settings.php:919
+#: includes/Settings.php:1016
+msgid "Block orders from “unknown” origin"
+msgstr ""
+
+#: includes/Settings.php:920
+#: includes/Settings.php:1017
+msgid "This is useful when there is a carding attack. When order management shows “unknown” as the origin of many failed orders, you can use this to block."
+msgstr ""
+
+#: includes/Settings.php:925
+#: includes/Settings.php:1022
+msgid "Block REST API Checkout endpoint"
+msgstr ""
+
+#: includes/Settings.php:928
+#: includes/Settings.php:1025
+msgid "In the past few weeks, attacks have increased and attackers are using REST API to create BOT orders. You can check the mark to block the REST Checkout endpoint. Please note that if your site needs orders via the API then please do not use this option."
+msgstr ""
+
+#: includes/Settings.php:931
+#: includes/Settings.php:1028
+msgid "Block REST API Checkout endpoint V1 (Checkout Block)"
+msgstr ""
+
+#: includes/Settings.php:934
+#: includes/Settings.php:1031
+msgid "In the past few weeks, attacks have increased and attackers are using REST API to create BOT orders. You can check the mark to block the REST Checkout endpoint. Please note that if your site uses latest checkout block feature of WooCommerce then please do not use this option."
+msgstr ""
+
+#: includes/Settings.php:1049
+#: includes/Settings.php:1110
+msgid "Recaptcha On WP Login"
+msgstr ""
+
+#: includes/Settings.php:1055
+#: includes/Settings.php:1116
+msgid "Enable Recaptcha on WP Login"
+msgstr ""
+
+#: includes/Settings.php:1157
+msgid "Recaptcha On Add Payment Method"
+msgstr ""
+
+#: includes/Settings.php:1163
+#: includes/Settings.php:1224
+msgid "Enable Recaptcha on Add Payment Method"
+msgstr ""
+
+#: includes/Settings.php:1218
+msgid "Recaptcha On Add Payment Method Login"
+msgstr ""
+
+#: includes/Settings.php:1267
+#: includes/Settings.php:1328
+msgid "Recaptcha On WP Registration"
+msgstr ""
+
+#: includes/Settings.php:1273
+#: includes/Settings.php:1334
+msgid "Enable Recaptcha on WP Registration"
+msgstr ""
+
+#: includes/Settings.php:1375
+#: includes/Settings.php:1436
+msgid "Recaptcha On WP Lost Password"
+msgstr ""
+
+#: includes/Settings.php:1381
+#: includes/Settings.php:1442
+msgid "Enable Recaptcha on WP Lost Password"
+msgstr ""
+
+#: includes/Settings.php:1484
+#: includes/Settings.php:1545
+msgid "Recaptcha on product review form"
+msgstr ""
+
+#: includes/Settings.php:1490
+#: includes/Settings.php:1551
+msgid "Enable Recaptcha on product review form"
+msgstr ""
+
+#: includes/Settings.php:1593
+#: includes/Settings.php:1654
+msgid "Recaptcha on order tracking form"
+msgstr ""
+
+#: includes/Settings.php:1599
+#: includes/Settings.php:1660
+msgid "Enable Recaptcha on order tracking form"
+msgstr ""
+
+#: includes/Settings.php:1702
+#: includes/Settings.php:1763
+msgid "Recaptcha on comment form"
+msgstr ""
+
+#: includes/Settings.php:1708
+#: includes/Settings.php:1769
+msgid "Enable Recaptcha on comment form"
+msgstr ""
+
+#: includes/Settings.php:1811
+#: includes/Settings.php:1879
+msgid "Recaptcha on jetpack form"
+msgstr ""
+
+#: includes/Settings.php:1817
+#: includes/Settings.php:1885
+msgid "Enable Recaptcha on jetpack form"
+msgstr ""
+
+#: includes/Settings.php:1861
+#: includes/Settings.php:1913
+msgid "Do not show a captcha for the following forms"
+msgstr ""
+
+#: includes/Settings.php:1865
+#: includes/Settings.php:1917
+msgid "Comma-separated jetpack page/post id (where form added) for which you do not want to show a captcha"
+msgstr ""
+
+#: includes/Settings.php:1943
+msgid "Recaptcha Settings"
+msgstr ""
+
+#: includes/Settings.php:1948
+msgid "Use enterprise reCaptcha?"
+msgstr ""
+
+#: includes/Settings.php:1951
+msgid "Google migrating all reCaptcha to google cloud project. Enterprise reCaptcha use Site Key, Google Cloud Project ID and Google Cloud API key while Classic reCaptcha use Site Key and Secret Key (Legacy Key)"
+msgstr ""
+
+#: includes/Settings.php:1951
+msgid "Please use this guideline to get classic reCaptcha Keys "
+msgstr ""
+
+#: includes/Settings.php:1951
+msgid "reCaptcha keys V2 (checkbox)"
+msgstr ""
+
+#: includes/Settings.php:1951
+msgid "reCaptcha keys V3"
+msgstr ""
+
+#: includes/Settings.php:1951
+msgid "Please use this guideline to get enterprise reCaptcha Keys like Site Key, Google Cloud Project ID and Google Cloud API key "
+msgstr ""
+
+#: includes/Settings.php:1951
+msgid "reCaptcha keys V3 "
+msgstr ""
+
+#: includes/Settings.php:1955
+msgid "Recaptcha Version"
+msgstr ""
+
+#: includes/Settings.php:1959
+msgid "ReCaptcha V2 (checkbox)"
+msgstr ""
+
+#: includes/Settings.php:1960
+msgid "ReCaptcha V3"
+msgstr ""
+
+#: includes/Settings.php:1970
+msgid "Show reCaptcha V2 ( I am not robot) on V3 failure"
+msgstr ""
+
+#: includes/Settings.php:1973
+msgid "As reCaptcha V3 is fully algorithm-based, Sometimes it may block legit users due to false positive issues like VPN/Firewall etc, In this case show V2 reCaptcha, I am not a robot captcha."
+msgstr ""
+
+#: includes/Settings.php:1977
+msgid "reCaptcha V3 Site Key"
+msgstr ""
+
+#: includes/Settings.php:1979
+#: includes/Settings.php:1985
+#: includes/Settings.php:1991
+#: includes/Settings.php:1997
+#: includes/Settings.php:2003
+#: includes/Settings.php:2009
+#: includes/Settings.php:2015
+#: includes/Settings.php:2021
+msgid "Click here"
+msgstr ""
+
+#: includes/Settings.php:1979
+msgid " to know How to get reCaptcha V3 site key"
+msgstr ""
+
+#: includes/Settings.php:1983
+msgid "reCaptcha V3 Secret Key"
+msgstr ""
+
+#: includes/Settings.php:1985
+msgid " to know How to get reCaptcha V3 secret key "
+msgstr ""
+
+#: includes/Settings.php:1989
+msgid "reCaptcha V3 Google Cloud Project API Key"
+msgstr ""
+
+#: includes/Settings.php:1991
+#: includes/Settings.php:2015
+msgid " to know How to get Google Cloud Project API Key"
+msgstr ""
+
+#: includes/Settings.php:1995
+msgid "reCaptcha V3 Google Cloud Project ID"
+msgstr ""
+
+#: includes/Settings.php:1997
+#: includes/Settings.php:2021
+msgid " to know How to get Google Cloud Project ID"
+msgstr ""
+
+#: includes/Settings.php:2001
+msgid "reCaptcha V2 Site Key"
+msgstr ""
+
+#: includes/Settings.php:2003
+msgid " to know How to get reCaptcha V2 site key"
+msgstr ""
+
+#: includes/Settings.php:2007
+msgid "reCaptcha V2 Secret Key"
+msgstr ""
+
+#: includes/Settings.php:2009
+msgid " to know How to get reCaptcha V2 secret key "
+msgstr ""
+
+#: includes/Settings.php:2013
+msgid "reCaptcha V2 Google Cloud Project API Key"
+msgstr ""
+
+#: includes/Settings.php:2019
+msgid "reCaptcha V2 Google Cloud Project ID"
+msgstr ""
+
+#: includes/Settings.php:2025
+msgid "Validity to switch back to v3"
+msgstr ""
+
+#: includes/Settings.php:2029
+msgid "After V3 has a verification issue for a particular action like checkout/signup etc. It will show V2 to complete the action. It will switch back to V3 upon action complete, After how many minutes switch back to V3 if action not complete ?."
+msgstr ""
+
+#: includes/Settings.php:2032
+msgid "Error message recaptcha verification failed"
+msgstr ""
+
+#: includes/Settings.php:2036
+msgid "This message shown when google detect abusive, invalid, spam, bot etc traffic"
+msgstr ""
+
+#: includes/Settings.php:2039
+#: includes/Settings.php:2057
+msgid "Error message recaptcha blank"
+msgstr ""
+
+#: includes/Settings.php:2045
+msgid "Message when reCaptcha generating token"
+msgstr ""
+
+#: includes/Settings.php:2051
+msgid "Error message for can not connect to server"
+msgstr ""
+
+#: includes/Settings.php:2061
+#: includes/Settings.php:2068
+#: includes/Settings.php:2075
+msgid "[recaptcha] will replaced with captcha field title"
+msgstr ""
+
+#: includes/Settings.php:2064
+msgid "Error message for can not connect to server "
+msgstr ""
+
+#: includes/Settings.php:2071
+msgid "Error message for invalid captcha"
+msgstr ""
+
+#: includes/Settings.php:2078
+#: includes/Settings.php:2082
+msgid "Error message for “unknown” origin order"
+msgstr ""
+
+#: includes/Settings.php:2085
+#: includes/Settings.php:2097
+msgid "No-Conflict Mode"
+msgstr ""
+
+#: includes/Settings.php:2088
+#: includes/Settings.php:2100
+msgid "When checked, other reCAPTCHA occurrences on this plugin sections like checkout, registration, login etc are forcefully removed, to prevent conflicts. Only check if your site is having compatibility issues or instructed to by support."
+msgstr ""
+
+#: includes/Settings.php:2091
+msgid "Use global reCaptcha Domain"
+msgstr ""
+
+#: includes/Settings.php:2094
+msgid "google.com is blocked in certain countries like china, So if you are site doing business on such countries please enable this option. This will use recaptcha.net instead of google.com for service."
+msgstr ""
+
+#: includes/Settings.php:2103
+msgid "Ip or Range of IP"
+msgstr ""
+
+#: includes/Settings.php:2107
+msgid "Useful when you want to not show reCaptcha for certain users/clients. When requests comes through the above IP or IP range the reCaptcha is not shown and validation will skipped. for example 123.201.160.11,123.201.160.11-123.201.160.50"
+msgstr ""
+
+#: includes/Settings.php:2110
+msgid "Language Code"
+msgstr ""
+
+#: includes/Settings.php:2111
+msgid "Choose language for recaptcha V2 when shown. For example translation of I am not robot."
+msgstr ""
+
+#: includes/Settings.php:2118
+msgid "Arabic"
+msgstr ""
+
+#: includes/Settings.php:2119
+msgid "Afrikaans"
+msgstr ""
+
+#: includes/Settings.php:2120
+msgid "Amharic"
+msgstr ""
+
+#: includes/Settings.php:2121
+msgid "Armenian"
+msgstr ""
+
+#: includes/Settings.php:2122
+msgid "Azerbaijani"
+msgstr ""
+
+#: includes/Settings.php:2123
+msgid "Basque"
+msgstr ""
+
+#: includes/Settings.php:2124
+msgid "Bengali"
+msgstr ""
+
+#: includes/Settings.php:2125
+msgid "Bulgarian"
+msgstr ""
+
+#: includes/Settings.php:2126
+msgid "Catalan"
+msgstr ""
+
+#: includes/Settings.php:2127
+msgid "Chinese (Hong Kong)"
+msgstr ""
+
+#: includes/Settings.php:2128
+msgid "Chinese (Simplified)"
+msgstr ""
+
+#: includes/Settings.php:2129
+msgid "Chinese (Traditional)"
+msgstr ""
+
+#: includes/Settings.php:2130
+msgid "Croatian"
+msgstr ""
+
+#: includes/Settings.php:2131
+msgid "Czech"
+msgstr ""
+
+#: includes/Settings.php:2132
+msgid "Danish"
+msgstr ""
+
+#: includes/Settings.php:2133
+msgid "Dutch"
+msgstr ""
+
+#: includes/Settings.php:2134
+msgid "English (UK)"
+msgstr ""
+
+#: includes/Settings.php:2135
+msgid "English (US)"
+msgstr ""
+
+#: includes/Settings.php:2136
+msgid "Estonian"
+msgstr ""
+
+#: includes/Settings.php:2137
+msgid "Filipino"
+msgstr ""
+
+#: includes/Settings.php:2138
+msgid "French"
+msgstr ""
+
+#: includes/Settings.php:2139
+msgid "French (Canadian)"
+msgstr ""
+
+#: includes/Settings.php:2140
+msgid "Galician"
+msgstr ""
+
+#: includes/Settings.php:2141
+msgid "Georgian"
+msgstr ""
+
+#: includes/Settings.php:2142
+msgid "German"
+msgstr ""
+
+#: includes/Settings.php:2143
+msgid "German (Austria)"
+msgstr ""
+
+#: includes/Settings.php:2144
+msgid "German (Switzerland)"
+msgstr ""
+
+#: includes/Settings.php:2145
+msgid "Greek"
+msgstr ""
+
+#: includes/Settings.php:2146
+msgid "Gujarati"
+msgstr ""
+
+#: includes/Settings.php:2147
+msgid "Hebrew"
+msgstr ""
+
+#: includes/Settings.php:2148
+msgid "Hindi"
+msgstr ""
+
+#: includes/Settings.php:2149
+msgid "Hungarain"
+msgstr ""
+
+#: includes/Settings.php:2150
+msgid "Icelandic"
+msgstr ""
+
+#: includes/Settings.php:2151
+msgid "Indonesian"
+msgstr ""
+
+#: includes/Settings.php:2152
+msgid "Italian"
+msgstr ""
+
+#: includes/Settings.php:2153
+msgid "Japanese"
+msgstr ""
+
+#: includes/Settings.php:2154
+msgid "Kannada"
+msgstr ""
+
+#: includes/Settings.php:2155
+msgid "Korean"
+msgstr ""
+
+#: includes/Settings.php:2156
+msgid "Laothian"
+msgstr ""
+
+#: includes/Settings.php:2157
+msgid "Latvian"
+msgstr ""
+
+#: includes/Settings.php:2158
+msgid "Lithuanian"
+msgstr ""
+
+#: includes/Settings.php:2159
+msgid "Malay"
+msgstr ""
+
+#: includes/Settings.php:2160
+msgid "Malayalam"
+msgstr ""
+
+#: includes/Settings.php:2161
+msgid "Marathi"
+msgstr ""
+
+#: includes/Settings.php:2162
+msgid "Mongolian"
+msgstr ""
+
+#: includes/Settings.php:2163
+msgid "Norwegian"
+msgstr ""
+
+#: includes/Settings.php:2164
+msgid "Persian"
+msgstr ""
+
+#: includes/Settings.php:2165
+msgid "Polish"
+msgstr ""
+
+#: includes/Settings.php:2166
+msgid "Portuguese"
+msgstr ""
+
+#: includes/Settings.php:2167
+msgid "Portuguese (Brazil)"
+msgstr ""
+
+#: includes/Settings.php:2168
+msgid "Portuguese (Portugal)"
+msgstr ""
+
+#: includes/Settings.php:2169
+msgid "Romanian"
+msgstr ""
+
+#: includes/Settings.php:2170
+msgid "Russian"
+msgstr ""
+
+#: includes/Settings.php:2171
+msgid "Serbian"
+msgstr ""
+
+#: includes/Settings.php:2172
+msgid "Sinhalese"
+msgstr ""
+
+#: includes/Settings.php:2173
+msgid "Slovak"
+msgstr ""
+
+#: includes/Settings.php:2174
+msgid "Slovenian"
+msgstr ""
+
+#: includes/Settings.php:2175
+msgid "Spanish"
+msgstr ""
+
+#: includes/Settings.php:2176
+msgid "Spanish (Latin America)"
+msgstr ""
+
+#: includes/Settings.php:2177
+msgid "Swahili"
+msgstr ""
+
+#: includes/Settings.php:2178
+msgid "Swedish"
+msgstr ""
+
+#: includes/Settings.php:2179
+msgid "Tamil"
+msgstr ""
+
+#: includes/Settings.php:2180
+msgid "Telugu"
+msgstr ""
+
+#: includes/Settings.php:2181
+msgid "Thai"
+msgstr ""
+
+#: includes/Settings.php:2182
+msgid "Turkish"
+msgstr ""
+
+#: includes/Settings.php:2183
+msgid "Ukrainian"
+msgstr ""
+
+#: includes/Settings.php:2184
+msgid "Urdu"
+msgstr ""
+
+#: includes/Settings.php:2185
+msgid "Vietnamese"
+msgstr ""
+
+#: includes/Settings.php:2186
+msgid "Zulu"
+msgstr ""
+
+#: woo-recaptcha.php:307
+#: woo-recaptcha.php:464
+msgid "Security check failure."
+msgstr ""
+
+#: woo-recaptcha.php:308
+#: woo-recaptcha.php:331
+#: woo-recaptcha.php:335
+#: woo-recaptcha.php:347
+#: woo-recaptcha.php:351
+#: woo-recaptcha.php:392
+#: woo-recaptcha.php:396
+#: woo-recaptcha.php:404
+#: woo-recaptcha.php:408
+#: woo-recaptcha.php:421
+#: woo-recaptcha.php:425
+#: woo-recaptcha.php:465
+#: woo-recaptcha.php:502
+#: woo-recaptcha.php:510
+#: woo-recaptcha.php:523
+#: woo-recaptcha.php:531
+#: woo-recaptcha.php:544
+#: woo-recaptcha.php:552
+#: woo-recaptcha.php:596
+#: woo-recaptcha.php:604
+#: woo-recaptcha.php:620
+#: woo-recaptcha.php:628
+#: woo-recaptcha.php:643
+#: woo-recaptcha.php:651
+#: woo-recaptcha.php:665
+#: woo-recaptcha.php:673
+#: woo-recaptcha.php:3680
+#: woo-recaptcha.php:3703
+#: woo-recaptcha.php:3705
+#: woo-recaptcha.php:3715
+#: woo-recaptcha.php:3717
+#: woo-recaptcha.php:3758
+#: woo-recaptcha.php:3760
+#: woo-recaptcha.php:3767
+#: woo-recaptcha.php:3769
+#: woo-recaptcha.php:3780
+#: woo-recaptcha.php:3782
+#: woo-recaptcha.php:3809
+#: woo-recaptcha.php:3843
+#: woo-recaptcha.php:3845
+#: woo-recaptcha.php:3856
+#: woo-recaptcha.php:3858
+#: woo-recaptcha.php:3869
+#: woo-recaptcha.php:3871
+#: woo-recaptcha.php:3913
+#: woo-recaptcha.php:3915
+#: woo-recaptcha.php:3931
+#: woo-recaptcha.php:3933
+#: woo-recaptcha.php:3947
+#: woo-recaptcha.php:3949
+#: woo-recaptcha.php:3960
+#: woo-recaptcha.php:3962
+#: woo-recaptcha.php:4016
+#: woo-recaptcha.php:4038
+#: woo-recaptcha.php:4042
+#: woo-recaptcha.php:4053
+#: woo-recaptcha.php:4056
+#: woo-recaptcha.php:4097
+#: woo-recaptcha.php:4101
+#: woo-recaptcha.php:4109
+#: woo-recaptcha.php:4112
+#: woo-recaptcha.php:4125
+#: woo-recaptcha.php:4128
+#: woo-recaptcha.php:4157
+#: woo-recaptcha.php:4192
+#: woo-recaptcha.php:4194
+#: woo-recaptcha.php:4205
+#: woo-recaptcha.php:4208
+#: woo-recaptcha.php:4219
+#: woo-recaptcha.php:4222
+#: woo-recaptcha.php:4264
+#: woo-recaptcha.php:4267
+#: woo-recaptcha.php:4281
+#: woo-recaptcha.php:4283
+#: woo-recaptcha.php:4296
+#: woo-recaptcha.php:4299
+#: woo-recaptcha.php:4311
+#: woo-recaptcha.php:4314
+#: woo-recaptcha.php:4368
+#: woo-recaptcha.php:4390
+#: woo-recaptcha.php:4392
+#: woo-recaptcha.php:4403
+#: woo-recaptcha.php:4405
+#: woo-recaptcha.php:4446
+#: woo-recaptcha.php:4448
+#: woo-recaptcha.php:4455
+#: woo-recaptcha.php:4457
+#: woo-recaptcha.php:4469
+#: woo-recaptcha.php:4471
+#: woo-recaptcha.php:4502
+#: woo-recaptcha.php:4538
+#: woo-recaptcha.php:4540
+#: woo-recaptcha.php:4552
+#: woo-recaptcha.php:4555
+#: woo-recaptcha.php:4566
+#: woo-recaptcha.php:4569
+#: woo-recaptcha.php:4614
+#: woo-recaptcha.php:4616
+#: woo-recaptcha.php:4631
+#: woo-recaptcha.php:4633
+#: woo-recaptcha.php:4646
+#: woo-recaptcha.php:4649
+#: woo-recaptcha.php:4660
+#: woo-recaptcha.php:4663
+#: woo-recaptcha.php:4734
+#: woo-recaptcha.php:4736
+#: woo-recaptcha.php:4746
+#: woo-recaptcha.php:4748
+#: woo-recaptcha.php:4789
+#: woo-recaptcha.php:4791
+#: woo-recaptcha.php:4798
+#: woo-recaptcha.php:4800
+#: woo-recaptcha.php:4812
+#: woo-recaptcha.php:4814
+#: woo-recaptcha.php:4819
+#: woo-recaptcha.php:4852
+#: woo-recaptcha.php:4889
+#: woo-recaptcha.php:4891
+#: woo-recaptcha.php:4902
+#: woo-recaptcha.php:4905
+#: woo-recaptcha.php:4917
+#: woo-recaptcha.php:4920
+#: woo-recaptcha.php:4964
+#: woo-recaptcha.php:4967
+#: woo-recaptcha.php:4982
+#: woo-recaptcha.php:4984
+#: woo-recaptcha.php:4997
+#: woo-recaptcha.php:4999
+#: woo-recaptcha.php:5010
+#: woo-recaptcha.php:5013
+#: woo-recaptcha.php:6461
+#: woo-recaptcha.php:6488
+#: woo-recaptcha.php:6490
+#: woo-recaptcha.php:6499
+#: woo-recaptcha.php:6501
+#: woo-recaptcha.php:6540
+#: woo-recaptcha.php:6542
+#: woo-recaptcha.php:6549
+#: woo-recaptcha.php:6551
+#: woo-recaptcha.php:6562
+#: woo-recaptcha.php:6564
+#: woo-recaptcha.php:6594
+#: woo-recaptcha.php:6630
+#: woo-recaptcha.php:6632
+#: woo-recaptcha.php:6643
+#: woo-recaptcha.php:6645
+#: woo-recaptcha.php:6658
+#: woo-recaptcha.php:6660
+#: woo-recaptcha.php:6703
+#: woo-recaptcha.php:6705
+#: woo-recaptcha.php:6720
+#: woo-recaptcha.php:6722
+#: woo-recaptcha.php:6735
+#: woo-recaptcha.php:6737
+#: woo-recaptcha.php:6751
+#: woo-recaptcha.php:6753
+msgid "ERROR:"
+msgstr ""
+
+#: woo-recaptcha.php:308
+#: woo-recaptcha.php:465
+#: woo-recaptcha.php:1851
+#: woo-recaptcha.php:1998
+#: woo-recaptcha.php:2237
+#: woo-recaptcha.php:2383
+#: woo-recaptcha.php:3680
+#: woo-recaptcha.php:3809
+#: woo-recaptcha.php:6461
+#: woo-recaptcha.php:6594
+msgid "Nonce verification failed."
+msgstr ""
+
+#: woo-recaptcha.php:346
+#: woo-recaptcha.php:347
+#: woo-recaptcha.php:403
+#: woo-recaptcha.php:404
+#: woo-recaptcha.php:1892
+#: woo-recaptcha.php:1949
+#: woo-recaptcha.php:2068
+#: woo-recaptcha.php:2153
+#: woo-recaptcha.php:2278
+#: woo-recaptcha.php:2335
+#: woo-recaptcha.php:2454
+#: woo-recaptcha.php:2538
+#: woo-recaptcha.php:3369
+#: woo-recaptcha.php:3422
+#: woo-recaptcha.php:3715
+#: woo-recaptcha.php:3767
+#: woo-recaptcha.php:4053
+#: woo-recaptcha.php:4109
+#: woo-recaptcha.php:4403
+#: woo-recaptcha.php:4455
+#: woo-recaptcha.php:4746
+#: woo-recaptcha.php:4798
+#: woo-recaptcha.php:5198
+#: woo-recaptcha.php:5255
+#: woo-recaptcha.php:5344
+#: woo-recaptcha.php:5401
+#: woo-recaptcha.php:5784
+#: woo-recaptcha.php:5835
+#: woo-recaptcha.php:6143
+#: woo-recaptcha.php:6194
+#: woo-recaptcha.php:6499
+#: woo-recaptcha.php:6549
+#: woo-recaptcha.php:7284
+#: woo-recaptcha.php:7338
+#: woo-recaptcha.php:11937
+#: woo-recaptcha.php:12000
+#: woo-recaptcha.php:12368
+#: woo-recaptcha.php:12435
+#: woo-recaptcha.php:13194
+#: woo-recaptcha.php:13251
+msgid "Could not get response from recaptcha server."
+msgstr ""
+
+#: woo-recaptcha.php:869
+#: woo-recaptcha.php:1334
+#: woo-recaptcha.php:1471
+#: woo-recaptcha.php:2638
+#: woo-recaptcha.php:2967
+#: woo-recaptcha.php:7688
+#: woo-recaptcha.php:8053
+#: woo-recaptcha.php:8554
+#: woo-recaptcha.php:8566
+#: woo-recaptcha.php:8977
+#: woo-recaptcha.php:9152
+#: woo-recaptcha.php:9599
+#: woo-recaptcha.php:10107
+#: woo-recaptcha.php:10542
+#: woo-recaptcha.php:10878
+#: woo-recaptcha.php:11247
+#: woo-recaptcha.php:11570
+#: woo-recaptcha.php:12926
+msgid "Captcha"
+msgstr ""
+
+#: woo-recaptcha.php:939
+#: woo-recaptcha.php:2771
+#: woo-recaptcha.php:3095
+#: woo-recaptcha.php:7841
+#: woo-recaptcha.php:8172
+#: woo-recaptcha.php:8750
+#: woo-recaptcha.php:9313
+#: woo-recaptcha.php:9729
+#: woo-recaptcha.php:10249
+#: woo-recaptcha.php:10699
+#: woo-recaptcha.php:11027
+#: woo-recaptcha.php:11377
+#: woo-recaptcha.php:11718
+#: woo-recaptcha.php:12985
+msgid "Generating reCaptcha token, Please wait..."
+msgstr ""
+
+#: woo-recaptcha.php:3442
+#: woo-recaptcha.php:4819
+#: woo-recaptcha.php:5275
+#: woo-recaptcha.php:5422
+#: woo-recaptcha.php:5691
+#: woo-recaptcha.php:5855
+#: woo-recaptcha.php:6215
+#: woo-recaptcha.php:6865
+#: woo-recaptcha.php:7031
+#: woo-recaptcha.php:7363
+#: woo-recaptcha.php:12026
+#: woo-recaptcha.php:12473
+#: woo-recaptcha.php:13277
+msgid "Could not verify request."
+msgstr ""
+
+#: woo-recaptcha.php:4016
+#: woo-recaptcha.php:4157
+#: woo-recaptcha.php:4368
+#: woo-recaptcha.php:4502
+#: woo-recaptcha.php:4852
+msgid "Nonce verification failed"
+msgstr ""
+
+#: i13-recaptcha-checkout-block/assets/js/recaptcha-block/edit.js:36
+#: i13-recaptcha-checkout-block/build/recaptcha-block.js:78
+#: i13-recaptcha-checkout-block/build/recaptcha-block.js:36
+msgid "Please note that actual reCaptcha rendering very based on global recaptcha settings. If you have set V3 as settings it will not render anything on frontend as V3 is hidden algorithm based captcha, It will not show anything like I am not Robot or any challenge."
+msgstr ""

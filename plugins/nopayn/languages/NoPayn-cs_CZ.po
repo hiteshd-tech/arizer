@@ -1,0 +1,242 @@
+# Copyright (C) 2017 NoPayn
+# This file is distributed under the same license as the NoPayn package.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoPayn 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nopayn\n"
+"POT-Creation-Date: 2025-02-19 15:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2025-04-14 14:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: Czech\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SearchPath-0: .\n"
+"Language: cs_CZ\n"
+"Plural-Forms: nplurals=3; plural=( n == 1 ) ? 0 : ( n >= 2 && n <= 4 ) ? 1 : "
+"2;\n"
+"X-Loco-Version: 2.7.1; wp-6.8-RC3"
+
+msgid "Accept Apple Pay Payments"
+msgstr "Přijímání plateb Apple Pay"
+
+msgid "Accept Credit/Debit Card Payments"
+msgstr "Přijímání plateb kreditní/debetní kartou"
+
+msgid "Accept Google Pay Payments"
+msgstr "Přijímat platby Google Pay"
+
+msgid "Accept MobilePay Payments"
+msgstr "Přijímat platby MobilePay"
+
+msgid "Accept Swish Payments"
+msgstr "Přijímat platby Swish"
+
+msgid "Accepted Currencies"
+msgstr "Akceptované měny"
+
+msgid "API key"
+msgstr "Klíč API"
+
+msgid "API key is empty. NoPayn payment methods deactivated"
+msgstr "Platební metody NoPayn byly zakázány kvůli chybějícímu klíči API"
+
+msgid "API key is empty. Set API key and try again"
+msgstr ""
+"Nebyl zjištěn žádný klíč API. Zadejte prosím svůj klíč API NoPayn a zkuste "
+"to znovu."
+
+msgid "API Key is not valid: %s NoPayn payment methods deactivated"
+msgstr "Neplatný klíč API: %s. Platební metody NoPayn byly zakázány"
+
+msgid "API key provided by NoPayn"
+msgstr "Váš klíč API NoPayn (poskytnutý společností NoPayn)."
+
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+msgid "Auto complete orders"
+msgstr "Automatické dokončování objednávek"
+
+msgid "Capture on complete"
+msgstr "Zachycení na kompletní"
+
+msgid "Captures payment when an order is marked as complete"
+msgstr "Zachytí platbu, když je objednávka označena jako dokončená."
+
+msgid "Checkout Page"
+msgstr "Stránka Pokladna"
+
+msgid "Credit Card/Debit Card"
+msgstr "Kreditní karta / debetní karta"
+
+msgid "cURL CA bundle"
+msgstr "Použití sady certifikátů cURL"
+
+msgid "Current shop currency %s not supported by %s."
+msgstr "Měna %s není podporována měnovým systémem %s."
+
+msgid "Enable Apple Pay Payments"
+msgstr "Povolit platby pomocí Apple Pay"
+
+msgid ""
+"Enable automatically change store orders status to Completed after receiving "
+"payment"
+msgstr "Automatické označení objednávky jako „dokončené“ po přijetí platby"
+
+msgid "Enable Credit Card Payments"
+msgstr "Povolení plateb kreditní kartou"
+
+msgid "Enable Google Pay Payments"
+msgstr "Povolit platby pomocí Google Pay"
+
+msgid "Enable MobilePay Payments"
+msgstr "Povolit platby pomocí MobilePay"
+
+msgid "Enable Swish Payments"
+msgstr "Povolit platby pomocí Swish"
+
+msgid "Enable/Disable"
+msgstr "Povolit platby NoPayn"
+
+msgid "Failed payment page"
+msgstr "Stránka s neúspěšným přesměrováním platby"
+
+msgid "Gateway Disabled"
+msgstr "Vypnutá platební brána"
+
+msgid "Google Pay"
+msgstr "Google Pay"
+
+msgid "Google Pay - NoPayn"
+msgstr "Google Pay - NoPayn"
+
+msgid "Leave blank to allow all supported currencies."
+msgstr "Pro povolení všech podporovaných měn ponechte prázdné pole."
+
+msgid "Library"
+msgstr "Knihovna"
+
+msgid "Mastercard, VISA, Maestro or V PAY - NoPayn"
+msgstr "Mastercard, VISA, Maestro nebo V PAY - NoPayn"
+
+msgid "MobilePay"
+msgstr "MobilePay"
+
+msgid "MobilePay - NoPayn"
+msgstr "MobilePay - NoPayn"
+
+msgid "NoPayn"
+msgstr "NoPayn"
+
+msgid "NoPayn - Apple Pay Payments"
+msgstr "NoPayn - Platby přes Apple Pay"
+
+msgid "NoPayn - Library"
+msgstr "Aktivace brány NoPayn a konfigurace nastavení"
+
+msgid "NoPayn Payment Library"
+msgstr "Platební knihovna NoPayn"
+
+msgid "Only completed orders can be refunded"
+msgstr "Vrátit lze pouze dokončené objednávky"
+
+msgid "Page where user is redirected after payment has failed."
+msgstr ""
+"Na tuto stránku jsou zákazníci přesměrováni, pokud se jim nepodaří provést "
+"platbu."
+
+msgid ""
+"Please beware that for bank transactions the refunds will process directly "
+"to the gateway!"
+msgstr ""
+"Poznámka: Náhrady za bankovní transakce se zpracovávají přímo "
+"prostřednictvím brány."
+
+msgid "Plugin"
+msgstr "Nastavení"
+
+msgid "Refund order is not completed"
+msgstr "Příkaz k vrácení peněz není dokončen"
+
+msgid "Refund order is not completed: %s"
+msgstr "Objednávka vrácení peněz není dokončena: %s"
+
+msgid "Refunds only possible when captured"
+msgstr "Náhrady jsou možné pouze při zachycení"
+
+msgid "Resolves issue when curl.cacert path is not set in PHP.ini"
+msgstr "Opravuje problémy, když v souboru PHP.ini chybí cesta curl.cacert."
+
+msgid "Select currencies..."
+msgstr "Vyberte měny..."
+
+msgid "Shopping Cart"
+msgstr "Nákupní košík"
+
+msgid "Swish"
+msgstr "Swish"
+
+msgid "Swish - NoPayn"
+msgstr "Swish - NoPayn"
+
+msgid "Test API key"
+msgstr "Klíč API pro testovací režim"
+
+msgid "The currency %s is not supported by NoPayn."
+msgstr "Měna %s není podporována službou NoPayn."
+
+#| msgid "These payment methods are not available for the selected currency:"
+msgid "The following payment methods are not available for selected currency:"
+msgstr "Tyto platební metody nejsou pro vybranou měnu k dispozici:"
+
+msgid "There was a problem processing your transaction."
+msgstr ""
+"Transakce se nezdařila. Zkuste to prosím znovu nebo zvolte jiný způsob "
+"platby."
+
+msgid "This controls the title which the user sees during checkout."
+msgstr "Zobrazený název způsobu platby u pokladny."
+
+msgid ""
+"This is the general module with settings, during checkout the user will not "
+"see this option."
+msgstr ""
+"Tato část obsahuje obecná nastavení a není pro zákazníky během objednávky "
+"viditelná."
+
+msgid ""
+"This payment gateway will only be available for the selected currencies."
+msgstr "Tato platební brána bude k dispozici pouze pro vybrané měny."
+
+msgid "Title"
+msgstr "Způsob platby Název"
+
+msgid ""
+"Unfortunately, we can not currently accept your purchase. Please choose "
+"another payment option to complete your order. We apologize for the "
+"inconvenience."
+msgstr ""
+"V tuto chvíli nemůžeme váš nákup zpracovat. Zvolte prosím jiný způsob platby."
+
+#| msgid "Enable cURL CA Bundle"
+msgid "Use cURL CA bundle"
+msgstr "Povolit cURL CA Bundle"
+
+msgid ""
+"Your API key lacks the required permissions for this action: %s. Contact "
+"technical support for assistance."
+msgstr ""
+"Váš klíč API nemá pro tuto akci požadovaná oprávnění: %s. Kontaktujte "
+"technickou podporu a požádejte o pomoc."
+
+msgid "Your order %s at %s"
+msgstr "Potvrzení objednávky: %s na %s"
+
+msgid ""
+"Your transaction is still being processed. You will be notified when status "
+"is updated."
+msgstr "Vaše transakce probíhá. Jakmile se stav změní, budeme vás informovat."

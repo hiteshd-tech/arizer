@@ -1,0 +1,1284 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ELEX USPS WooCommerce Shipping\n"
+"POT-Creation-Date: 2019-06-03 15:58+0530\n"
+"PO-Revision-Date: 2019-06-03 15:59+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2.3\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: usps-woocommerce-shipping.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: includes/class-wf-shipping-usps-admin.php:207
+msgid ""
+"No default service selected. Please select a default service to print the "
+"label in the <a href=\""
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:212
+msgid "Create shipment is failed for following order(s) "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:216
+msgid "Successfully created shipment for following order(s) "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:220
+msgid "Shipment already exist for following order(s) "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:343
+msgid "USPS Shipment Label (eVS) "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:410
+msgid "Auto generate packages."
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:425
+#: includes/class-wf-shipping-usps-admin.php:734
+msgid ""
+"Select a valid service for your shipment. To know details about the "
+"available services for required location/product contact USPS."
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:502
+#: includes/class-wf-shipping-usps-admin.php:512
+#: includes/class-wf-shipping-usps-admin.php:813
+#: includes/class-wf-shipping-usps-admin.php:823
+msgid "Items:<br>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:536
+#: includes/class-wf-shipping-usps-admin.php:848
+msgid "Create Shipment Label "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:655
+msgid "Generate Packages"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:671
+msgid "Tracking No: "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:677
+msgid "Package Info"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:680
+#, php-format
+msgid "Box Name: %s"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:682
+#, php-format
+msgid "Dimension: %1$s X %2$s X %3$s %4$s"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:683
+#, php-format
+msgid "Weight: %1$s %2$s"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:688
+msgid "Items"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:695
+#, php-format
+msgid "</br> %s"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:697
+#, php-format
+msgid "</br>Product: %s Qty: %s"
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:708
+msgid "Print Label "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:709
+msgid "Your shipment will be cancelled from eVS servers. "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:709
+msgid "Cancel Shipment "
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:716
+msgid "Auto Populate Shipment Tracking."
+msgstr ""
+
+#: includes/class-wf-shipping-usps-admin.php:717
+msgid "Fill Tracking Numbers"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:22
+#: includes/class-wf-shipping-usps.php:442
+#: includes/class-wf-tracking-admin.php:162
+msgid "USPS"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:23
+msgid ""
+"The <strong>USPS</strong> extension obtains rates dynamically from the USPS "
+"API during cart/checkout."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:128
+#, php-format
+msgid ""
+"USPS requires that the <a href=\"%s\">currency</a> is set to US Dollars."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:132
+#, php-format
+msgid ""
+"USPS requires that the <a href=\"%s\">base country/region</a> is the United "
+"States."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:136
+msgid "USPS is enabled, but the origin postcode has not been set."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:374
+msgid "General"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:375
+msgid "Rates & Services"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:376
+msgid "Packaging"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:377
+msgid "Label Generation"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:378
+msgid "Tracking"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:379
+msgid "License"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:414
+msgid "USPS Tracking"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:415
+msgid "Insurance"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:416
+msgid "Signature Confirmation"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:417
+msgid "Signature Confirmation with Insurance"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:418
+msgid "Signature Requested"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:419
+msgid "Certified Mail"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:420
+msgid "Certified Mail RRE"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:421
+msgid "Signature Waived"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:422
+msgid "10:30 AM Delivery"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:430
+msgid "Realtime Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:432
+#: includes/class-wf-shipping-usps.php:467
+#: includes/class-wf-shipping-usps.php:519
+#: includes/class-wf-shipping-usps.php:552
+#: includes/class-wf-shipping-usps.php:594
+#: includes/class-wf-shipping-usps.php:737
+#: includes/class-wf-shipping-usps.php:923
+msgid "Enable"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:434
+msgid "Enable realtime rates on Cart/Checkout page."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:439
+msgid "Method Title"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:441
+msgid "This controls the title which the user sees during checkout."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:447
+msgid "Method Available to"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:453
+msgid "All Countries"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:454
+#: includes/class-wf-shipping-usps.php:458
+msgid "Specific Countries"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:466
+msgid "Show Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:472
+msgid "Whenever available"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:473
+msgid "When destination zip is available."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:475
+msgid ""
+"If choosen option When destination zip is available, no rates will be shown "
+"until customer enters a ZIP / Post code is entered on cart page. On cart "
+"page, click Calculate Shipping and enter your zip code to see available "
+"shipping options."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:480
+msgid "Shipping Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:487
+msgid "Use Click-N-Ship Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:488
+msgid "Use OFFLINE rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:490
+msgid ""
+"Choose which rates to show your customers, Click-N-Ship (ONLINE) rates are "
+"normally cheaper than OFFLINE"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:494
+msgid "Common API Settings:"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:497
+#, php-format
+msgid "You can obtain a USPS user ID by %s."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:497
+msgid "signing up on the USPS website"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:500
+msgid "User ID"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:502
+msgid "Obtained from USPS after getting an account."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:510
+msgid "Origin Postcode"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:512
+msgid "Enter the postcode for the <strong>Shipper</strong>."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:518
+msgid "Debug Mode"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:523
+msgid "Enable debug mode to show debugging information on your cart/checkout."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:527
+msgid "Integration Mode"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:531
+msgid ""
+"Test Staging will generate the test labels in USPS staging (test) servers."
+"<br>Production Staging (Certify) will generate the test labels in USPS "
+"production server. They return a label but do not generate and send a "
+"Shipping Services file to eVS in both Staging (Test) and Production."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:534
+msgid "Enable(Production Staging)"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:535
+msgid "Enable(Test Staging)"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:536
+msgid "Live"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:540
+msgid "Tracking API Settings:"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:545
+msgid "Shipment Tracking"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:551
+msgid "Disable for Customer"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:553
+#: includes/class-wf-shipping-usps.php:595
+msgid "Disable"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:555
+msgid ""
+"Selecting Disable for Customer option will hide shipment tracking info from "
+"Customers order details page."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:559
+msgid "Mode to Enter Tracking ID"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:565
+msgid "Manual"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:566
+msgid "Automatic"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:568
+msgid "Choosing Automactic will auto fill tracking ID while creating label."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:572
+msgid "Custom Shipment Message"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:574
+msgid ""
+"Define your own shipment message. Use the place holder tags [ID], [SERVICE] "
+"and [DATE] for Shipment Id, Shipment Service and Shipment Date respectively. "
+"Leave it empty for default message.<br>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:582
+msgid "Label API Settings:"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:588
+msgid "Shipping Label"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:597
+msgid "Enable or Disable Label Printing feature."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:601
+msgid "Default Service"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:607
+#: includes/class-wf-tracking-admin.php:159
+msgid "None"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:608
+msgid "Priority"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:609
+msgid "First Class"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:610
+msgid "Retail Ground"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:611
+msgid "Media Mail"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:612
+msgid "Library Mail"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:614
+msgid ""
+"Set default service while printing label. The selected service will be "
+"chosen as default option for printing label."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:618
+msgid "Print Label Size"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:624
+msgid "Default"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:625
+msgid "Compact"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:627
+msgid ""
+"Default size should be ~8x11. Compact means barcode only for domestic. ~4x6 "
+"for international."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:631
+msgid "Print Label Type"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:637
+msgid "PDF"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:638
+msgid "TIF"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:640
+msgid "Set print label file type."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:644
+msgid "Extra Services"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:647
+msgid ""
+"Please go through our <a href=\"https://elextensions.com/documentation/#elex-"
+"usps\" target=\"_blank\">documentation</a> to see which extra services we "
+"support."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:653
+msgid "Hold For Manifest"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:657
+msgid ""
+"Restricted use. Holds manifest record for possible inclusion in SCAN request."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:660
+msgid "N"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:662
+msgid "Y"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:666
+msgid "Sender Name"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:668
+msgid ""
+"Name to be printed in the shipping label. To successfully create a label for "
+"International Shipping both First and Last Name are Mandatory. Separate "
+"names with Space."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:674
+msgid "Sender Company Name"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:676
+msgid ""
+"Company Name to be printed in the shipping label <strong>[ Required for "
+"Print Label ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:682
+msgid "Sender Address Line1"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:684
+msgid ""
+"Address Line1 to be printed in the shipping label <strong>[ Required for "
+"Print Label ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:690
+msgid "Sender Address Line2"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:692
+msgid ""
+"Address Line2 to be printed in the shipping label <strong>[ Required for "
+"Print Label ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:698
+msgid "Sender City"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:700
+msgid ""
+"City to be printed in the shipping label <strong>[ Required for Print "
+"Label ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:706
+msgid "Sender State"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:708
+msgid ""
+"State short code (Eg: CA) to be printed in the shipping label. "
+"<strong>[ Required for Print Label ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:714
+msgid "Sender Email"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:716
+msgid ""
+"Enter Sender Email <strong>[ to trigger email notifications while creating "
+"Shipping Label. Optional Field. ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:722
+msgid "Sender Phone"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:724
+msgid "Sender Phone <strong>[ Required for Print Label ]</strong>"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:730
+msgid "Rates API Settings:"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:732
+msgid "The following settings determine the rates you offer your customers."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:736
+msgid "Standard API Services"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:741
+msgid "Enable Standard Services from the API (Enable non-flat rate services)."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:745
+msgid "Rates Preference"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:751
+msgid "Only Retail Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:752
+msgid "Commercial Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:754
+msgid ""
+"Choose Only Retail Rates to stop showing Commercial Rates to the Customer. "
+"Choose Commercial Rates to show Commercial Rates to customer when it is "
+"available for the shipping service. In this case, if Commercial Rates are "
+"not available for the shipping service, Retail Rates will be displayed"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:758
+msgid "Fallback"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:760
+msgid ""
+"If USPS returns no matching rates, offer this amount for shipping so that "
+"the user can still checkout. Leave blank to disable."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:766
+msgid "Flat Rate:"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:769
+msgid "Flat Rates are not supported for Label Printing."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:772
+msgid "Boxes &amp; envelopes"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:778
+msgid "Yes - Enable flat rate services"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:779
+msgid "No - Disable flat rate services"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:780
+msgid "Enable Priority flat rate services only"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:781
+msgid "Enable Express flat rate services only"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:783
+msgid ""
+"Enable this option to offer shipping using USPS Flat Rate services. Items "
+"will be packed into the boxes/envelopes and the customer will be offered a "
+"single rate from these."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:787
+msgid "Flat Rate Boxes"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:793
+msgid "Select flat rate boxes. Leave it blank to select all."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:797
+msgid "Express Flat Rate Service"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:806
+msgid "Priority Flat Rate Service"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:815
+msgid "Flat Rate Fee"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:817
+msgid ""
+"Fee per-box excluding tax. Enter an amount, e.g. 2.50, or a percentage, e.g. "
+"5%. Leave blank to disable."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:823
+msgid "Packing:"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:828
+msgid "Parcel Packing"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:831
+msgid ""
+"Weight based: Regular sized items (< 12 inches) are grouped and quoted for "
+"weights only. Large items are quoted individually."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:835
+msgid "Default: Pack items individually"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:836
+msgid "Recommended: Pack into boxes with weights and dimensions"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:837
+msgid "Weight based: Regular sized items (< 12 inches) are Grouped."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:838
+msgid "Weight based (improved)"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:844
+msgid "Max Package Weight"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:849
+msgid "Maximum weight allowed for single box."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:852
+msgid "Packing Process"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:858
+msgid "Pack heavier items first"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:859
+msgid "Pack lighter items first."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:860
+msgid "Pack purely divided by weight."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:863
+msgid "Select your packing order."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:870
+msgid "Unpacked item"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:877
+msgid "Get a quote for the unpacked item by itself"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:878
+msgid "Ignore the item - do not quote"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:879
+msgid "Use the fallback price"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:880
+msgid "Abort - do not return any quotes for the standard services"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:884
+msgid "Offer Rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:891
+msgid "Offer the customer all returned rates"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:892
+msgid "Offer the customer the cheapest rate only"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:900
+msgid "Restrict Media Mail"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:905
+msgid ""
+"Select the shipping classes for which you want to include Media Mail Rate."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:909
+msgid "No restrictions"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:913
+msgid "Advanced Options"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:918
+msgid "Large Flat Rate Box"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:920
+msgid ""
+"Enable this option if you want to set the Container field as LG Flat Rate "
+"Box."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:926
+msgid "Customs Content Type"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:948
+msgid "ELEX USPS Bulk Label Printing Add-On Settings"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:951
+msgid ""
+"Get your credentials by logging in to <a href=\"https://developer.ilovepdf."
+"com/login\" target=\"_blank\">iLovePDF site</a>. Free subscription allows "
+"250 files to be downloaded per month. For higher plans checkout their <a "
+"href=\"https://developer.ilovepdf.com/pricing\" target=\"_blank\">pricing "
+"page</a>."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:954
+msgid "Project Key"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:957
+msgid "Enter the Project Key you received from iLovePDF's project page."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:961
+msgid "Secret Key"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:964
+msgid "Enter the Secret Key you received from iLovePDF's project page."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1010
+msgid ""
+"The USPS User ID you entered is invalid. Please make sure you entered a "
+"valid ID (<a href=\"https://www.usps.com/business/web-tools-apis/welcome.htm"
+"\">which can be obtained here</a>). Our User ID will be used instead."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1073
+msgid ""
+"USPS debug mode is on - to hide these messages, turn debug mode off in the "
+"settings."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1511
+#, php-format
+msgid "Adding unpacked item costs to rate %s"
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1719
+msgid "Product # is virtual. Skipping."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1729
+msgid "Product # is missing weight. Using 1lb."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1848
+#: includes/class-wf-shipping-usps.php:2088
+#, php-format
+msgid "Product #%d is virtual. Skipping."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:1858
+#, php-format
+msgid "Product #%d is missing weight. Using 1lb."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:2093
+#, php-format
+msgid "Product #%d is missing weight. Aborting."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:2104
+msgid "Pre Packed product. Skipping the product "
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:2285
+#, php-format
+msgid "Product #%d is missing dimensions. Using 1x1x1."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:2293
+#, php-format
+msgid "Product #%d is missing weight! Using 1lb."
+msgstr ""
+
+#: includes/class-wf-shipping-usps.php:2768
+#, php-format
+msgid "Product #%d is missing dimensions! Using 1x1x1."
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:47
+msgid "Shipping Detail"
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:89
+msgid "Shipment ID"
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:89
+msgid "Follow link for detailed status."
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:90
+msgid "Status"
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:100
+msgid ""
+"Unable to update real time status at this point of time. Please follow the "
+"link on shipment id to check status."
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:166
+msgid "Enter Tracking IDs"
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:167
+msgid "Comma separated, in case of multiple shipment ids for this order."
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:170
+msgid "This field is Optional."
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:174
+msgid "Save/Show Tracking Info"
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:193
+msgid "You don't have admin privileges to view this page."
+msgstr ""
+
+#: includes/class-wf-tracking-admin.php:217
+#: includes/track/class-wf-tracking-util.php:245
+msgid "Unable to update tracking info."
+msgstr ""
+
+#: includes/html-scan-form.php:67
+msgid "USPS SCAN Form"
+msgstr ""
+
+#: includes/html-scan-form.php:72
+msgid "Scan Method"
+msgstr ""
+
+#: includes/html-scan-form.php:76
+msgid "ALL"
+msgstr ""
+
+#: includes/html-scan-form.php:77
+msgid "By Order ID"
+msgstr ""
+
+#: includes/html-scan-form.php:78
+msgid "By Date of Label Generation"
+msgstr ""
+
+#: includes/html-scan-form.php:82 includes/html-scan-form.php:110
+#: includes/html-scan-form.php:129 includes/html-scan-form.php:148
+msgid "More Info"
+msgstr ""
+
+#: includes/html-scan-form.php:85 includes/html-scan-form.php:113
+#: includes/html-scan-form.php:132 includes/html-scan-form.php:151
+msgid "Less"
+msgstr ""
+
+#: includes/html-scan-form.php:90
+msgid ""
+"A SCAN API request is submitted. There are several ways the SCAN request may "
+"be submitted:"
+msgstr ""
+
+#: includes/html-scan-form.php:93
+msgid ""
+"“ALL” – Include all PICs for the USERID submitted regardless of the SHIPDATE "
+"on the held PICs."
+msgstr ""
+
+#: includes/html-scan-form.php:94
+msgid ""
+"“Order ID” – Submits the specific PICs of the WooCommerce Order IDs that are "
+"entered."
+msgstr ""
+
+#: includes/html-scan-form.php:95
+msgid ""
+"“Date of Label Generation” – Include all PICS for the USERID submitted on "
+"the request for the specified date."
+msgstr ""
+
+#: includes/html-scan-form.php:101
+msgid "Form"
+msgstr ""
+
+#: includes/html-scan-form.php:118
+msgid ""
+"Designates desired label option selected by customer. Enter one of the valid "
+"entries.<br>‘3152’ generates PS Form 3152.<br>‘5630’ generates PS Form 5630."
+msgstr ""
+
+#: includes/html-scan-form.php:123
+msgid "Mail Time"
+msgstr ""
+
+#: includes/html-scan-form.php:137
+msgid ""
+"Time of mailing/Carrier Pickup. This is an approximation. This denotes time "
+"of mail to be tendered to Postal Service.<br>For example: 02:30 PM should be "
+"entered as ‘143000’, HHMMSS (24 hour) format."
+msgstr ""
+
+#: includes/html-scan-form.php:142
+msgid "Order IDs"
+msgstr ""
+
+#: includes/html-scan-form.php:156
+msgid ""
+"PICs of these WooCommerce Order IDs separated by comma (no spaces) will be "
+"used to generate the scan forms."
+msgstr ""
+
+#: includes/html-scan-form.php:161
+msgid "Date of label generation"
+msgstr ""
+
+#: includes/html-scan-form.php:169
+msgid "Generate"
+msgstr ""
+
+#: includes/html-scan-form.php:192
+msgid "Order IDs must be numeric values separated by | without any spaces."
+msgstr ""
+
+#: includes/html-scan-form.php:264
+msgid "Atleast one of the order IDs did not have labels generated for them."
+msgstr ""
+
+#: includes/html-wf-box-packing.php:3
+msgid "Box Dimensions"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:31 includes/html-wf-services.php:7
+msgid "Name"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:32
+msgid "Length"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:33
+msgid "Width"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:34
+msgid "Height"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:35
+msgid "Inner Length"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:36
+msgid "Inner Width"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:37
+msgid "Inner Height"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:38
+msgid "Box Weight"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:39
+msgid "Max Weight"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:40
+msgid "Letter"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:46
+msgid "Add Box"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:47
+msgid "Remove selected box(es)"
+msgstr ""
+
+#: includes/html-wf-box-packing.php:50
+msgid ""
+"Items will be packed into these boxes based on item dimensions and volume. "
+"Outer dimensions will be passed to USPS, whereas inner dimensions will be "
+"used for packing. Items not fitting into boxes will be packed individually."
+msgstr ""
+
+#: includes/html-wf-services.php:3
+msgid "Services"
+msgstr ""
+
+#: includes/html-wf-services.php:8
+msgid "Service(s)"
+msgstr ""
+
+#: includes/html-wf-services.php:9
+#, php-format
+msgid "Price Adjustment (%s)"
+msgstr ""
+
+#: includes/html-wf-services.php:10
+msgid "Price Adjustment (%)"
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:373
+#, php-format
+msgid ""
+"The license key for %s has expired. You can reactivate or purchase a license "
+"key from your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:384
+#, php-format
+msgid ""
+"The subscription for %s is on-hold. You can reactivate the subscription from "
+"your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:395
+#, php-format
+msgid ""
+"The subscription for %s has been cancelled. You can renew the subscription "
+"from your account <a href=\"%s\" target=\"_blank\">dashboard</a>. A new "
+"license key will be emailed to you after your order has been completed."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:406
+#, php-format
+msgid ""
+"The subscription for %s has expired. You can reactivate the subscription "
+"from your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:417
+#, php-format
+msgid ""
+"The subscription for %s has been suspended. You can reactivate the "
+"subscription from your account <a href=\"%s\" target=\"_blank\">dashboard</"
+"a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:428
+#, php-format
+msgid ""
+"The subscription for %s is still pending. You can check on the status of the "
+"subscription from your account <a href=\"%s\" target=\"_blank\">dashboard</"
+"a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:439
+#, php-format
+msgid ""
+"The subscription for %s has been placed in the trash and will be deleted "
+"soon. You can purchase a new subscription from your account <a href=\"%s\" "
+"target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:450
+#, php-format
+msgid ""
+"A subscription for %s could not be found. You can purchase a subscription "
+"from your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:461
+#, php-format
+msgid ""
+"A license key for %s could not be found. Maybe you forgot to enter a license "
+"key when setting up %s, or the key was deactivated in your account. You can "
+"reactivate license key at your plugin <a href=\"%s\" target=\"_blank"
+"\">settings page</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:472
+#, php-format
+msgid ""
+"Download permission for %s has been revoked possibly due to a license key or "
+"subscription expiring. You can reactivate or purchase a license key from "
+"your account <a href=\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:483
+#, php-format
+msgid ""
+"%s has not been activated. Go to the plugin <a href=\"%s\" target=\"_blank"
+"\">settings page</a> and enter the license key and license email to activate "
+"%s."
+msgstr ""
+
+#: includes/wf_api_manager/class-wc-am-plugin-update.php:494
+#, php-format
+msgid ""
+"You changed the subscription for %s, so you will need to enter your new API "
+"License Key in the settings page. The License Key should have arrived in "
+"your email inbox, if not you can get it by logging into your account <a href="
+"\"%s\" target=\"_blank\">dashboard</a>."
+msgstr ""
+
+#: usps-woocommerce-shipping.php:24
+msgid ""
+"Oops! You tried installing the premium version without deactivating and "
+"deleting the basic version. Kindly deactivate and delete USPS(Basic) "
+"Woocommerce Extension and then try again"
+msgstr ""
+
+#: usps-woocommerce-shipping.php:92 usps-woocommerce-shipping.php:96
+msgid "Create USPS Shipment"
+msgstr ""
+
+#: usps-woocommerce-shipping.php:126
+msgid "Download usps Label"
+msgstr ""
+
+#: usps-woocommerce-shipping.php:129
+msgid "Print Shipping Label"
+msgstr ""
+
+#: usps-woocommerce-shipping.php:141
+msgid "Settings"
+msgstr ""
+
+#: usps-woocommerce-shipping.php:142
+msgid "Documentation"
+msgstr ""
+
+#: usps-woocommerce-shipping.php:143
+msgid "Support"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "ELEX USPS WooCommerce Shipping"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid ""
+"https://elextensions.com/plugin/woocommerce-usps-shipping-plugin-with-print-"
+"label/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Obtain real time Shipping Rates, Print Shipping labels and Track Shipment "
+"via the USPS Shipping API."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "ELEX"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://elextensions.com/"
+msgstr ""

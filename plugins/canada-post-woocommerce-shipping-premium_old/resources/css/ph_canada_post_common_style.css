@@ -1,0 +1,122 @@
+table.ph-canada-post-shipment-package-table{
+	margin: 0;
+	margin-bottom: 3px;
+	width: 100%;
+	border: 1px solid #000;
+	border-spacing: 0;
+	background-color: #f9f9f9;
+	overflow: scroll;
+}
+
+table.ph-canada-post-shipment-package-table th{
+	font-size: 12px;
+	border-bottom: 1px solid;
+	text-align:left;
+	padding: 7px 0 7px 10px;
+}
+
+table.ph-canada-post-shipment-package-table td{
+	background-color: #FFFFFF;
+	padding: 10px;
+}
+
+table.ph-canada-post-shipment-package-table td select{
+	width: 95% !important;
+}
+table.ph-canada-post-shipment-package-meta-table{
+	margin: 0;
+	margin-bottom: 3px;
+	width: 150%;
+	border: 1px solid #000;
+	border-spacing: 0;
+	background-color: #f9f9f9;
+	overflow: scroll;
+}
+
+table.ph-canada-post-shipment-package-meta-table th{
+	font-size: 12px;
+	border-bottom: 1px solid;
+	text-align:left;
+	padding: 7px 0 7px 10px;
+}
+
+table.ph-canada-post-shipment-package-meta-table td{
+	background-color: #FFFFFF;
+	padding: 10px;
+}
+
+table.ph-canada-post-shipment-package-meta-table td select{
+	width: 95% !important;
+}
+
+div.manualdiv{
+	width: 95% !important;
+	margin-bottom: 3px;
+}
+
+table .ph_canadapost_package_products{
+	width: 100% !important;
+	text-align: center;
+}
+
+table .ph_canadapost_package_products td{
+	text-align: center;
+}
+
+.ph_candapost_legacy_tab{
+	cursor: pointer;
+}
+.ph_candapost_legacy_tab::after{
+	content: '\25B6';
+	
+}
+.ph_candapost_legacy_tab_click::after{
+	content: '\25BC' !important;
+	
+}
+
+.package_action_button{
+
+	text-align: center;
+	margin: 0 3px !important;
+}
+
+.ph_canadapost_package_template{
+
+	text-align: center;
+	margin: 3px 3px !important;
+}
+
+
+.ph_canada_post_generate_packages_rates, .ph_canada_post_generate_packages, .canadapost_create_shipment{
+	 width: 170px !important;
+	 text-align: center;
+	 margin: 0px !important;
+	 margin-top: 5px !important;
+	 min-width: max-content !important;
+
+}
+
+.error_package_message {
+	text-align: left;
+	color: red;
+	font-size: 15px;
+	padding: 10px 0px;
+	font-style: italic;
+}
+
+.error_package_row td{
+	background-color: #ff00003b !important;
+}
+
+.error_add_options_message {
+	text-align: left;
+	color: red;
+	font-size: 15px;
+	padding: 10px 0px;
+	font-style: italic;
+}
+.ph_canadapost_variation_text_input {
+	width: 100% !important;
+	min-height: 40px !important;
+}

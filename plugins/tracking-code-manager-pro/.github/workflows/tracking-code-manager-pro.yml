@@ -1,0 +1,50 @@
+name: tracking-code-manager-pro
+
+on:
+  push:
+    branches: [EDD, WHMCS, premium]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: windows
+    steps:
+    - uses: actions/checkout@v2
+
+    - name: Remove the output folder that may be left over from a previous failed action
+      run: |
+            ChildItem ..\
+            Remove-Item ..\output -Recurse -ErrorAction Ignore
+            ChildItem ..\
+
+    - name: Copy repository to a writeable folder
+      run: |
+            Copy-item -Path '.' -Force -Destination '..\output\tracking-code-manager-pro' -Recurse
+            Get-ChildItem ..\output
+            get-ChildItem ..\output\tracking-code-manager-pro
+
+    - name: Remove files that shouldn't be in the zip file
+      run: |
+            Remove-Item -Recurse -Force  '..\output\tracking-code-manager-pro\.git'
+            Remove-Item -Recurse -Force  '..\output\tracking-code-manager-pro\.github'
+             
+    - name: Zip Repostitory
+      run: |
+            $version = Select-String -path ./readme.txt '(\d+\.\d+\.\d+)'  | Select-Object -First 1 | ForEach-Object {$_.Matches[0].Groups[1].Value}
+            $filename = 'tracking-code-manager-pro-' + $version + '.zip'
+            7z a $filename "../output/tracking-code-manager-pro"
+            
+    - name: Save Web Artifacts
+      uses: actions/upload-artifact@v2
+      with:
+        name: tracking-code-manager-pro
+        path: ./*.zip
+        if-no-files-found: error
+        retention-days: 7
+
+    - name: Remove the output directory and zip file
+      run: |
+            Remove-Item -Force ./*.zip
+            Remove-Item -Recurse -Force '..\output'  

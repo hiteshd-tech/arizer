@@ -1,0 +1,53 @@
+/*Floating popup css*/
+.floating-box{background:#19191a; padding:5px 15px 15px 15px; /*border-radius:10px; box-shadow: 0px 0px 5px 5px #000;*/ width: 300px; color: #fff;
+ position: fixed; right: 0px; top:140px; z-index: 9999; font-size: 15px; cursor: pointer;  -moz-transition: height 3s ease;
+  -webkit-transition: height 3s ease;
+  -o-transition: height 3s ease;
+  transition: height 3s ease;
+  transition: 0.3s;
+  border: .5px #000 solid;
+}
+.product-name{margin: 0px; padding: 0px; list-style: none;}
+.product-name li{/*border-bottom: 1px solid #484848;*/ font-size: 14px; /*padding:5px 0px;*/ line-height: 22px;}
+.product-name li span{font-weight: bold; font-size: 14px; /*padding-left: 15px;*/}
+.product-box{border:1px solid #484848; padding: 10px; border-radius:10px; margin-top: 10px; background:#19191a; display: none; }
+.product-box b{padding-bottom: 10px; display: block;}
+.product-box ul{margin: 0px; padding: 0px; list-style: none;}
+.product-box ul li{border-top: 1px solid #484848; padding:5px 0px; line-height: 22px;}
+.product-box ul li span{font-weight: bold; padding-left: 10px;}
+/*.floating-box:hover .product-box{display: block;}
+.floating-box:hover .product-name{display: none;}*/
+.floating-box h4 {
+    padding: 0;
+    margin: 10px 0 0 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.close-slide {
+    position: absolute;
+    top: 0px;
+    left: -29px;
+    border-radius: 50%;
+    height: 95px;
+    width: 30px;
+    background: #484848;
+    cursor: pointer;
+    border-radius: 10px 0px 0px 10px;
+    text-align: left;
+    padding-left: 8px;
+}
+
+.close-slide span {
+    font-size: 29px;
+    position: absolute;
+    top: 0px;
+    line-height: normal;
+    font-weight: bolder;
+    line-height: 90px;
+   
+} 
+
+div.festi-cart-products-content div.festi-cart-total{
+    padding: 0px !important;
+}

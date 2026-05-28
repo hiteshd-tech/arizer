@@ -1,0 +1,20 @@
+{
+    "name": "elex/usps-shipping",
+    "type": "library",
+    "require": {
+        "setasign/fpdi": "dev-master",
+        "setasign/fpdf": "^1.8"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Elex\\UspsShipping\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Elextensions"
+        }
+    ],
+    "minimum-stability": "dev"
+}
